@@ -41,6 +41,11 @@ User (1 Nov 2026): "for each state... a perfect visual of the whole state and no
     - Sun from the ENE (az 60, alt 50), because the Esri photos have the sun baked in from NNE to E (measured on Sabah, Perak, Pahang, Sarawak). The usual NW map light fought the photo.
     - Baked, not computed in the shader: the 16-bit height PNG is split across two bytes, and GPU mipmaps round each byte (±8 m garbage far off).
     - shade 0 (old films) is pixel-identical to before; shade maps load only when shade > 0. Set without maps, the engine throws.
+    - Ridge/valley term (Fable review, 13 Dec 2026, in every shade map since): ridges lift and valleys sink whatever the sun, so ridgelines read at 30-160 km. Ridge-scale contrast rose 6-15% with no clipping.
+      - It compares height with its local mean at 400 m and 2 km (`RIDGE_M` in `tools/state_tex.py`). Each mean is blurred once, on the coarsest level that resolves it, and shared down the levels, so they agree where one fades into the next.
+      - Blurring each level alone fakes a dark valley along the edges of small levels: a seam 15.4 in the self-check, against 0.27 shared.
+      - In the shader, shading-driven brightening rolls off above luminance 0.8, so summit granite no longer clips white.
+      - Self-check: `/usr/bin/python3 tools/shade_check.py`. Re-bake a dive with `state_tex.py shade <slug>`.
   - **Haze (DEFAULT for new RADARs since 13 Dec 2026, user-approved after a Fable review):** set `haze: DIVE_HAZE` (1.0, `states.ts`). On tilted views, ground beyond the camera target fades to warm dark grey: depth, and a calmer map behind the header chips.
     - The target and pins stay crisp (0.24/255, the dither), the top-down opening is unchanged, and 9 km close-ups are barely touched.
     - It fades by distance relative to the target distance, from 1.1x, with a steep ramp (RATE 6, max 0.6). Peaks keep 0.6 of it. Constants are in `globe.tsx`.
