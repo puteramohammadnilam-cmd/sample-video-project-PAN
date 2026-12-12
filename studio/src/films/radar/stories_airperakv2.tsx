@@ -17,6 +17,7 @@ const Speech: React.FC<{t:number;last?:boolean}>=({t,last})=>
     <div style={{position:'absolute',top:398,left:100,...bold,fontSize:65}}>Anwar Ibrahim</div>
     <div style={{position:'absolute',top:484,left:100,fontSize:39}}>Perdana Menteri</div>
     <OffthreadVideo src={asset('pm.mp4')} trimBefore={frames(last ? 14.05 : 0)}
+      volume={last ? f => (f < frames(.24) ? 0 : 1) : 1}
       style={{position:'absolute',top:575,left:36,width:1008,borderTop:'5px solid #ffb000'}}/>
     <Note t={t} size={57}>{last ? <>Anwar tidak menyebut <span style={{color:amber}}>tarikh baharu</span> dalam ucapannya.</> :
       <>Mengapa Pulau Pinang memerlukan <span style={{color:blue}}>air dari Perak?</span></>}</Note>
