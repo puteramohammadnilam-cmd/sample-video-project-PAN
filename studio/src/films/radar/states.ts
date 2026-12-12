@@ -9,7 +9,7 @@ export type GroundGrid = {box: number[]; w: number; h: number; m: number[]};
 /** A parsed public/radar/<slug>/dive.json: nested patches from the whole state down to the target. With relief: `reliefKm` is
  * the lift (km) at height 1.0 (true scale), each patch's `height` its 16-bit RG height map, and `ground` one grid per patch
  * (same order and box). All optional: a dive.json without them draws flat. */
-export type DiveSpec = {state: string; target: [number, number]; reliefKm?: number; patches: {tex: string; box: number[]; maskA?: string; height?: string; lights?: string}[]; ground?: GroundGrid[]};
+export type DiveSpec = {state: string; target: [number, number]; reliefKm?: number; patches: {tex: string; box: number[]; maskA?: string; height?: string; shade?: string; lights?: string}[]; ground?: GroundGrid[]};
 
 const box4 = (tex: string, box: number[]): Patch['box'] => {
   if (box.length !== 4) throw new Error(`${tex}: box needs 4 numbers (lon0, lat0, lon1, lat1), got ${box.length}`);
@@ -35,6 +35,10 @@ export const divePatches = (d: DiveSpec): Patch[] =>
 /** One hl entry per patch maskA, all driven by `fn`, so a dive's nested levels light the state together. */
 export const maskHl = (patches: Patch[], fn: (t: number) => number): Record<string, (t: number) => number> =>
   Object.fromEntries(patches.flatMap((p) => (p.maskA ? [[p.maskA, fn]] : [])));
+
+/** Hillshade strength for dives with relief (Story `shade`; DEFAULT for new RADARs since 13 Dec 2026, user-approved): 0.6 gives
+ * the slopes form; 1.0 blacks out the shadow side of a summit. The dive.json needs shade maps (tools/state_tex.py). */
+export const DIVE_SHADE = 0.6;
 
 /** The camera target follows the coarsest grid with cells this small (km), so it glides over ridges. */
 const LIFT_CELL_KM = 2.5;

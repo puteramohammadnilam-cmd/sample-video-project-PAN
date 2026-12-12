@@ -23,16 +23,23 @@ dive:  nested, progressively sharper textures from that state view down to a 2.4
        ground grid (dive.json `ground`, one per patch, same order): {"box", "w": 96, "h", "m"}, h = max(2, round(96 *
        dlat / dlon)), m = row-major metres (ints, <= 0 stored as 0), rows north -> south, columns west -> east, sampled
        at pixel centres from the same elevation as that level's height PNG (raw, before the smoothing).
-       dive.json = {state, target, reliefKm, patches: [{tex, box, maskA, height}], ground: [...]}.
+       dive.json = {state, target, reliefKm, patches: [{tex, box, maskA, height, shade}], ground: [...]}.
        --night (night look, Story.night): also one LIGHTS texture per patch, NASA VIIRS Black Marble (sat_tex source `night`,
        z8 at best, ~500 m: smooth glow, not detail) over the same box: width min(1024, texture width), grey luminance of the
        lights, dark land black. Files: studio/public/radar/<slug>/dive<i>_lights.jpg and states/<state>_lights.jpg; each patch in
        dive.json gains "lights": "<that path>". Without --night dive.json is exactly as before.
        credit (when a night story shows lights): "NASA Earth Observatory / NASA GIBS (VIIRS Black Marble)".
+       shade (Globe/Story `shade`): one hillshade PNG per height map (<name>_s.png next to <name>_h.png), each patch in
+       dive.json gains "shade": "<that path>". Grey 8-bit, k = v / 128: flat ground (and sea) is exactly 1.0, so the
+       tone match between levels holds; slopes facing the sun (SUN_AZ, SUN_ALT) go up to ~2, slopes away down to 0. Slopes
+       come from the decoded heights, Gaussian-smoothed at SHADE_SMOOTH_M ground metres (the DEM is ~38 m: finer levels only
+       interpolate it, unsmoothed they facet). A separate PNG, not a shader slope: the 16-bit height PNG is packed in two
+       bytes, and GPU mipmaps round each byte, so its far mips are garbage; an 8-bit shade map mips cleanly.
 
 usage (from the project root, no -I: numpy/PIL live in the user site):
   /usr/bin/python3 tools/state_tex.py state <shapeName|all>
   /usr/bin/python3 tools/state_tex.py dive <shapeName> <lat> <lon> <slug> [--night]
+  /usr/bin/python3 tools/state_tex.py shade <slug>      (add shade maps to an existing dive.json; its PNGs must be local)
 Textures also land in studio/public/radar/tex_meta.json (sat_tex does that) for the engine's map-HD check.
 """
 import importlib.util, json, math, os, sys
@@ -57,6 +64,9 @@ M_LON, M_LAT = 111320, 110574              # metres per degree (lon x cos lat)
 ELEV_MAX_Z, HEIGHT_MAX_W = 12, 2048        # terrarium is SRTM 30 m: nothing new past z12; height PNGs at most 2048 px wide
 SCAN_Z, PEAK_WINDOW = 9, 0.2               # max_m: scan the box at z9, then re-read z12 within +-0.2 deg of the highest tile
 SMOOTH_SIGMA, GROUND_W = 0.8, 96           # height smoothing (px, float heights) and ground grid columns
+SUN_AZ, SUN_ALT = 60, 50                   # hillshade light: ENE, as the sun baked into the Esri photos (measured 13 Dec 2026 on
+                                           # Sabah, Perak, Pahang, Sarawak dives: best fit 30-90 deg; the map convention NW fought it)
+SHADE_SMOOTH_M = 30                        # hillshade slope smoothing, Gaussian sigma in ground metres
 EQ_M = 156543.03                           # metres per z0 pixel at the equator
 
 STATES = ['Selangor', 'Johor', 'Kuala Lumpur', 'Malacca', 'Negeri Sembilan', 'Sabah', 'Sarawak', 'Kelantan', 'Putrajaya',
@@ -202,6 +212,37 @@ def height_png(z, box, tex_w, max_m, out):
     return h.shape[1], h.shape[0]
 
 
+def shade_png(h_rel, box, max_m, out_rel):
+    """Hillshade PNG of a height PNG (see the module docstring), both paths relative to PUBLIC."""
+    a = np.asarray(Image.open(os.path.join(PUBLIC, h_rel)).convert('RGB'), dtype=np.float64)
+    h = (a[..., 0] * 256 + a[..., 1]) / 65535 * max_m
+    dx, dy = box_width_m(box) / h.shape[1], (box[3] - box[1]) * M_LAT / h.shape[0]
+    d_row, d_col = np.gradient(smooth(h, max(1.0, SHADE_SMOOTH_M / min(dx, dy))), dy, dx)
+    gx, gy = d_col, -d_row  # east and north slopes (rows run north -> south)
+    az, alt = math.radians(SUN_AZ), math.radians(SUN_ALT)
+    sx, sy, sz = math.sin(az) * math.cos(alt), math.cos(az) * math.cos(alt), math.sin(alt)
+    k = (sz - gx * sx - gy * sy) / np.sqrt(gx * gx + gy * gy + 1) / sz  # light on the surface normal, 1.0 on flat ground
+    Image.fromarray(np.rint(np.clip(k, 0, 255 / 128) * 128).astype(np.uint8)).save(os.path.join(PUBLIC, out_rel), compress_level=9)
+
+
+def with_shade(p, max_m):
+    """A dive.json patch plus its 'shade' map, built from its height map (<name>_h.png -> <name>_s.png)."""
+    if not p['height'].endswith('_h.png'):
+        sys.exit(f"{p['height']}: height maps end in _h.png")
+    rel = p['height'][:-len('_h.png')] + '_s.png'
+    shade_png(p['height'], p['box'], max_m, rel)
+    return {**p, 'shade': rel}
+
+
+def shade_dive(slug):
+    """Add shade maps to an existing dive.json (built before shade maps existed)."""
+    path = os.path.join(FILMS, slug, 'dive.json')
+    doc = json.load(open(path))
+    max_m = round(doc['reliefKm'] * 1000)
+    write_dive(path, {**doc, 'patches': [with_shade(p, max_m) if 'height' in p else p for p in doc['patches']]})
+    print(path)
+
+
 def ground_grid(z, box):
     """Coarse ground grid of a box for physics and camera clearance: GROUND_W columns, metres, <= 0 stored as 0."""
     gh = max(2, round(GROUND_W * (box[3] - box[1]) / (box[2] - box[0])))
@@ -316,6 +357,7 @@ def dive(name, lat, lon, slug, night=False):
         prev = r
     out = os.path.join(FILMS, slug, 'dive.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    patches = [with_shade(p, max_m) for p in patches]
     write_dive(out, {'state': LABEL.get(name, name), 'target': [lat, lon], 'reliefKm': round(max_m / 1000, 2), 'patches': patches, 'ground': ground})
     print(f'\n{out}\nlevel   z   texel m   box km     px   height px   ground at target m')
     print(f'state   {z_state:>2}   {state["texelM"]:>7.1f}   {box_width_m(state["box"]) / 1000:>6.1f}  {round(box_width_m(state["box"]) / state["texelM"]):>5}   {h_size[0]}x{h_size[1]}   {ground_at(ground[0], lat, lon)}')
@@ -331,5 +373,7 @@ if __name__ == '__main__':
     elif cmd == 'dive' and len([x for x in a if x != '--night']) == 4:
         pos = [x for x in a if x != '--night']
         dive(pos[0], float(pos[1]), float(pos[2]), pos[3], night='--night' in a)
+    elif cmd == 'shade' and len(a) == 1:
+        shade_dive(a[0])
     else:
         sys.exit(__doc__)
