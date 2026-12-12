@@ -211,16 +211,32 @@ const holeUv = ([lon0, lat0, lon1, lat1]: Patch['box'], [h0, g0, h1, g1]: Patch[
 /** hl: highlight strength 0..1 per mask file, so each lit country can have its own timing. */
 export type Highlights = Record<string, number>;
 
+/** Dense relief mesh (Globe mesh 'dense', Fable review 13 Dec 2026): every relief patch gets DENSE_VERTS vertices in square cells,
+ * whatever its shape. The old 360 x 300 put its 300 rows along the longer N-S side of a tall box (cells 1.7x taller than wide, about
+ * 25 px on screen where a dive level hands over) on height maps 5-10x finer. Normals are dropped: the shaders never read them.
+ * ponytail: a fixed budget per patch, not per screen; a camera that dwells low on a coarse level could want more. */
+const DENSE_VERTS = 650_000;
+const denseSegs = ([lon0, lat0, lon1, lat1]: Patch['box']) => {
+  const w = Math.round(Math.sqrt((DENSE_VERTS * (lon1 - lon0) * Math.cos(((lat0 + lat1) / 2) * DEG)) / (lat1 - lat0)));
+  return [w, Math.round(DENSE_VERTS / w)];
+};
+
 /** stacked: the scene nests relief layers with holes (dive stacks); only then do heighted layers take a polygon offset, so older
  * relief stories draw exactly as before. */
-const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number; hl: Highlights; dim: number; fillK: number; stacked: boolean; night: number; shade: number; haze: number; tgtDist: number}> = ({patch, tex, order, hl, dim, fillK, stacked, night, shade, haze, tgtDist}) => {
+const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number; hl: Highlights; dim: number; fillK: number; stacked: boolean; night: number; shade: number; haze: number; tgtDist: number; dense: boolean}> = ({patch, tex, order, hl, dim, fillK, stacked, night, shade, haze, tgtDist, dense}) => {
   const [lon0, lat0, lon1, lat1] = patch.box;
   const full = lon1 - lon0 >= 360;
   const solid = full || !!patch.height; // relief patches need their own depth so ridges hide valleys
   const geo = useMemo(() => {
+    const slice = [(lon0 + 180) * DEG, (lon1 - lon0) * DEG, (90 - lat1) * DEG, (lat1 - lat0) * DEG] as const;
+    if (dense && patch.height) {
+      const g = new SphereGeometry(R, ...denseSegs(patch.box), ...slice);
+      g.deleteAttribute('normal');
+      return g;
+    }
     const segs = full ? 256 : patch.height ? 360 : 96;
-    return new SphereGeometry(R, segs, full ? 128 : patch.height ? 300 : 96, (lon0 + 180) * DEG, (lon1 - lon0) * DEG, (90 - lat1) * DEG, (lat1 - lat0) * DEG);
-  }, [full, lon0, lat0, lon1, lat1, patch.height]);
+    return new SphereGeometry(R, segs, full ? 128 : patch.height ? 300 : 96, ...slice);
+  }, [full, lon0, lat0, lon1, lat1, patch.height, patch.box, dense]);
   const mat = useMemo(
     () =>
       new ShaderMaterial({
@@ -281,7 +297,7 @@ const Rig: React.FC<{pose: CamPose}> = ({pose}) => {
   return null;
 };
 
-const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: number; fillK: number; night: number; shade: number; haze: number}> = ({patches, pose, hl, dim, fillK, night, shade, haze}) => {
+const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: number; fillK: number; night: number; shade: number; haze: number; dense: boolean}> = ({patches, pose, hl, dim, fillK, night, shade, haze, dense}) => {
   // GPU out of memory (big dive stacks x parallel render tabs) drops the WebGL context and the map renders blank white;
   // fail the render loudly instead (seen 1 Nov 2026 on a relief dive at --concurrency=3)
   const gl = useThree((s) => s.gl);
@@ -310,7 +326,7 @@ const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: num
     <>
       <Rig pose={pose} />
       {drawn.map((p, i) => (
-        <Slice key={p.tex} patch={p} tex={tex} order={i} hl={hl} dim={dim} fillK={fillK} stacked={stacked} night={night} shade={shade} haze={haze} tgtDist={pose.alt * KM} />
+        <Slice key={p.tex} patch={p} tex={tex} order={i} hl={hl} dim={dim} fillK={fillK} stacked={stacked} night={night} shade={shade} haze={haze} tgtDist={pose.alt * KM} dense={dense} />
       ))}
     </>
   );
@@ -324,15 +340,16 @@ const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: num
  * shade: 0..1, strength of each patch's baked hillshade (`shade` maps from tools/state_tex.py), so relief reads as 3D; 0 (default)
  * is bit-identical to before. Set without any shade map, it throws (run tools/state_tex.py shade <slug>).
  * haze: 0..1, aerial perspective: ground beyond the look-at target fades to a warm dark grey (depth on tilted views, calmer map
- * behind the header chips), with a static dither against H.264 banding; 0 (default) is bit-identical to before. */
-export const Globe: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim?: number; night?: number; shade?: number; haze?: number; fillAlt?: [number, number]; children?: React.ReactNode}> = ({patches, pose, hl, dim = 1, night = 0, shade = 0, haze = 0, fillAlt = [450, 1800], children}) => {
+ * behind the header chips), with a static dither against H.264 banding; 0 (default) is bit-identical to before.
+ * mesh: 'dense' gives relief patches square-celled meshes ~6x denser (DENSE_VERTS); unset keeps the old 360 x 300. */
+export const Globe: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim?: number; night?: number; shade?: number; haze?: number; mesh?: 'dense'; fillAlt?: [number, number]; children?: React.ReactNode}> = ({patches, pose, hl, dim = 1, night = 0, shade = 0, haze = 0, mesh, fillAlt = [450, 1800], children}) => {
   if (shade > 0 && !patches.some((p) => p.shade)) throw new Error('Globe shade: no patch has a shade map; run /usr/bin/python3 tools/state_tex.py shade <slug>');
   // Close in, the lit region fills the whole frame: thin the fill to a tint and let the outline carry it.
   const fillK = 0.22 + 0.78 * Math.min(1, Math.max(0, (pose.alt - fillAlt[0]) / (fillAlt[1] - fillAlt[0])));
   return (
   <ThreeCanvas width={W} height={H} linear flat gl={{antialias: true}} style={{position: 'absolute', inset: 0}}>
     <color attach="background" args={['#050505']} />
-    <Scene patches={patches} pose={pose} hl={hl} dim={dim} fillK={fillK} night={night} shade={shade} haze={haze} />
+    <Scene patches={patches} pose={pose} hl={hl} dim={dim} fillK={fillK} night={night} shade={shade} haze={haze} dense={mesh === 'dense'} />
     {children}
   </ThreeCanvas>
   );

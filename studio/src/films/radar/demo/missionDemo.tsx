@@ -7,7 +7,7 @@ import {AMBER, MONO, Seg, span} from '../ui';
 import {CamKey, CamPose} from '../globe';
 import {Mission, OverlayProps, Story, makeRadar} from '../Radar';
 import {WORLD} from '../card';
-import {DIVE_HAZE, DIVE_SHADE, DiveSpec, StateName, divePatches, diveRelief, maskHl, stateView} from '../states';
+import {DIVE_HAZE, DIVE_MESH, DIVE_SHADE, DiveSpec, StateName, divePatches, diveRelief, maskHl, stateView} from '../states';
 import {Dossier, DossierProps, dossierCues} from '../mission/Dossier';
 import {orbit} from '../mission/orbit';
 import {minSOf} from '../summary/fxSummary';
@@ -102,6 +102,7 @@ const makeDemo = (d: Demo): Story => {
     relief: d.relief ? diveRelief(d.dive) : undefined,
     shade: d.relief ? DIVE_SHADE : undefined,
     haze: DIVE_HAZE,
+    mesh: DIVE_MESH,
     night: d.night ? () => 1 : undefined,
     mission: {...d.mission, target: [lat, lon], land: LAND},
     cam: [{t: 0, ...open}, {t: DIVE_FROM, ...open}, {t: LAND, ...landPose, pan: 0.35}, hold, ...orbitKeys, {...last, t: DUR, alt: last.alt * 1.12}],
