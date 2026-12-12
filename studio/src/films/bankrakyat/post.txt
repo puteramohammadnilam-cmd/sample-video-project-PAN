@@ -1,0 +1,26 @@
+Laman web Bank Rakyat digodam, kata Menteri Komunikasi Fahmi Fadzil pada Sabtu 7 November. Dia kata Bank Rakyat sendiri maklumkan perkara itu, dan cuma paparan laman yang diurus pihak ketiga itu diubah.
+
+Lebih awal petang itu, kenyataan bank yang dilapor RTM sebut gangguan hanya melibatkan laman web korporat dan berpunca daripada masalah teknikal pada sistem penyedia perkhidmatan pihak ketiga. Data dan simpanan pelanggan tidak terjejas, kata bank. Fahmi pula kata tiada data dicuri setakat ini.
+
+Lowyat.net lapor halaman log masuk iRakyat juga diubah pada Jumaat malam, merentas beberapa domain bank. Nota penggodam, seperti dilapor Pokde.net, dakwa ada sampel data dalaman. Dakwaan itu belum disahkan.
+
+Pada 20 Januari, Bank Negara denda Bank Rakyat RM1 juta selepas pihak luar dapat akses tanpa izin ke infrastruktur IT bank itu. Kawalan keselamatan sibernya didapati tidak mencukupi.
+
+Sejak September, Duopharma Biotech (11 Sep) dan CTOS (23 Sep) lapor kepada Bursa bahawa data dikeluarkan atau diakses tanpa izin. Tabung Haji kesan aktiviti siber mencurigakan pada 7 Okt dan gantung sistemnya buat sementara.
+
+Rakuten Trade sudah lebih seminggu hadkan dagangan saham Bursa selepas cubaan siber, lapor The Edge pada 30 Okt, dan kami belum jumpa tarikh ia pulih. MAS pula kata data pelanggan mungkin terjejas melalui Amadeus. NACSA naikkan tahap ancaman siber negara ke Sederhana pada 4 Nov.
+
+Bila patut Bank Rakyat dedahkan punca sebenar?
+
+Sumber:
+https://www.bernama.com/en/news.php?id=2631400
+https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/gangguan-laman-web-bank-rakyat-data-pelanggan-selamat/
+https://www.lowyat.net/2026/409395/bank-rakyat-takes-down-sites-after-suspected-cyber-attack/
+https://pokde.net/system/security/bank-rakyat-cyberattack-marlanwg
+https://www.bnm.gov.my/-/eapn072026
+https://theedgemalaysia.com/node/823904
+https://bernama.com/en/general/news.php?id=2630182
+
+Foto: Khairul hazim, CC BY-SA 4.0. Laman web dalam video: ilustrasi.
+
+#Paksi #PaksiFokus #PaksiSiber #BankRakyat #KeselamatanSiber

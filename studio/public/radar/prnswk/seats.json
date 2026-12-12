@@ -1,0 +1,576 @@
+[
+{
+"code": "N01",
+"name": "Opar",
+"lat": 1.66742,
+"lon": 109.73281,
+"area_km2": 1073.4
+},
+{
+"code": "N02",
+"name": "Tasik Biru",
+"lat": 1.36156,
+"lon": 110.00794,
+"area_km2": 392.5
+},
+{
+"code": "N03",
+"name": "Tanjong Datu",
+"lat": 1.64589,
+"lon": 109.94077,
+"area_km2": 888.5
+},
+{
+"code": "N04",
+"name": "Pantai Damai",
+"lat": 1.64969,
+"lon": 110.25988,
+"area_km2": 371.8
+},
+{
+"code": "N05",
+"name": "Demak Laut",
+"lat": 1.60402,
+"lon": 110.44912,
+"area_km2": 221.0
+},
+{
+"code": "N06",
+"name": "Tupong",
+"lat": 1.57262,
+"lon": 110.23426,
+"area_km2": 77.1
+},
+{
+"code": "N07",
+"name": "Samariang",
+"lat": 1.59819,
+"lon": 110.33518,
+"area_km2": 37.0
+},
+{
+"code": "N08",
+"name": "Satok",
+"lat": 1.53772,
+"lon": 110.29494,
+"area_km2": 10.3
+},
+{
+"code": "N09",
+"name": "Padungan",
+"lat": 1.55142,
+"lon": 110.34942,
+"area_km2": 6.1
+},
+{
+"code": "N10",
+"name": "Pending",
+"lat": 1.55298,
+"lon": 110.3805,
+"area_km2": 14.9
+},
+{
+"code": "N11",
+"name": "Batu Lintang",
+"lat": 1.51909,
+"lon": 110.36924,
+"area_km2": 15.7
+},
+{
+"code": "N12",
+"name": "Kota Sentosa",
+"lat": 1.48851,
+"lon": 110.34811,
+"area_km2": 38.1
+},
+{
+"code": "N13",
+"name": "Batu Kitang",
+"lat": 1.42844,
+"lon": 110.2946,
+"area_km2": 75.1
+},
+{
+"code": "N14",
+"name": "Batu Kawah",
+"lat": 1.51582,
+"lon": 110.24766,
+"area_km2": 78.6
+},
+{
+"code": "N15",
+"name": "Asajaya",
+"lat": 1.53174,
+"lon": 110.57821,
+"area_km2": 245.7
+},
+{
+"code": "N16",
+"name": "Muara Tuang",
+"lat": 1.4104,
+"lon": 110.4949,
+"area_km2": 447.4
+},
+{
+"code": "N17",
+"name": "Stakan",
+"lat": 1.43903,
+"lon": 110.37463,
+"area_km2": 99.2
+},
+{
+"code": "N18",
+"name": "Serembu",
+"lat": 1.29495,
+"lon": 110.12356,
+"area_km2": 378.2
+},
+{
+"code": "N19",
+"name": "Mambong",
+"lat": 1.27334,
+"lon": 110.25696,
+"area_km2": 510.8
+},
+{
+"code": "N20",
+"name": "Tarat",
+"lat": 1.2619,
+"lon": 110.38403,
+"area_km2": 515.1
+},
+{
+"code": "N21",
+"name": "Tebedu",
+"lat": 1.03813,
+"lon": 110.44942,
+"area_km2": 569.3
+},
+{
+"code": "N22",
+"name": "Kedup",
+"lat": 0.97983,
+"lon": 110.65095,
+"area_km2": 596.9
+},
+{
+"code": "N23",
+"name": "Bukit Semuja",
+"lat": 1.1287,
+"lon": 110.62496,
+"area_km2": 340.0
+},
+{
+"code": "N24",
+"name": "Sadong Jaya",
+"lat": 1.53104,
+"lon": 110.6798,
+"area_km2": 75.5
+},
+{
+"code": "N25",
+"name": "Simunjan",
+"lat": 1.34856,
+"lon": 110.80218,
+"area_km2": 323.6
+},
+{
+"code": "N26",
+"name": "Gedong",
+"lat": 1.33864,
+"lon": 110.66234,
+"area_km2": 631.8
+},
+{
+"code": "N27",
+"name": "Sebuyau",
+"lat": 1.46247,
+"lon": 110.87535,
+"area_km2": 544.7
+},
+{
+"code": "N28",
+"name": "Lingga",
+"lat": 1.43341,
+"lon": 111.15107,
+"area_km2": 950.5
+},
+{
+"code": "N29",
+"name": "Beting Maro",
+"lat": 1.62529,
+"lon": 111.20124,
+"area_km2": 498.9
+},
+{
+"code": "N30",
+"name": "Balai Ringin",
+"lat": 1.14989,
+"lon": 111.05925,
+"area_km2": 1393.8
+},
+{
+"code": "N31",
+"name": "Bukit Begunan",
+"lat": 1.15183,
+"lon": 111.34308,
+"area_km2": 1083.0
+},
+{
+"code": "N32",
+"name": "Simanggang",
+"lat": 1.06211,
+"lon": 111.54892,
+"area_km2": 349.1
+},
+{
+"code": "N33",
+"name": "Engkilili",
+"lat": 1.26791,
+"lon": 111.6078,
+"area_km2": 1270.8
+},
+{
+"code": "N34",
+"name": "Batang Ai",
+"lat": 1.29894,
+"lon": 111.99439,
+"area_km2": 2060.8
+},
+{
+"code": "N35",
+"name": "Saribas",
+"lat": 1.50565,
+"lon": 111.36414,
+"area_km2": 424.3
+},
+{
+"code": "N36",
+"name": "Layar",
+"lat": 1.4616,
+"lon": 111.61176,
+"area_km2": 392.6
+},
+{
+"code": "N37",
+"name": "Bukit Saban",
+"lat": 1.58345,
+"lon": 111.5235,
+"area_km2": 565.6
+},
+{
+"code": "N38",
+"name": "Kalaka",
+"lat": 1.76469,
+"lon": 111.21342,
+"area_km2": 422.1
+},
+{
+"code": "N39",
+"name": "Krian",
+"lat": 1.76315,
+"lon": 111.46507,
+"area_km2": 829.6
+},
+{
+"code": "N40",
+"name": "Kabong",
+"lat": 1.96843,
+"lon": 111.22258,
+"area_km2": 372.0
+},
+{
+"code": "N41",
+"name": "Kuala Rajang",
+"lat": 2.09656,
+"lon": 111.34204,
+"area_km2": 886.3
+},
+{
+"code": "N42",
+"name": "Semop",
+"lat": 2.31334,
+"lon": 111.38667,
+"area_km2": 1200.1
+},
+{
+"code": "N43",
+"name": "Daro",
+"lat": 2.4722,
+"lon": 111.54529,
+"area_km2": 1324.1
+},
+{
+"code": "N44",
+"name": "Jemoreng",
+"lat": 2.69198,
+"lon": 111.58098,
+"area_km2": 732.4
+},
+{
+"code": "N45",
+"name": "Repok",
+"lat": 2.07936,
+"lon": 111.5161,
+"area_km2": 139.3
+},
+{
+"code": "N46",
+"name": "Meradong",
+"lat": 2.08694,
+"lon": 111.68643,
+"area_km2": 567.0
+},
+{
+"code": "N47",
+"name": "Pakan",
+"lat": 1.87589,
+"lon": 111.62219,
+"area_km2": 872.7
+},
+{
+"code": "N48",
+"name": "Meluan",
+"lat": 1.73253,
+"lon": 111.88629,
+"area_km2": 1929.2
+},
+{
+"code": "N49",
+"name": "Ngemah",
+"lat": 1.94387,
+"lon": 112.36614,
+"area_km2": 1244.6
+},
+{
+"code": "N50",
+"name": "Machan",
+"lat": 1.95794,
+"lon": 112.13597,
+"area_km2": 1011.9
+},
+{
+"code": "N51",
+"name": "Bukit Assek",
+"lat": 2.24855,
+"lon": 111.88511,
+"area_km2": 58.9
+},
+{
+"code": "N52",
+"name": "Dudong",
+"lat": 2.17017,
+"lon": 111.98718,
+"area_km2": 668.9
+},
+{
+"code": "N53",
+"name": "Bawang Assan",
+"lat": 2.48257,
+"lon": 111.84302,
+"area_km2": 1122.9
+},
+{
+"code": "N54",
+"name": "Pelawan",
+"lat": 2.31397,
+"lon": 111.83253,
+"area_km2": 14.3
+},
+{
+"code": "N55",
+"name": "Nangka",
+"lat": 2.32543,
+"lon": 111.90532,
+"area_km2": 282.1
+},
+{
+"code": "N56",
+"name": "Dalat",
+"lat": 2.72946,
+"lon": 111.95418,
+"area_km2": 574.9
+},
+{
+"code": "N57",
+"name": "Tellian",
+"lat": 2.63637,
+"lon": 112.20778,
+"area_km2": 1228.9
+},
+{
+"code": "N58",
+"name": "Balingian",
+"lat": 2.85966,
+"lon": 112.27483,
+"area_km2": 1135.1
+},
+{
+"code": "N59",
+"name": "Tamin",
+"lat": 2.37894,
+"lon": 112.44292,
+"area_km2": 3472.8
+},
+{
+"code": "N60",
+"name": "Kakus",
+"lat": 2.66812,
+"lon": 112.97344,
+"area_km2": 5703.9
+},
+{
+"code": "N61",
+"name": "Pelagus",
+"lat": 2.13509,
+"lon": 113.02632,
+"area_km2": 1635.1
+},
+{
+"code": "N62",
+"name": "Katibas",
+"lat": 1.78203,
+"lon": 112.63838,
+"area_km2": 3731.9
+},
+{
+"code": "N63",
+"name": "Bukit Goram",
+"lat": 2.05196,
+"lon": 112.84291,
+"area_km2": 876.6
+},
+{
+"code": "N64",
+"name": "Baleh",
+"lat": 1.72088,
+"lon": 113.58413,
+"area_km2": 11552.8
+},
+{
+"code": "N65",
+"name": "Belaga",
+"lat": 2.56107,
+"lon": 113.7801,
+"area_km2": 11612.7
+},
+{
+"code": "N66",
+"name": "Murum",
+"lat": 2.43632,
+"lon": 114.56775,
+"area_km2": 10944.1
+},
+{
+"code": "N67",
+"name": "Jepak",
+"lat": 3.06842,
+"lon": 113.00745,
+"area_km2": 700.7
+},
+{
+"code": "N68",
+"name": "Tanjong Batu",
+"lat": 3.19391,
+"lon": 113.07814,
+"area_km2": 27.4
+},
+{
+"code": "N69",
+"name": "Kemena",
+"lat": 2.91455,
+"lon": 113.45487,
+"area_km2": 5310.2
+},
+{
+"code": "N70",
+"name": "Samalaju",
+"lat": 3.52008,
+"lon": 113.44178,
+"area_km2": 2257.4
+},
+{
+"code": "N71",
+"name": "Bekenu",
+"lat": 3.92434,
+"lon": 113.81042,
+"area_km2": 1049.8
+},
+{
+"code": "N72",
+"name": "Lambir",
+"lat": 4.18798,
+"lon": 113.95009,
+"area_km2": 609.7
+},
+{
+"code": "N73",
+"name": "Piasau",
+"lat": 4.33586,
+"lon": 113.97023,
+"area_km2": 32.8
+},
+{
+"code": "N74",
+"name": "Pujut",
+"lat": 4.42949,
+"lon": 114.00622,
+"area_km2": 13.4
+},
+{
+"code": "N75",
+"name": "Senadin",
+"lat": 4.40561,
+"lon": 114.10398,
+"area_km2": 652.5
+},
+{
+"code": "N76",
+"name": "Marudi",
+"lat": 3.76154,
+"lon": 114.18585,
+"area_km2": 3509.6
+},
+{
+"code": "N77",
+"name": "Telang Usan",
+"lat": 3.50612,
+"lon": 114.67696,
+"area_km2": 9096.9
+},
+{
+"code": "N78",
+"name": "Mulu",
+"lat": 3.53679,
+"lon": 115.30236,
+"area_km2": 9296.1
+},
+{
+"code": "N79",
+"name": "Bukit Kota",
+"lat": 4.74566,
+"lon": 114.94352,
+"area_km2": 464.8
+},
+{
+"code": "N80",
+"name": "Batu Danau",
+"lat": 4.02323,
+"lon": 115.33133,
+"area_km2": 3676.7
+},
+{
+"code": "N81",
+"name": "Ba`Kelalan",
+"lat": 4.67288,
+"lon": 115.42943,
+"area_km2": 3398.8
+},
+{
+"code": "N82",
+"name": "Bukit Sari",
+"lat": 4.86085,
+"lon": 115.23407,
+"area_km2": 445.1
+}
+]

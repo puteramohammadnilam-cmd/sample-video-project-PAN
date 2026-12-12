@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.bersama.tsx", "src/**/*.d.ts"]}

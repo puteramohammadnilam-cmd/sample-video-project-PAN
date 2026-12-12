@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.gebeng.tsx", "src/**/*.d.ts"]}

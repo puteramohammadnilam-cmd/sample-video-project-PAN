@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.infra.tsx", "src/**/*.d.ts"]}

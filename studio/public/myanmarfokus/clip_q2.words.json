@@ -1,0 +1,105 @@
+{
+ "clip": "clip_q2.mp4",
+ "gaps": [
+  [
+   1.73,
+   3.16
+  ],
+  [
+   5.54,
+   5.96
+  ],
+  [
+   7.06,
+   7.57
+  ],
+  [
+   8.1,
+   8.96
+  ],
+  [
+   10.0,
+   11.03
+  ],
+  [
+   12.56,
+   12.75
+  ],
+  [
+   14.64,
+   15.7
+  ]
+ ],
+ "words": [
+  {
+   "word": "Apakah",
+   "start": 0.0,
+   "end": 0.66
+  },
+  {
+   "word": "dengan",
+   "start": 0.66,
+   "end": 1.73
+  },
+  {
+   "word": "mengundang",
+   "start": 3.16,
+   "end": 5.54
+  },
+  {
+   "word": "Presiden",
+   "start": 5.96,
+   "end": 6.36
+  },
+  {
+   "word": "Myanmar",
+   "start": 6.36,
+   "end": 7.06
+  },
+  {
+   "word": "ke",
+   "start": 8.96,
+   "end": 9.14
+  },
+  {
+   "word": "Malaysia",
+   "start": 9.14,
+   "end": 9.92
+  },
+  {
+   "word": "itu",
+   "start": 9.92,
+   "end": 11.68
+  },
+  {
+   "word": "membantu",
+   "start": 11.68,
+   "end": 12.56
+  },
+  {
+   "word": "menyelesaikan",
+   "start": 12.75,
+   "end": 13.28
+  },
+  {
+   "word": "masalah",
+   "start": 13.28,
+   "end": 13.48
+  },
+  {
+   "word": "negara?",
+   "start": 13.48,
+   "end": 13.84
+  },
+  {
+   "word": "Jawabnya",
+   "start": 13.98,
+   "end": 14.36
+  },
+  {
+   "word": "iya.",
+   "start": 14.36,
+   "end": 14.64
+  }
+ ]
+}

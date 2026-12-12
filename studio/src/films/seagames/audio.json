@@ -1,0 +1,10 @@
+{
+  "sfx": {
+    "stadium_night": {"text": "Empty outdoor stadium at night, faint electrical hum of floodlights, light wind across empty seats, distant city, no crowd", "dur": 8},
+    "floodlights_on": {"text": "Huge stadium floodlights switching on in sequence: heavy electrical clunks with a rising hum", "dur": 3},
+    "whistle": {"text": "Single short sharp referee whistle blast in a large empty stadium", "dur": 1},
+    "led_tick": {"text": "Electronic LED scoreboard digits flipping, quick soft clicks", "dur": 1.5},
+    "crowd_swell": {"text": "Stadium crowd cheer swelling then cut off abruptly", "dur": 3}
+  },
+  "music": {"prompt": "Sports broadcast tension cue: steady driving percussive pulse, muted synth stabs, building anticipation like a countdown to a stadium event, analytical and restrained, no vocals, firm hit near the end, clean ending", "secs": 80}
+}

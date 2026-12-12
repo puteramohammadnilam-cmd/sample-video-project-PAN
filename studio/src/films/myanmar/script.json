@@ -1,0 +1,125 @@
+{
+  "slug": "myanmar",
+  "title": "Myanmar: 5,000 dihantar pulang — siapa bayar?",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Anwar Ibrahim.",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Pemulangan"
+    },
+    {
+      "from": "L05",
+      "label": "Kos"
+    },
+    {
+      "from": "L06",
+      "label": "Lawatan"
+    },
+    {
+      "from": "L07",
+      "label": "Dua pihak"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 5.4,
+      "style": "none",
+      "text": "You mentioned immediately those in the depot, 3,000–4,000 will be repatriated.",
+      "viz": "coldopen"
+    },
+    {
+      "id": "L02",
+      "dur": 4,
+      "style": "hook",
+      "text": "Hampir 5,000 dihantar pulang. Siapa bayar?",
+      "hl": [
+        "Siapa bayar?"
+      ],
+      "viz": "slam"
+    },
+    {
+      "id": "L03",
+      "dur": 9,
+      "text": "29 September: 1,476 warga Myanmar belayar dari Pangkalan TLDM Lumut, dengan dua kapal perang dan sebuah kapal hospital tentera laut Myanmar.",
+      "hl": [
+        "1,476",
+        "kapal hospital"
+      ],
+      "src": "KDN via Bernama dan AP",
+      "viz": "searoute"
+    },
+    {
+      "id": "L04",
+      "dur": 8,
+      "text": "Fasa kedua: 3,524 lagi. Setakat 31 Ogos, 11,804 warga Myanmar masih dalam tahanan imigresen.",
+      "hl": [
+        "3,524",
+        "11,804"
+      ],
+      "src": "Fahmi Fadzil, 30 Sep; KDN, 6 Okt 2026",
+      "viz": "depots"
+    },
+    {
+      "id": "L05",
+      "dur": 8.5,
+      "text": "Selagi mereka di depoh, kerajaan yang tanggung: kira-kira RM90 seorang sehari. Untuk semua tahanan asing, RM1.87 juta sehari.",
+      "hl": [
+        "RM90 seorang sehari",
+        "RM1.87 juta sehari"
+      ],
+      "src": "Jabatan Imigresen via Utusan, 15 Mei 2026",
+      "viz": "cost"
+    },
+    {
+      "id": "L06",
+      "dur": 8,
+      "text": "7 dan 8 Oktober, Min Aung Hlaing ke Putrajaya. Myanmar setuju terima pulang rakyatnya daripada semua kumpulan etnik, atas belanja sendiri.",
+      "hl": [
+        "atas belanja sendiri"
+      ],
+      "src": "Wisma Putra; Bernama, 8 Okt 2026",
+      "viz": "visit"
+    },
+    {
+      "id": "L07",
+      "dur": 9,
+      "text": "UNHCR dan HRW bimbang. KDN: setiap tahanan disaring, disahkan Myanmar, dan pulang secara sukarela.",
+      "hl": [
+        "disaring",
+        "pulang secara sukarela"
+      ],
+      "src": "UNHCR via NST; HRW; KDN, 6 Okt 2026",
+      "viz": "twosides"
+    },
+    {
+      "id": "L08",
+      "dur": 8,
+      "text": "Malaysia bukan pihak Konvensyen Pelarian PBB, tetapi menampung kira-kira 215,600 pelarian berdaftar UNHCR, termasuk 126,000 Rohingya.",
+      "hl": [
+        "bukan pihak",
+        "215,600"
+      ],
+      "src": "AP, 29 Sep 2026",
+      "viz": "refugees"
+    },
+    {
+      "id": "L09",
+      "dur": 5,
+      "style": "hook",
+      "text": "Myanmar janji 5,000. Selebihnya, siapa patut tanggung?",
+      "hl": [
+        "patut tanggung?"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L10",
+      "dur": 7,
+      "style": "credits",
+      "text": "Sumber: saluran YouTube rasmi Anwar Ibrahim (8 Okt 2026), KDN, Wisma Putra, Jabatan Imigresen, Bernama, Utusan Malaysia, FMT, AP, NST, Human Rights Watch. Peta: Natural Earth. Foto: Wikimedia Commons (CC BY 4.0).",
+      "viz": "credits"
+    }
+  ]
+}

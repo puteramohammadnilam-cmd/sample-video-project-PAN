@@ -1,0 +1,145 @@
+{
+  "slug": "lcs",
+  "title": "LCS: RM11.2 bilion, 12 tahun — siapa putuskan?",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Parlimen Malaysia.",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Kontrak 2014"
+    },
+    {
+      "from": "L06",
+      "label": "Audit 2026"
+    },
+    {
+      "from": "L08",
+      "label": "Siapa putuskan?"
+    },
+    {
+      "from": "L11",
+      "label": "Siasatan"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 16.15,
+      "style": "none",
+      "text": "Sebaliknya, Lunas telah memberi tarikh baru bahawa LCS1 dijangka dapat diserahkan pada April 2027. Kita harap Lunas tidak ada apa-apa lagi alasan dan kelewatan.",
+      "viz": "coldopen"
+    },
+    {
+      "id": "L02",
+      "dur": 4,
+      "style": "hook",
+      "text": "12 tahun. RM11.2 bilion. Kapal diserahkan: sifar.",
+      "hl": [
+        "sifar."
+      ],
+      "viz": "slam"
+    },
+    {
+      "id": "L03",
+      "dur": 7,
+      "text": "Julai 2014: kontrak enam kapal tempur pesisir bernilai RM9.13 bilion. Ikut jadual asal, lima daripadanya sepatutnya siap menjelang Ogos 2022.",
+      "hl": [
+        "RM9.13 bilion",
+        "Ogos 2022"
+      ],
+      "src": "Laporan PAC, Ogos 2022",
+      "viz": "fleet"
+    },
+    {
+      "id": "L04",
+      "dur": 7.5,
+      "text": "Ogos 2022, PAC mendapati RM6.08 bilion sudah dibayar, tetapi tiada satu kapal pun diserahkan.",
+      "hl": [
+        "RM6.08 bilion",
+        "tiada satu kapal pun"
+      ],
+      "src": "Laporan Jawatankuasa Kira-Kira Wang Negara, 4 Ogos 2022",
+      "viz": "pac"
+    },
+    {
+      "id": "L05",
+      "dur": 8.5,
+      "text": "Mei 2023, kontrak dipinda: lima kapal, RM11.22 bilion. Kurang satu kapal, lebih RM2 bilion.",
+      "hl": [
+        "lima kapal, RM11.22 bilion"
+      ],
+      "src": "Kontrak tambahan keenam, 26 Mei 2023",
+      "viz": "fleetcut"
+    },
+    {
+      "id": "L06",
+      "dur": 8.5,
+      "text": "Laporan Ketua Audit Negara: projek lewat 7.55%. Setakat 31 Mei, kemajuan fizikal 78.1% berbanding sasaran 85.21%.",
+      "hl": [
+        "lewat 7.55%",
+        "78.1%"
+      ],
+      "src": "LKAN 2/2026; MINDEF",
+      "viz": "build"
+    },
+    {
+      "id": "L07",
+      "dur": 9.15,
+      "style": "none",
+      "text": "Kementerian akui penerimaan pada April 2027 adalah tanpa sistem Naval Strike Missile.",
+      "viz": "clipnsm"
+    },
+    {
+      "id": "L08",
+      "dur": 13.35,
+      "style": "none",
+      "text": "Yang diluluskan oleh kerajaan mana? Ia dilakukan oleh kerajaan Yang Berhormat adalah Timbalan Menteri Pertahanan. Jadi Yang Berhormat mudah lupa, Yang Berhormat sebahagian daripada yang membuat keputusan dahulu.",
+      "viz": "cliplupa"
+    },
+    {
+      "id": "L09",
+      "dur": 15.45,
+      "style": "none",
+      "text": "Keputusan untuk menambah peruntukan projek LCS daripada 9.2 kepada 11.3 bilion… telah dibuat di bawah Kerajaan Perpaduan MADANI, iaitu melalui mesyuarat Jemaah Menteri yang dipengerusikan oleh Yang Amat Berhormat Tambun pada 19 April 2023.",
+      "viz": "clipikmal"
+    },
+    {
+      "id": "L10",
+      "dur": 8.5,
+      "text": "Rekod: April 2022, Kabinet ketika itu putuskan projek diteruskan. Mei 2023, kontrak RM11.22 bilion untuk lima kapal dimeterai.",
+      "hl": [
+        "April 2022",
+        "Mei 2023"
+      ],
+      "src": "Malay Mail, 20 Apr 2022 dan 26 Mei 2023",
+      "viz": "records"
+    },
+    {
+      "id": "L11",
+      "dur": 7,
+      "text": "Wakil kerajaan dan pembangkang kini gesa siasatan, termasuk Suruhanjaya Siasatan Diraja.",
+      "hl": [
+        "Suruhanjaya Siasatan Diraja"
+      ],
+      "src": "FMT dan The Vibes, 7 Okt 2026",
+      "viz": "reactions"
+    },
+    {
+      "id": "L12",
+      "dur": 5,
+      "style": "hook",
+      "text": "Siapa patut bertanggungjawab?",
+      "hl": [
+        "bertanggungjawab?"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L13",
+      "dur": 7,
+      "style": "credits",
+      "text": "Sumber: saluran YouTube rasmi Parlimen Malaysia (7 dan 8 Okt 2026), Laporan Ketua Audit Negara 2/2026, Laporan PAC 2022, Berita RTM, Malay Mail, FMT, The Vibes, foto Wikimedia Commons (CC BY-SA 4.0).",
+      "viz": "credits"
+    }
+  ]
+}

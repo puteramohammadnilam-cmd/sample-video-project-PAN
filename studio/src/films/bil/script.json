@@ -1,0 +1,137 @@
+{
+  "slug": "bil",
+  "title": "Bil elektrik Oktober: ada kredit?",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Dalam bil"
+    },
+    {
+      "from": "L04",
+      "label": "Kenapa"
+    },
+    {
+      "from": "L06",
+      "label": "Siapa layak"
+    },
+    {
+      "from": "L08",
+      "label": "Sampai bila"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 7,
+      "text": "Guna antara 601 hingga 800 kWj pada September? Bil Oktober anda ada kredit.",
+      "hl": [
+        "601 hingga 800 kWj",
+        "ada kredit"
+      ],
+      "viz": "gauge"
+    },
+    {
+      "id": "L02",
+      "dur": 7,
+      "text": "Bawah 600 kWj, tiada perubahan sebab memang dah dikecualikan. Atas 800 kWj, cuma SST 8% dipulangkan.",
+      "hl": [
+        "tiada perubahan",
+        "cuma SST 8%"
+      ],
+      "src": "TNB, 2 Okt 2026",
+      "viz": "gauge2"
+    },
+    {
+      "id": "L03",
+      "dur": 6,
+      "text": "Semak bil Oktober. Kredit itu muncul sebagai Pelarasan Bil (Sep 2026).",
+      "hl": [
+        "Pelarasan Bil (Sep 2026)"
+      ],
+      "src": "TNB, 2 Okt 2026",
+      "viz": "bill"
+    },
+    {
+      "id": "L04",
+      "dur": 8,
+      "text": "17 Sep: PM naikkan had daripada 600 kepada 800 kWj sebulan. Cuaca panas dan jerebu buat ramai rumah guna lebih elektrik.",
+      "hl": [
+        "600 kepada 800 kWj"
+      ],
+      "src": "Bernama, Malay Mail, 17 Sep 2026",
+      "viz": "cause"
+    },
+    {
+      "id": "L05",
+      "dur": 7.5,
+      "text": "Tiga caj dikecualikan: surcaj AFA, caj peruncitan RM10 dan SST 8%. AFA September ialah 3.67 sen bagi setiap kWj.",
+      "hl": [
+        "AFA",
+        "RM10",
+        "SST 8%"
+      ],
+      "src": "TNB; Suruhanjaya Tenaga via paultan.org",
+      "viz": "exempt"
+    },
+    {
+      "id": "L06",
+      "dur": 6.5,
+      "text": "Lebih 8 juta pengguna domestik TNB layak, kira-kira 90 peratus. Hampir sejuta daripadanya baru masuk had kali ini.",
+      "hl": [
+        "8 juta",
+        "sejuta"
+      ],
+      "src": "CEO TNB via Utusan, Media Selangor",
+      "viz": "homes"
+    },
+    {
+      "id": "L07",
+      "dur": 7.5,
+      "text": "Menurut TNB, rumah yang terkesan jimat kira-kira 13 peratus, sehingga RM47 sebulan. Surcaj AFA ditampung TNB dan dana KWIE.",
+      "hl": [
+        "RM47 sebulan"
+      ],
+      "src": "TNB via Malay Mail, Says, 17 Sep 2026",
+      "viz": "saving"
+    },
+    {
+      "id": "L08",
+      "dur": 7,
+      "text": "Perlindungan ini untuk September hingga 31 Disember 2026. Kerajaan kata akan pantau kos bahan api sebelum putuskan langkah seterusnya.",
+      "hl": [
+        "31 Disember 2026"
+      ],
+      "src": "Pejabat Perdana Menteri via Bernama",
+      "viz": "months"
+    },
+    {
+      "id": "L09",
+      "dur": 7,
+      "text": "Nak kekal dalam had? TNB sarankan guna bawah 25 kWj sehari dan set penghawa dingin 24 hingga 26°C dengan pemasa.",
+      "hl": [
+        "25 kWj sehari"
+      ],
+      "src": "TNB, 2 Okt 2026",
+      "viz": "tips"
+    },
+    {
+      "id": "L10",
+      "dur": 5.5,
+      "style": "hook",
+      "text": "Bila patut kerajaan umum nasib bil selepas Disember?",
+      "hl": [
+        "Bila patut"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L11",
+      "dur": 7.5,
+      "style": "credits",
+      "text": "Sumber: TNB (2 Okt 2026), Pejabat Perdana Menteri via Bernama (17 Sep 2026), Suruhanjaya Tenaga via paultan.org, Utusan Malaysia, Media Selangor, Sinar Harian, Malay Mail. Foto meter: Hezery99, Wikimedia Commons (domain awam).",
+      "viz": "credits"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "sfx": {
+    "ping": {"text": "Single clean sonar radar ping, bright metallic ping with a short airy tail, isolated, no music", "dur": 1.5},
+    "decode": {"text": "Fast digital data scramble glitch, short computer text decoding chatter, tight and crisp, no music", "dur": 1.0},
+    "whoosh": {"text": "Fast deep cinematic air whoosh, zoom-in transition swoosh, clean, no music", "dur": 1.0},
+    "impact": {"text": "Short deep punchy sub boom impact hit with a tiny metallic click on top, tight, no reverb", "dur": 1.0},
+    "tear": {"text": "Sheet of paper torn quickly in one rip, close up, dry", "dur": 0.8},
+    "blip": {"text": "Short soft digital UI blip beep, single, clean", "dur": 0.5},
+    "type": {"text": "Rapid soft mechanical keyboard typing burst, short, close up, dry", "dur": 1.0}
+  },
+  "music": {"prompt": "Signature cue for a breaking-news channel: dark, urgent electronic pulse at 120 BPM in D minor, sub-bass hit on every beat, tight ticking hi-hats, glitchy data blips, a sonar ping at the start of every second bar, tense synth stab, full energy from the very first second, no intro, no build, no fade out, steady and loop-friendly, no vocals", "secs": 16}
+}

@@ -1,0 +1,26 @@
+Malaysia Airlines berkata data sebahagian pelanggannya mungkin terjejas dalam insiden siber di Amadeus, syarikat yang mengurus sistem tempahannya.
+
+Dalam kenyataan di laman webnya pada Sabtu, 31 Oktober, MAS berkata insiden itu mungkin membabitkan maklumat pelanggan yang diproses melalui Amadeus antara Ogos 2023 dan September 2026. Sistem IT MAS sendiri tidak diceroboh, dan setakat ini tiada bukti maklumat kewangan dicapai.
+
+Japan Airlines mengumumkan kira-kira 92,000 pelanggannya terjejas. Bagi 2,000 daripadanya, nombor pasport turut terlibat. JAL sudah menghubungi mereka melalui e-mel.
+
+Cathay Pacific pula berkata sekitar 53,000 tempahannya terjejas, dan pelanggan akan dimaklumkan seorang demi seorang. Kedua-duanya membuat kenyataan pada 30 Oktober.
+
+Kenyataan MAS tidak menyebut berapa pelanggan terjejas, data apa yang terlibat, atau sama ada pelanggan akan dimaklumkan secara terus.
+
+Di bawah pindaan Akta Perlindungan Data Peribadi 2024 dan garis panduan Pesuruhjaya, kebocoran yang boleh mendatangkan kemudaratan ketara, atau melibatkan lebih 1,000 orang, mesti dilaporkan kepada Pesuruhjaya dalam 72 jam selepas syarikat dimaklumkan. Jika ada kemudaratan ketara, pelanggan terjejas perlu diberitahu secara terus dalam tujuh hari selepas itu.
+
+Jangan beri nombor kad atau kod OTP kepada sesiapa yang menghubungi anda tentang tempahan. Semak tempahan terus di laman atau aplikasi rasmi MAS.
+
+Bila patut MAS beritahu berapa pelanggan terjejas?
+
+Sumber:
+https://www.malaysiaairlines.com/my/en/mh-media-centre/important-for-you/cybersecurity-incident-third-party-technology-provider.html
+https://www.jal.co.jp/en-jp/news/general/2026/other/261028.html
+https://www.cathaypacific.com/cx/en_AE/latest-news/security-and-operational-changes/personal-data-security.html
+https://amadeus.com/en/industry-messaging/amadeus-statement-oct
+https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf
+
+Foto: Masakatsu Ukon, CC BY-SA 2.0, Wikimedia Commons.
+
+#Paksi #PaksiFokus #PaksiPengguna #MalaysiaAirlines #MAS

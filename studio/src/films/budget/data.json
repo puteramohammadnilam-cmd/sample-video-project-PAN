@@ -1,0 +1,35 @@
+{
+  "_note": "Budget 2026 = verified baseline (research/budget_facts.md). Fill y2027 from MOF documents after tabling on 9 Oct 2026; leave null until verified.",
+  "y2026": {
+    "HEADLINE": 470.0,
+    "CORE": 419.2,
+    "OE": 338.2,
+    "DE": 81.0,
+    "NONFED": 50.8,
+    "DSC": 58.3,
+    "EMOL": 109.4,
+    "SUBS": 49.0,
+    "RETIRE": 42.8,
+    "SUPPLIES": 40.3,
+    "REV": 343.1,
+    "DEF_PCT": 3.5,
+    "DEF_RM": 74.6,
+    "MOE": 66.2
+  },
+  "y2027": {
+    "HEADLINE": null,
+    "CORE": null,
+    "OE": null,
+    "DE": null,
+    "NONFED": null,
+    "DSC": null,
+    "EMOL": null,
+    "SUBS": null,
+    "RETIRE": null,
+    "SUPPLIES": null,
+    "REV": null,
+    "DEF_PCT": null,
+    "DEF_RM": null,
+    "MOE": null
+  }
+}

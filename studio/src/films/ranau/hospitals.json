@@ -1,0 +1,127 @@
+[
+ {
+  "name": "Queen Elizabeth",
+  "lat": 5.9566,
+  "lon": 116.0733,
+  "geo": "hospital"
+ },
+ {
+  "name": "Ranau",
+  "lat": 5.9542,
+  "lon": 116.6709,
+  "geo": "hospital",
+  "noShow": 86
+ },
+ {
+  "name": "Beaufort",
+  "lat": 5.351,
+  "lon": 115.7406,
+  "geo": "hospital",
+  "noShow": 86
+ },
+ {
+  "name": "Papar",
+  "lat": 5.7268,
+  "lon": 115.9238,
+  "geo": "hospital",
+  "noShow": 100
+ },
+ {
+  "name": "Tenom",
+  "lat": 5.1233,
+  "lon": 115.9413,
+  "geo": "hospital",
+  "noShow": 100
+ },
+ {
+  "name": "Sipitang",
+  "lat": 5.0971,
+  "lon": 115.5609,
+  "geo": "hospital",
+  "noShow": 100
+ },
+ {
+  "name": "Beluran",
+  "lat": 5.8935,
+  "lon": 117.555,
+  "geo": "hospital",
+  "noShow": 100
+ },
+ {
+  "name": "Kunak",
+  "lat": 4.6775,
+  "lon": 118.232,
+  "geo": "hospital",
+  "noShow": 100
+ },
+ {
+  "name": "Tawau",
+  "lat": 4.2496,
+  "lon": 117.8802,
+  "geo": "hospital",
+  "noShow": 80
+ },
+ {
+  "name": "Kota Belud",
+  "lat": 6.3465,
+  "lon": 116.4258,
+  "geo": "hospital",
+  "noShow": 80
+ },
+ {
+  "name": "Pitas",
+  "lat": 6.7113,
+  "lon": 117.0287,
+  "geo": "hospital",
+  "noShow": 80
+ },
+ {
+  "name": "Kinabatangan",
+  "lat": 5.5847,
+  "lon": 117.8506,
+  "geo": "hospital",
+  "noShow": 80
+ },
+ {
+  "name": "Lahad Datu",
+  "lat": 5.0265,
+  "lon": 118.3135,
+  "geo": "hospital",
+  "noShow": 67
+ },
+ {
+  "name": "Kuala Penyu",
+  "lat": 5.4402,
+  "lon": 115.4949,
+  "geo": "town",
+  "noShow": 67
+ },
+ {
+  "name": "Semporna",
+  "lat": 4.4827,
+  "lon": 118.6048,
+  "geo": "hospital",
+  "noShow": 57
+ },
+ {
+  "name": "Kota Marudu",
+  "lat": 6.4574,
+  "lon": 116.774,
+  "geo": "hospital",
+  "noShow": 50
+ },
+ {
+  "name": "Kudat",
+  "lat": 6.9078,
+  "lon": 116.8378,
+  "geo": "hospital",
+  "noShow": 33
+ },
+ {
+  "name": "Tambunan",
+  "lat": 5.6831,
+  "lon": 116.3713,
+  "geo": "hospital",
+  "noShow": 0
+ }
+]

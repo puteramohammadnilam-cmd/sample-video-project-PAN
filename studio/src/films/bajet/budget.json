@@ -1,0 +1,301 @@
+{
+ "total": 461840000000,
+ "total2026": 421202000000,
+ "pop": 34400000,
+ "perPerson": 13426,
+ "receipt": [
+  {
+   "label": "Pendidikan",
+   "rm": 68988501800,
+   "code": "B.63",
+   "pp": 2005
+  },
+  {
+   "label": "Bayaran hutang negara",
+   "rm": 61013000000,
+   "code": "T.13",
+   "pp": 1774
+  },
+  {
+   "label": "Subsidi & bantuan tunai",
+   "rm": 53027602200,
+   "code": "B.11 020500",
+   "pp": 1542
+  },
+  {
+   "label": "Kesihatan",
+   "rm": 47704298800,
+   "code": "B.42",
+   "pp": 1387
+  },
+  {
+   "label": "Pencen & ganjaran",
+   "rm": 44000000000,
+   "code": "T.14",
+   "pp": 1279
+  },
+  {
+   "label": "Pertahanan",
+   "rm": 22108217000,
+   "code": "B.60",
+   "pp": 643
+  },
+  {
+   "label": "Dalam Negeri",
+   "rm": 21982691300,
+   "code": "B.62",
+   "pp": 639
+  },
+  {
+   "label": "Pendidikan Tinggi",
+   "rm": 19085572100,
+   "code": "B.64",
+   "pp": 555
+  },
+  {
+   "label": "Lain-lain",
+   "rm": 123930116800,
+   "code": "baki",
+   "pp": 3602
+  }
+ ],
+ "components": [
+  {
+   "label": "Bekalan",
+   "sub": "kementerian & jabatan",
+   "rm": 261379298500,
+   "pct": 56.6
+  },
+  {
+   "label": "Tanggungan",
+   "sub": "hutang, pencen & lain-lain",
+   "rm": 115460701500,
+   "pct": 25.0
+  },
+  {
+   "label": "Pembangunan",
+   "sub": "projek pembangunan",
+   "rm": 85000000000,
+   "pct": 18.4
+  }
+ ],
+ "maksud": [
+  {
+   "code": "B.1",
+   "name": "PARLIMEN MALAYSIA",
+   "rm": 196784000
+  },
+  {
+   "code": "B.2",
+   "name": "PEJABAT PENYIMPAN MOHOR BESAR RAJA-RAJA",
+   "rm": 5401100
+  },
+  {
+   "code": "B.3",
+   "name": "JABATAN AUDIT NEGARA",
+   "rm": 224577100
+  },
+  {
+   "code": "B.4",
+   "name": "SURUHANJAYA PILIHAN RAYA",
+   "rm": 1178311100
+  },
+  {
+   "code": "B.5",
+   "name": "SURUHANJAYA PERKHIDMATAN AWAM",
+   "rm": 57791600
+  },
+  {
+   "code": "B.6",
+   "name": "JABATAN PERDANA MENTERI",
+   "rm": 11609330200
+  },
+  {
+   "code": "B.7",
+   "name": "JABATAN PERKHIDMATAN AWAM",
+   "rm": 1699211400
+  },
+  {
+   "code": "B.8",
+   "name": "JABATAN PEGUAM NEGARA",
+   "rm": 302026300
+  },
+  {
+   "code": "B.9",
+   "name": "SURUHANJAYA PENCEGAHAN RASUAH MALAYSIA",
+   "rm": 409747600
+  },
+  {
+   "code": "B.10",
+   "name": "PERBENDAHARAAN",
+   "rm": 8025205400
+  },
+  {
+   "code": "B.11",
+   "name": "PERKHIDMATAN AM PERBENDAHARAAN",
+   "rm": 61479001500
+  },
+  {
+   "code": "B.12",
+   "name": "PERUNTUKAN KEPADA KUMPULAN WANG TERKANUN",
+   "rm": 1979020400
+  },
+  {
+   "code": "B.13",
+   "name": "KEMENTERIAN LUAR NEGERI",
+   "rm": 1212144700
+  },
+  {
+   "code": "B.14",
+   "name": "KEMENTERIAN PERPADUAN NEGARA",
+   "rm": 858794400
+  },
+  {
+   "code": "B.15",
+   "name": "KEMENTERIAN EKONOMI",
+   "rm": 2764365500
+  },
+  {
+   "code": "B.20",
+   "name": "KEMENTERIAN PERLADANGAN DAN KOMODITI",
+   "rm": 818023800
+  },
+  {
+   "code": "B.21",
+   "name": "KEMENTERIAN PERTANIAN DAN KETERJAMINAN MAKANAN",
+   "rm": 6918863200
+  },
+  {
+   "code": "B.22",
+   "name": "KEMENTERIAN KEMAJUAN DESA DAN WILAYAH",
+   "rm": 12682692600
+  },
+  {
+   "code": "B.23",
+   "name": "KEMENTERIAN SUMBER ASLI DAN KELESTARIAN ALAM",
+   "rm": 2508821500
+  },
+  {
+   "code": "B.24",
+   "name": "KEMENTERIAN PELABURAN, PERDAGANGAN DAN INDUSTRI",
+   "rm": 1976267500
+  },
+  {
+   "code": "B.25",
+   "name": "KEMENTERIAN PERDAGANGAN DALAM NEGERI DAN KOS SARA HIDUP",
+   "rm": 2366037400
+  },
+  {
+   "code": "B.26",
+   "name": "KEMENTERIAN PEMBANGUNAN USAHAWAN DAN KOPERASI",
+   "rm": 1028448500
+  },
+  {
+   "code": "B.27",
+   "name": "KEMENTERIAN KERJA RAYA",
+   "rm": 10882226100
+  },
+  {
+   "code": "B.28",
+   "name": "KEMENTERIAN PENGANGKUTAN",
+   "rm": 7072393600
+  },
+  {
+   "code": "B.30",
+   "name": "KEMENTERIAN SAINS, TEKNOLOGI DAN INOVASI",
+   "rm": 1292392000
+  },
+  {
+   "code": "B.31",
+   "name": "KEMENTERIAN PELANCONGAN, SENI DAN BUDAYA",
+   "rm": 1768982700
+  },
+  {
+   "code": "B.33",
+   "name": "KEMENTERIAN PERALIHAN TENAGA DAN TRANSFORMASI AIR",
+   "rm": 5329612900
+  },
+  {
+   "code": "B.40",
+   "name": "SURUHANJAYA PERKHIDMATAN PENDIDIKAN",
+   "rm": 26049200
+  },
+  {
+   "code": "B.42",
+   "name": "KEMENTERIAN KESIHATAN",
+   "rm": 47704298800
+  },
+  {
+   "code": "B.43",
+   "name": "KEMENTERIAN PERUMAHAN DAN KERAJAAN TEMPATAN",
+   "rm": 6355599800
+  },
+  {
+   "code": "B.45",
+   "name": "KEMENTERIAN BELIA DAN SUKAN",
+   "rm": 1212696800
+  },
+  {
+   "code": "B.46",
+   "name": "KEMENTERIAN SUMBER MANUSIA",
+   "rm": 1938372900
+  },
+  {
+   "code": "B.47",
+   "name": "KEMENTERIAN KOMUNIKASI",
+   "rm": 2613508700
+  },
+  {
+   "code": "B.48",
+   "name": "KEMENTERIAN PEMBANGUNAN WANITA, KELUARGA DAN MASYARAKAT",
+   "rm": 4355170600
+  },
+  {
+   "code": "B.50",
+   "name": "KEMENTERIAN DIGITAL",
+   "rm": 1362145400
+  },
+  {
+   "code": "B.60",
+   "name": "KEMENTERIAN PERTAHANAN",
+   "rm": 22108217000
+  },
+  {
+   "code": "B.62",
+   "name": "KEMENTERIAN DALAM NEGERI",
+   "rm": 21982691300
+  },
+  {
+   "code": "B.63",
+   "name": "KEMENTERIAN PENDIDIKAN",
+   "rm": 68988501800
+  },
+  {
+   "code": "B.64",
+   "name": "KEMENTERIAN PENDIDIKAN TINGGI",
+   "rm": 19085572100
+  }
+ ],
+ "extra": [
+  {
+   "code": "T.13",
+   "name": "PERBELANJAAN KERANA HUTANG NEGARA",
+   "rm": 61013000000
+  },
+  {
+   "code": "T.14",
+   "name": "PENCEN, ELAUN BERSARA DAN GANJARAN",
+   "rm": 44000000000
+  },
+  {
+   "code": "T.12",
+   "name": "PERBENDAHARAAN (TANGGUNGAN)",
+   "rm": 10261912000
+  },
+  {
+   "code": "P.70",
+   "name": "SIMPANAN LUAR JANGKA",
+   "rm": 2000000000
+  }
+ ]
+}

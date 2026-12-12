@@ -1,0 +1,109 @@
+- [PAKSI silent film format](paksi-silent-film-format.md) — no-narrator films: ChatGPT images + ElevenLabs SFX/music, f1sepang template
+- [No teaser chips](feedback-no-teaser-chips.md) — user rejects 'Di hujung video…' open-loop text; keep lines on the main story
+- [PAKSI brand palette](paksi-brand-palette.md) — amber #FFB000 on #050505 locked as primary for all films (9 Oct 2026)
+- [PAKSI asset rules](paksi-asset-rules.md) — since 12 Oct 2026: use any pictures/logos without asking (user handles legal); credit + log; no AI faces
+- [PAKSI video clips](paksi-video-clips.md) — yt-dlp(py3.12+node) + captions/Whisper word timings for official speech clips; PDF doc-zoom
+- [House style = Cukai film + auto captions](feedback-house-style-cukai.md) — every future film follows films/cukai structure; always deliver post_short.txt caption
+- [0.5 s cover card](feedback-cover-frame.md) — every film opens with a static topic-photo cover (components/silent/Cover.tsx); 3:4 grid-safe
+- [Push creative each film](feedback-push-creative-each-film.md) — Evidence Lab (films/sara) is benchmark; lead each film with bold upgrade ideas, avoid cloning last film
+- [Audio must be 48 kHz](feedback-audio-48k.md) — loudnorm left AAC at 96 kHz → silent on phone; always finish with tools/finish.sh
+- [Follow CTA in every film](feedback-follow-cta.md) — FollowCard end card + mid pill (engine); handle @paksinews (TikTok/IG/Threads, default HANDLE in Follow.tsx)
+- [Topic freshness](feedback-topic-freshness.md) — check past posts first; no repeat of still-circulating topics (jerebu IPU 180 viral); overlap/freshness note goes FIRST in pitches
+- [Myanmar stance](feedback-myanmar-stance.md) — Myanmar topics Malaysia-first, never sympathetic to deportees; critics brief, govt last word, tense score
+- [Closing question playbook](feedback-closing-question.md) — ASK user to OK the end question before final render; "Bila/Siapa + patut …?"; no yes/no; "Kenapa" only special cases
+- [Output folders](feedback-output-folders.md) — studio/out/<date>_<Title>/ per video: mp4s, cover, both captions, _raw/; old outputs → Trash, never rm; delivery message always gives clickable folder + pack links
+- [Editorial playbook](feedback-editorial-playbook.md) — hook numbers-first; cover by topic; Malaysia-first PATI & neighbours; accountability politics; 3R official-only; strong words only if proven; length by topic
+- [PAKSI 3D terrain](paksi-3d-terrain.md) — AWS terrarium tiles → R3F relief + flood path; use useLoader for textures in ThreeCanvas
+- [Key-message check](feedback-key-message-check.md) — every scene must serve the one-line message; pay off cover/hook promise; show question premise on screen
+- [Trending sound workflow](paksi-trending-sound.md) — personal TikTok acct (full library); deliver _nomusic export, user adds trending sound in-app; never bake in downloaded songs
+- [Content queue](paksi-content-queue.md) — every delivered post to 15 Nov 2026 with device, length, follow-ups (DUN Negeri Sembilan 26 Nov); read before any freshness check
+- [PAKSI RADAR](paksi-short-edition.md) — 16 s globe-loop breaking shorts (Netwatch style); engine studio/src/films/radar; source links on screen at end; new shorts: motion:'grammar' (headline frame 0, speed blur, ≤28 s)
+- [Animate subject on map](feedback-animate-subject-on-map.md) — e.g. plane flyby for jet/flight stories; illustrative path stays inside stated area
+- [Slower camera](feedback-slower-camera.md) — map pan/zoom/rotate too fast for user; dive ≥2.4 s, sine easing, fewer hops
+- [Reading time](feedback-reading-time.md) — check words vs seconds (~3 w/s); user prefers longer video (24 s) over cutting text
+- [No-music only + reuse SFX](feedback-nomusic-reuse-sfx.md) — deliver only _nomusic; reuse existing 112 SFX, no new ElevenLabs unless nothing fits (ask first)
+- [Emblems & flags by default](feedback-emblems-flags-default.md) — every negeri/negara shown gets its seal (IG style, `seals:` + emblems.json); Malaysia = Jalur Gemilang crescent/star, never Jata Negara
+- [Design placement](feedback-design-placement.md) — place logos/emblems/photos like a designer: one treatment, hierarchy, ≥70 px chips, clear of date/logo/text/TikTok rail
+- [People photos](feedback-people-photos.md) — latest available (current look/title), beautiful (sharp, neutral face), mood-appropriate; credit
+- [PAKSI Radar posts](paksi-radar-posts.md) — quick Radar news posts exist outside studio/out (e.g. Riyadh attack); count them for freshness; films take the next angle
+- [Pitch by format](feedback-pitch-by-format.md) — label pitches RADAR (short breaking) vs FOKUS (deep dive, was FILEM); big stories can get both
+- [Local RADAR creative](feedback-local-radar-creative.md) — Pahang scam trio = minimum bar; bolder each time; 3D relief, light columns, rail, streams, odometer, beat-synced phonk
+- [Reply in English](feedback-reply-in-english.md) — chat replies in English (13 Oct 2026); on-screen/caption content stays Malay/Manglish
+- [Fast research](feedback-fast-research.md) — time-box research agents ~10–15 min, narrow scope, 2–3 parallel agents, write file incrementally; 70-min wait was unacceptable
+- [User-supplied songs](feedback-user-supplied-songs.md) — songs user drops in ~/Downloads → beat-synced music version + still deliver _nomusic
+- [No AI tells](feedback-no-ai-tells.md) — the house writing-style rules + tools/slop.py lint; sameness columns in _video-log.md (last 5 posts); real-artifact gate; keep honesty labels
+- [1080p only](feedback-1080p-only.md) — since 14 Oct 2026: no _mobile copies; NO_MOBILE=1 tools/finish.sh; any re-encode forces H.264 level 4.2 (level 5.0 would not open on phone, 8 Nov)
+- [Fact audit before render](feedback-fact-audit.md) — claim table per on-screen line, event dates not article dates, 48 h news re-check; re-fetch sources verbatim before render, outlets change numbers silently
+- [Plain labels](feedback-plain-labels.md) — no code words like "PILIH"/"SAHKAN" with legends; boards use standalone words, conditions as full sentences
+- [Natural wording](feedback-natural-wording.md) — 'full refund' not 'refund penuh'; 'pindah ke MAS' not 'dialih'; never soften batal to ditangguh; 'kosong' not 'sifar'
+- [PAKSI KUPAS series](paksi-kupas-series.md) — multi-part explainer segment (15 Oct 2026), PISA first; MW2 mission-briefing intro; open-ended parts
+- [Song rotation](feedback-song-rotation.md) — different song every video, recycle only after 3–4 videos; song log inside
+- [Pitch timing = now](feedback-pitch-timing-now.md) — "what next" means post today, 1–2 h after the last post (RADAR-size #1); never rank a wait-for-tomorrow pick #1; check weekdays with cal
+- [Double check routine](feedback-double-check-routine.md) — "double check" = re-audit facts + frames + captions, judge boldness, build fixed bolder v2 unasked
+- [Long-term mission](feedback-long-term-mission.md) — not chasing virality; make whatever is useful to rakyat; data shapes packaging, never drops useful topics
+- [Series library (future only)](paksi-series-library.md) — from 16 Oct: paper luggage-tag SeriesLabel (SIRI PAKSI, series, #topic; never like story chips) + #Paksi<Series> #Paksi<Topic>, NEW posts only
+- [Literal motion](feedback-motion-literal.md) — motion AND pictures/words must read unexplained: no umbrella-type metaphors, no jargon like 'hujung ke hujung'; timeline slides + rolling numbers yes, push-through-digit metaphors no; no overlapping scenes, no RM0 counters
+- [Motion grammar](paksi-motion-grammar.md) — new FOKUS/KUPAS: motion:'grammar' + timeline rail in makeSilentFilm; lib/motion easing, RollingNumber, DirBlur (not CameraMotionBlur in films); MarkWipe chapters, reveal:true hush+hit, cover.at:'end'; old films untouched
+- [Blender pipeline + bridge](paksi-blender.md) — Blender 5.2 headless terrain/OSM city; shot:<name> → public/blender/<name>/shot.mp4 + anchors.json, <BlenderShot> + useShotAnchor pins; gotchas inside
+- [Beat sync](paksi-beat-sync.md) — tools/beatmap.py from the TikTok segment start → opt-in `beats: {map}` on RADAR Story / grammar SilentConfig puts dives, stamps, cards, line starts on the beat; user adds same sound in-app
+- [Key visual v2](feedback-key-visual-v2.md) — DEFAULT for new RADARs since 17 Oct: look:'v2' + coverCard (rotate A/B/C), type floor, sans headlines, amber budget for UI only; KEEP old amber map look
+- [Belltake study](ref-belltake-format.md) — @belltake.social 17 Oct: drawn look → ink-line 3D kit (films/inkline/Ink.tsx) on black + amber, text-only storytelling explainers for transport stories; etch.py rejected
+- [Decision context](feedback-decision-context.md) — no press-release-only RADARs: pair the news with the viewer's decision (conflicting official advice, what to do); MAS-only was 'too simplistic' 17 Oct
+- [Review lessons](feedback-review-lessons.md) — run BEFORE every delivery: ≤3 words/s, say the why, explain every number, origin+destination in frame, labels clear, cover at front, honest verdict first
+- [Full pitch in text](feedback-full-pitch-text.md) — pitches written out in full in the message, never only in the end-of-turn box (user: "why so short", 18 Oct)
+- [Topic approval first](feedback-topic-approval-first.md) — always pitch and wait for the pick before building, even on "insert it right now"
+- [RADAR DUNIA roundup](paksi-radar-dunia-roundup.md) — 3 world stories + Malaysia link, one-take globe, country seals each stop, ends "Berita dunia dalam 1 minit… Selesai"
+- [PAKSI skills](paksi-skills.md) — /paksi-pitch, /paksi-audit, /paksi-deliver hold the checklists (23 Oct 2026); update skill + memory together
+- [3D physics rule](feedback-3d-physics.md) — 3D objects never pass through each other, stay grounded, no instant moves; assertPhysics + fall() in components/three/physics.ts
+- [Moving background](feedback-moving-background.md) — no static frames: camera path under every beat, data scrims ~0.8, rows above y 870 (text-block shade)
+- [Calm intro](feedback-calm-intro.md) — user hates rushed openings: seal ≥2.6 s on a sharp still map, pins held ≥1.2 s; Story intro: 'calm' (engine-checked)
+- [Stage tall](feedback-stage-tall.md) — DEFAULT for new RADARs since 30 Oct 2026: stage:'tall' (bigger stage, tag → chip) + 3D hero contrast; ref stories_lpg_tall.tsx
+- [Locator dive](feedback-locator-dive.md) — DEFAULT for new RADARs since 30 Oct 2026: Story locator (ladder, ring, box→3D frame, anchors+measured line, sharp pins) + z12/z14 satellite; moveRule bans empty dives
+- [Map HD](feedback-map-hd.md) — DEFAULT new RADARs since 1 Nov 2026: close patch Esri z16 via tools/sat_tex.py + Story map:'hd' (mapRule); never 30 m DEM / Sentinel-2 under a close dive
+- [Parallel agents](feedback-parallel-agents.md) — split multi-step builds into background agents, model by difficulty (Sonnet code, Haiku lookups), main thread integrates
+- [State dive](feedback-state-dive.md) — DEFAULT new RADARs since 1 Nov 2026: whole-negeri open (stateView, 16 prebuilt) + seamless tone-matched dive (tools/state_tex.py dive) + 3D relief (relief: diveRelief) with pins on true ground; template stories_state_dive.tsx
+- [Mission briefing](paksi-mission-briefing.md) — DEFAULT new RADARs since 2 Nov 2026, auto-picked (tone/night/orbit/dossier): mission layer: dive readouts, landing title, lock-on, calm tier, orbit, dossier, night lights; fake demos in demo/missionDemo.tsx
+- [Summary styles](feedback-summary-styles.md) — DEFAULT since 2 Nov 2026, auto-picked, RADAR 1–2 beats: new RADARs close with Story.summary beats (log/map/known/panel) picked by story detail, chained when useful; question on last beat
+- [News scan sources](paksi-news-scan-sources.md) — WebFetch FMT/Star/Kosmo/Sinar/Al Jazeera section pages for dated headlines; generic WebSearch = SEO junk; Malay Mail, Bernama, BBC fail
+- [Full sentences, casual](feedback-full-sentences-casual.md) — on-screen lines + captions are full sentences in casual Malay with natural English (budget, present, skill); lengthen the beat, never clip words; 3 Nov 2026
+- [No kau, aku, awak](feedback-no-kau-aku.md) — on screen, covers, captions use saya, anda, kita (anda since 19 Nov 2026); slop.py fails on kau, aku, awak
+- [Sound kit](paksi-sound-picker.md) — DEFAULT new posts since 4 Nov 2026: only 32 Tactical + Stealth sounds, `kit: {style, seed}` (lib/sfxKit.ts); Claude picks style by topic; old films untouched
+- [Censored Israel names](feedback-censored-israel-names.md) — on screen and captions Isra*el, Netany*hu (5 Nov 2026, roundup); no Israel seal or flag; costs search on those words
+- [Analogy needs ideology](feedback-analogy-ideology.md) — foreign winner + fahaman + closest Malaysian match + where it breaks; candidate vs party on hot-button issues; check the user's example before using it (5 Nov 2026)
+- [Politik room](paksi-politik-room.md) — FOKUS POLITIK 24 jam kit (films/politik, 14 Nov 2026): 8 live screens on a CSS-3D octagon, one turn, BERLAKU or CAKAP stamps, tally ending
+- [War-room party table](paksi-party-table.md) — films/pilihanraya 3D table for foreign politics; audit against the brief before full render; patch by section render + splice
+- [V-Party expert data](ref-vparty-data.md) — scores Malaysian + foreign parties on one scale (religion, economy, LGBT), 2018; check before placing any party
+- [ORBIT open](paksi-orbit-open.md) — user's "Mapped" ref 6 Nov 2026: whole Malaysia outlined + flag chip, state seal style 'orbit' (fill, emblem, flag, name, yellow note), then stateView; template stories_scamsarawak.tsx
+- [No toll discounts](feedback-no-toll-discount.md) — user finds festive toll-discount / free-toll topics cliche (6 Nov 2026); never pitch them
+- [AGC law text](ref-agc-law-text.md) — official Act text for document zooms: lom.agc.gov.my; Akta 574 English only, crop with PyMuPDF
+- [Page screenshots](ref-page-screenshot.md) — headless Edge for official-page real artifacts (Remotion shell hangs); crop Jata Negara; met.gov.my warning is real HTML
+- [Assets wiped 10 Nov](paksi-assets-wiped.md) — public/radar, research/geo, old out folders + 9 public JSON gone; full Root won't bundle, render via single-comp entry (src/index.pertak.ts)
+- [Check story filename](feedback-check-story-filename.md) — ls the slug before writing stories_<slug>.tsx; overwrote Iskandar story 11 Nov, recovered from webpack cache packs
+- [Recent news = 24 h titles](feedback-recent-news-titles.md) — "recent news" ask: last 24 h, unposted, titles only; DEFAULT layout since 14 Nov 2026: by category, then RADAR vs FOKUS, 🔥 viral marks; full pitch only after pick
+- [Roundup 5 s per country](feedback-roundup-5s-per-country.md) — multi-country roundups: ~5 s each, seal + card together, viewers pause to read; overrides 3 w/s for roundup cards
+- [RADAR may run long](feedback-radar-over-30-ask.md) — since 15 Nov 2026: topic needs >30 s for viewers to understand → build it longer, no ask; say length + why in pitch; 30 s stays default when a clear cut fits
+- [3D set v2 = default](paksi-3d-set-v2.md) — DEFAULT new 3D sets since 14 Nov 2026 (user-approved): kit films/inkline/kit/SetKit.tsx, rules components/three/takeRules.ts (assertCamera 2 m, assertLabels), painted plate words, toned ground; ref scene films/cipfokusv2
+- [Flag foreign stories](feedback-flag-foreign-stories.md) — pure world story with no Malaysia link: say so and get OK before building; tag world items in titles lists (Hungary, 14 Nov 2026)
+- [Inform, not quiz](feedback-inform-not-quiz.md) — 'different delivery' = new visual container, story still told as facts; quiz/teka-dulu rejected 15 Nov 2026; sign-off ending is an option
+- [New delivery kits](paksi-new-delivery-kits.md) — 15 Nov 2026: seat chamber (films/kuiz), lock-screen notifications (films/notif), boarding pass (films/airborneo); single-comp entries; no macOS timeout
+- [Drive upload limits](ref-drive-upload.md) — Drive MCP caps payload at 10,000,000 bytes incl. base64 (raw ≤ ~7.2 MB; 30 s preview at ~1.7 Mbps fits); 25 MB SendUserFile videos failed on phone (15 Nov 2026)
+- [KLN statements](ref-kln-statements.md) — Wisma Putra lines: kln.gov.my home press list + helpline via built-in browser (fetch/curl fail TLS); advisory page stale
+- [Photos of actors](feedback-photos-of-actors.md) — statement-heavy films: each card gets the speaker's photo or building with name; 3R: only officially recognised office holders (15 Nov 2026)
+- [EPF 13F at SEC](ref-epf-13f.md) — KWSP files Form 13F (CIK 1600177) quarterly: primary dated source for its US stocks; parse + screenshot recipe, deadlines, caveat
+- [Netizen Q&A pass](feedback-netizen-qa.md) — before a FOKUS render: list viewers' questions, 3 agents answer, verify, change story, show user before rendering (16 Nov 2026)
+- [Fable review](feedback-fable-review.md) — "advisor mode" = Fable 5.2 (model fable) checks plan + stills for every piece; caught misattribution 17 Nov
+- [Codex images](ref-codex-images.md) — ChatGPT-plan images from Claude: tools/codex_img.sh "prompt" out.png [refs] via Codex bundled in ChatGPT.app; ~70–100 s each
+- [National map = one country](feedback-national-map-one-country.md) — nationwide story: whole Malaysia lit as one, one chip, push-in; no state seal/zoom unless the story is that state (SARA v1 rejected 17 Nov)
+- [Edisi Khas closing](feedback-edisi-khas-closing.md) — series parts end "Bahagian <topik> selesai." + "Ikuti kami untuk segmen yang seterusnya."; no question, no part count (19 Nov 2026)
+- [Codex plates by default](paksi-codex-plates.md) — offer/use Codex-generated plates and illustrations in films unasked (19 Nov 2026); labelled ILUSTRASI only, never AI wording (19 Nov 2026)
+- [MB clip in every part](feedback-mb-clip-every-part.md) — speech-series parts carry the speaker's real live clip, face if on camera else audio over slide; batch parts in parallel (19 Nov 2026)
+- [No AI wording](feedback-no-ai-wording.md) — never "dijana AI"/AI-made in video, cover or captions; generated pictures labelled ILUSTRASI only (19 Nov 2026)
+- [10 MB pair](feedback-10mb-pair.md) — since 20 Nov 2026 each post also gets 1080p under 10 MB in two types: _nomusic_10mb + _phonk_10mb (own track per video) in <folder>/10mb/
+- [Three packs per post](feedback-three-packs.md) — since 22 Nov 2026: 1_NO_MUSIC (TikTok), 2_MUSIC (copyright-free), 3_IG (PAKSI motion carousel); tools/organize.py sorts; IG posted by hand
+- [Netizen reactions when thin](feedback-netizen-reactions.md) — user wants FB comment reactions in thin stories (23 Nov 2026); label REAKSI NETIZEN, BUKAN BUKTI + count, 3 balanced bubbles, never as proof
+- [Cite every claim](feedback-cite-every-claim.md) — law/minors/deaths/allegation posts: SUMBER chip under every on-screen claim, DIKIRA PAKSI for own sums (24 Nov 2026)
+- [Disk: recheck, keep going](feedback-disk-recheck.md) — ENOSPC is usually a bundle-copy peak: clear own bundle, df, retry; never stop to wait; studio/bundle_once.mjs (4 Dec 2026)
+- [One idea per scene](feedback-one-idea-per-scene.md) — never cram lanes/dates/facts into one card; split into big single-fact cards (SPM calendar 0:41, 4 Dec 2026)
+- [DBP standard Malay](feedback-dbp-malay.md) — since 5 Dis 2026 all on-screen lines, covers, captions follow DBP (PRPM, Tatabahasa Dewan): tidak not tak, DBP terms over English; overrides casual English-mix
+- [Hook Lab 6 Dis](paksi-hook-lab.md) — v2 = fix the MAP opening (first 6 s): M1 terjun / M2 peta+bukti / M3 orbit; Fable: M2 default nationwide; awaiting pick
+- [RADAR LITE BERITA](paksi-radar-lite.md) — Netwatch fly-in + orbit country (state: dive + orbit), title + one paragraph by sentence, liteStat second beat, no question, citations only; optional SIARAN bulletin wrapper (bulletin.tsx); template stories_lite.tsx; awaiting pick

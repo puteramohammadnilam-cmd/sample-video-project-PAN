@@ -1,0 +1,224 @@
+[
+  {
+    "term": "PAKSI",
+    "say": "Paksi",
+    "type": "name",
+    "note": "Nama platform, disebut sebagai perkataan."
+  },
+  {
+    "term": "MOF",
+    "say": "M O F",
+    "type": "acronym",
+    "note": "Kementerian Kewangan; sebut huruf berasingan. Sudah ditulis berjarak dalam speak."
+  },
+  {
+    "term": "GLIC",
+    "say": "G L I C",
+    "type": "acronym",
+    "note": "Government-linked investment companies; sebut huruf berasingan."
+  },
+  {
+    "term": "MKD",
+    "say": "M K D",
+    "type": "acronym",
+    "note": "Menteri Kewangan Diperbadankan; sebut huruf berasingan."
+  },
+  {
+    "term": "RM",
+    "say": "ringgit",
+    "type": "currency",
+    "note": "Dalam speak, jumlah wang sudah dieja penuh dengan ringgit di hujung. Tiada penggantian diperlukan."
+  },
+  {
+    "term": "3.30",
+    "say": "tiga setengah",
+    "type": "time",
+    "note": "Dalam frasa jam 3.30 petang, bermaksud jam tiga setengah petang."
+  },
+  {
+    "term": "Perdana Menteri",
+    "say": "Perdana Menteri",
+    "type": "title",
+    "note": "Kekalkan sebutan Melayu standard; gelaran institusi, tanpa nama individu."
+  },
+  {
+    "term": "Menteri Kewangan",
+    "say": "Menteri Kewangan",
+    "type": "title",
+    "note": "Kekalkan sebutan Melayu standard."
+  },
+  {
+    "term": "Perkenan Diraja",
+    "say": "Perkenan Diraja",
+    "type": "title",
+    "note": "Frasa rasmi; kekalkan sebutan Melayu standard."
+  },
+  {
+    "term": "Parlimen",
+    "say": "Parlimen",
+    "type": "institution",
+    "note": "Nama institusi; kekalkan ejaan Melayu."
+  },
+  {
+    "term": "Persekutuan",
+    "say": "Persekutuan",
+    "type": "institution",
+    "note": "Merujuk Kerajaan Persekutuan dalam dokumen MOF."
+  },
+  {
+    "term": "Belanjawan",
+    "say": "Belanjawan",
+    "type": "name",
+    "note": "Nama dokumen tahunan; kekalkan sebutan Melayu."
+  },
+  {
+    "term": "Tinjauan Fiskal",
+    "say": "Tinjauan Fiskal",
+    "type": "publication",
+    "note": "Nama penerbitan MOF; kekalkan sebutan Melayu."
+  },
+  {
+    "term": "Buku Anggaran Persekutuan",
+    "say": "Buku Anggaran Persekutuan",
+    "type": "publication",
+    "note": "Sebutan ringkas dokumen Anggaran Perbelanjaan Persekutuan."
+  },
+  {
+    "term": "Statistik Kewangan Awam",
+    "say": "Statistik Kewangan Awam",
+    "type": "publication",
+    "note": "Nama sumber dalam medan source; tidak dibaca dalam naratif."
+  },
+  {
+    "term": "Simpanan Luar Jangka",
+    "say": "Simpanan Luar Jangka",
+    "type": "name",
+    "note": "Nama komponen belanjawan; sebut seperti frasa Melayu biasa."
+  },
+  {
+    "term": "grafik",
+    "say": "grafik",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard; tiada respelling tanpa ujian suara."
+  },
+  {
+    "term": "infografik",
+    "say": "infografik",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard; kekalkan bunyi setiap suku kata."
+  },
+  {
+    "term": "Infografik",
+    "say": "Infografik",
+    "type": "loanword",
+    "note": "Varian huruf besar untuk penggantian yang peka huruf besar."
+  },
+  {
+    "term": "dokumen",
+    "say": "dokumen",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "komponen",
+    "say": "komponen",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "emolumen",
+    "say": "emolumen",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard; semak khusus dalam ujian suara kelak."
+  },
+  {
+    "term": "fiskal",
+    "say": "fiskal",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "Fiskal",
+    "say": "Fiskal",
+    "type": "loanword",
+    "note": "Varian huruf besar dalam nama Tinjauan Fiskal."
+  },
+  {
+    "term": "bilion",
+    "say": "bilion",
+    "type": "loanword",
+    "note": "Sebutan bilion dalam Melayu, kekalkan ejaan standard."
+  },
+  {
+    "term": "statistik",
+    "say": "statistik",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard; hadir dalam medan source sahaja."
+  },
+  {
+    "term": "akta",
+    "say": "akta",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "rasmi",
+    "say": "rasmi",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "khidmat",
+    "say": "khidmat",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "tarikh",
+    "say": "tarikh",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "Portal",
+    "say": "Portal",
+    "type": "loanword",
+    "note": "Varian huruf besar dalam naratif; ejaan Melayu standard."
+  },
+  {
+    "term": "portal",
+    "say": "portal",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard."
+  },
+  {
+    "term": "rekod",
+    "say": "rekod",
+    "type": "loanword",
+    "note": "Hadir dalam source sahaja; tidak dibaca oleh naratif."
+  },
+  {
+    "term": "MYT",
+    "say": "M Y T",
+    "type": "acronym",
+    "note": "Zon waktu Malaysia dalam source sahaja; tidak dibaca oleh naratif."
+  },
+  {
+    "term": "takrif",
+    "say": "takrif",
+    "type": "loanword",
+    "note": "Ejaan Melayu standard; istilah untuk definisi."
+  },
+  {
+    "term": "Oktober",
+    "say": "Oktober",
+    "type": "month",
+    "note": "Nama bulan dalam bahasa Melayu."
+  },
+  {
+    "term": "Disember",
+    "say": "Disember",
+    "type": "month",
+    "note": "Nama bulan dalam bahasa Melayu."
+  }
+]

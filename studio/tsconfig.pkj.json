@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.pkj.tsx", "src/**/*.d.ts"]}

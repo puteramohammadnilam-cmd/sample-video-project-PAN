@@ -1,0 +1,25 @@
+{
+  "slug": "budi",
+  "title": "BUDI95 300 liter: siapa guna habis?",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Anwar Ibrahim.",
+  "chapters": [
+    {"from": "L03", "label": "Kuota"},
+    {"from": "L04", "label": "Harga sebenar"},
+    {"from": "L06", "label": "Kiraan anda"},
+    {"from": "L08", "label": "Hujah & reaksi"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 12.0, "style": "none", "text": "Berdasarkan rekod September yang lalu, sekitar 100 ribu pengguna atau kurang 1 peratus menggunakan sepenuhnya BUDI95 300 liter.", "viz": "coldopen"},
+    {"id": "L02", "dur": 4, "style": "hook", "text": "300 liter sebulan. Cukup untuk anda?", "hl": ["untuk anda?"], "viz": "slam"},
+    {"id": "L03", "dur": 9.5, "text": "BUDI95 bermula 30 September 2025 dengan kuota 300 liter. April 2026 dipotong kepada 200 liter. 1 September lalu kembali 300 liter.", "hl": ["200 liter", "kembali 300 liter"], "src": "MOF, paultan.org, foto Commons CC0", "viz": "timeline"},
+    {"id": "L04", "dur": 8.5, "text": "Minggu ini, harga RON95 tanpa subsidi RM4.67 seliter. Kerajaan menanggung RM2.68 bagi setiap liter BUDI95.", "hl": ["RM4.67", "RM2.68"], "src": "Siaran Media Harga Petroleum, MOF, 7 Okt 2026", "viz": "pricenow"},
+    {"id": "L05", "dur": 9, "text": "Ketika dilancarkan September 2025, subsidinya RM0.61 seliter. Kini RM2.68, lebih empat kali ganda.", "hl": ["RM0.61", "RM2.68"], "src": "MOF, 29 Sep 2025 dan 7 Okt 2026", "viz": "pricechart"},
+    {"id": "L06", "dur": 10, "text": "Isi penuh 300 liter: RM597 dengan BUDI95, RM1,401 tanpa subsidi. Pada harga minggu ini, nilai subsidinya sehingga RM804 sebulan.", "hl": ["RM597", "RM1,401", "RM804"], "src": "Kiraan Paksi daripada harga MOF, 8–14 Okt 2026", "viz": "fillup"},
+    {"id": "L07", "dur": 9, "text": "Dengan andaian 7 liter setiap 100 km, 300 liter cukup untuk kira-kira 4,300 km sebulan, atau 140 km sehari.", "hl": ["4,300 km", "140 km sehari"], "src": "Kiraan Paksi, andaian penggunaan bahan api", "viz": "gauge"},
+    {"id": "L08", "dur": 8, "text": "Kerajaan: kurang 1% penerima guna lebih 200 liter sebulan, berdasarkan data Oktober 2025 hingga Mei 2026.", "hl": ["kurang 1%"], "src": "Menteri Kewangan II, Dewan Rakyat, 25 Jun 2026", "viz": "gov"},
+    {"id": "L09", "dur": 8, "text": "Penggiat e-hailing pernah merayu 300 liter tidak cukup. Ketika kuota dipotong April lalu, had mereka kekal 800 liter.", "hl": ["tidak cukup", "800 liter"], "src": "Utusan, Sinar Harian, Bernama", "viz": "reactions"},
+    {"id": "L10", "dur": 5, "style": "hook", "text": "Anda guna berapa liter sebulan?", "hl": ["berapa liter"], "viz": "question"},
+    {"id": "L11", "dur": 4, "style": "credits", "text": "Sumber: Ucapan Belanjawan 2027 dan Siaran Media Harga Petroleum (MOF), saluran YouTube rasmi Anwar Ibrahim, Berita RTM, paultan.org, Utusan, Sinar Harian, Bernama, foto Wikimedia Commons (CC0).", "viz": "credits"}
+  ]
+}

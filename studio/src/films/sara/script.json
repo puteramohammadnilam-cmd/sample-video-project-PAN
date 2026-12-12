@@ -1,0 +1,27 @@
+{
+  "slug": "sara",
+  "title": "STR & SARA 2027: naik atau sama?",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Anwar Ibrahim.",
+  "chapters": [
+    {"from": "L03", "label": "Dua jadual rasmi"},
+    {"from": "L06", "label": "SARA MADANI"},
+    {"from": "L08", "label": "Hujah kerajaan"},
+    {"from": "L10", "label": "Reaksi"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 11.3, "style": "none", "text": "Peruntukan STR SARA 2027 terus ditingkatkan kepada 16 bilion ringgit… sehingga 150 ringgit sebulan.", "viz": "coldopen"},
+    {"id": "L02", "dur": 4, "style": "hook", "text": "Naik RM16 bilion. Tetapi isi rumah anda dapat lebih?", "hl": ["lebih?"], "viz": "slam"},
+    {"id": "L03", "dur": 10, "text": "Bagi isi rumah berpendapatan bawah RM2,500 dengan 1 hingga 2 anak, SARA naik daripada RM1,200 kepada RM1,800 setahun. Tetapi STR tunai turun daripada RM1,200 kepada RM600.", "hl": ["RM1,800", "turun"], "src": "Jadual STR & SARA, Belanjawan 2026 dan 2027, MOF", "viz": "scanflap"},
+    {"id": "L04", "dur": 7, "text": "Jumlahnya kekal RM2,400 setahun. Perkara sama berlaku bagi isi rumah dengan 3 anak atau lebih.", "hl": ["kekal RM2,400"], "src": "Kiraan Paksi daripada jadual MOF", "viz": "stacks"},
+    {"id": "L05", "dur": 7, "text": "Isi rumah RM2,501 hingga RM5,000, warga emas dan bujang menerima jumlah yang sama seperti 2026. Satu-satunya kenaikan: RM100 bagi isi rumah bawah RM2,500 tanpa anak.", "hl": ["jumlah yang sama", "RM100"], "src": "Jadual STR & SARA, MOF", "viz": "matrix"},
+    {"id": "L06", "dur": 8.7, "style": "none", "text": "Selain penerima STR yang berumur 18 tahun ke atas akan menerima SARA MADANI 100 ringgit sebanyak dua kali.", "viz": "clipmadani"},
+    {"id": "L07", "dur": 7, "text": "Pada 2026, RM100 SARA diberikan kepada semua rakyat berumur 18 tahun ke atas. Pada 2027, SARA MADANI hanya untuk yang bukan penerima STR.", "hl": ["semua rakyat", "bukan penerima STR"], "src": "Belanjawan 2026 dan 2027, MOF", "viz": "madanicompare"},
+    {"id": "L08", "dur": 8.3, "style": "none", "text": "…iaitu 8 bilion ringgit pada tahun 2022 kepada STR SARA 15 bilion ringgit.", "viz": "clipgrowth"},
+    {"id": "L09", "dur": 7, "text": "SARA dibelanjakan melalui MyKad untuk barangan keperluan di 15,000 premis rakan niaga, manakala STR dibayar secara tunai.", "hl": ["melalui MyKad", "secara tunai"], "src": "Ucapan Belanjawan 2027, MOF", "viz": "cashcard"},
+    {"id": "L10", "dur": 8, "text": "Reaksi awal berbeza-beza, daripada ahli ekonomi hingga penerima sendiri.", "hl": ["berbeza-beza"], "src": "FMT, 9 Okt; komen awam YouTube", "viz": "reactions"},
+    {"id": "L11", "dur": 6, "text": "Permohonan STR 2027 dalam talian dibuka mulai 15 Oktober di portal rasmi bantuantunai.hasil.gov.my.", "hl": ["15 Oktober"], "src": "bantuantunai.hasil.gov.my", "viz": "portal"},
+    {"id": "L12", "dur": 5, "style": "hook", "text": "Isi rumah anda kategori mana?", "hl": ["kategori mana?"], "viz": "question"},
+    {"id": "L13", "dur": 4, "style": "credits", "text": "Sumber: Belanjawan 2026 dan 2027 (MOF), saluran YouTube rasmi Anwar Ibrahim, portal STR (HASiL), FMT, komen awam YouTube.", "viz": "credits"}
+  ]
+}

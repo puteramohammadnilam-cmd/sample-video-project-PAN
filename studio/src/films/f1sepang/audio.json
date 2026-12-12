@@ -1,0 +1,96 @@
+{
+  "sfx": {
+    "drone_low": {
+      "text": "Low dark cinematic drone, subtle sub bass hum, tense, no melody",
+      "dur": 6
+    },
+    "engine_passby": {
+      "text": "Formula 1 race car high-revving V6 hybrid engine passing by fast from left to right on a straight, doppler effect, wet track spray",
+      "dur": 4
+    },
+    "paper_slide": {
+      "text": "Sheet of thick paper sliding across a wooden desk, close and crisp",
+      "dur": 1.2
+    },
+    "map_tick": {
+      "text": "Soft digital map route line drawing, gentle rising electronic tick sweep",
+      "dur": 2
+    },
+    "bass_hit": {
+      "text": "Single deep cinematic bass hit with short dark tail",
+      "dur": 2.5
+    },
+    "coin_click": {
+      "text": "Quick series of soft plastic block clicks stacking on a table, rhythmic",
+      "dur": 2.5
+    },
+    "stamp": {
+      "text": "Heavy rubber stamp pressed hard on paper on a desk, single thud",
+      "dur": 1
+    },
+    "ratchet": {
+      "text": "Mechanic socket wrench ratchet clicking, short burst, garage",
+      "dur": 1.5
+    },
+    "typewriter": {
+      "text": "Soft typewriter keys typing a short sentence, close mic, dry",
+      "dur": 3
+    },
+    "crowd_swell": {
+      "text": "Huge stadium crowd cheering swelling up at a motor race, roar in distance",
+      "dur": 5
+    },
+    "counter_roll": {
+      "text": "Fast mechanical number counter rolling ticks speeding up then stopping",
+      "dur": 2.5
+    },
+    "airbrake": {
+      "text": "Bus air brake hiss and bus door opening pneumatic",
+      "dur": 2.5
+    },
+    "clock_tick": {
+      "text": "Clock ticking that gradually speeds up, tense, close",
+      "dur": 6
+    },
+    "crowd_murmur": {
+      "text": "Tired crowd murmuring at night by a road, distant traffic horns, waiting",
+      "dur": 6
+    },
+    "whistle": {
+      "text": "Traffic police whistle two short blasts, outdoor at night",
+      "dur": 1.5
+    },
+    "traffic_flow": {
+      "text": "Buses passing smoothly on a road at night, whoosh by, steady flow",
+      "dur": 4
+    },
+    "rain": {
+      "text": "Heavy tropical rain on asphalt, close, steady downpour",
+      "dur": 5
+    },
+    "engine_idle": {
+      "text": "Formula 1 car engine idling in a pit lane, low rumble, then fading",
+      "dur": 5
+    },
+    "whoosh": {
+      "text": "Soft cinematic transition whoosh, airy, short",
+      "dur": 1
+    },
+    "riser": {
+      "text": "Cinematic tension riser, reversed cymbal and rising synth swell building for 2.5 seconds then abruptly cutting to silence",
+      "dur": 2.6
+    },
+    "streak": {
+      "text": "Fast sharp light whoosh swipe, airy high-frequency sweep from left to right",
+      "dur": 1
+    },
+    "stripe_wipe": {
+      "text": "Quick mechanical shutter slide, several thin metal slats snapping across in sequence, crisp",
+      "dur": 0.8
+    }
+  },
+  "music": {
+    "prompt": "Instrumental only, no vocals. Dark minimal documentary news underscore, 90 BPM, pulsing analog synth bass, sparse ticking hi-hat, tense and investigative, restrained, slow build, cold and serious, Netflix documentary feel. Steady energy so text can be read over it. Ends cleanly.",
+    "secs": 95
+  }
+}

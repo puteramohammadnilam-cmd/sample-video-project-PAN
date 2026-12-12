@@ -1,0 +1,129 @@
+{
+  "slug": "hadpm",
+  "title": "Had 10 tahun Perdana Menteri: kurang 2 undi",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Parlimen Malaysia.",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "RUU"
+    },
+    {
+      "from": "L05",
+      "label": "Undi"
+    },
+    {
+      "from": "L07",
+      "label": "Sejarah"
+    },
+    {
+      "from": "L09",
+      "label": "Seterusnya"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 9.8,
+      "style": "none",
+      "text": "Dalam salasilah demokrasi, kematangan sesebuah negara tidak pernah diukur pada lamanya seseorang memegang tampuk kuasa.",
+      "viz": "coldopen"
+    },
+    {
+      "id": "L02",
+      "dur": 4,
+      "style": "hook",
+      "text": "Had 10 tahun untuk Perdana Menteri. Gagal kerana 2 undi.",
+      "hl": [
+        "2 undi."
+      ],
+      "viz": "slam"
+    },
+    {
+      "id": "L03",
+      "dur": 8.5,
+      "text": "Pindaan Perkara 43: Perdana Menteri tidak boleh memegang jawatan lebih 10 tahun secara terkumpul.",
+      "hl": [
+        "lebih 10 tahun"
+      ],
+      "src": "RUU Perlembagaan (Pindaan) 2026, D.R.4/2026",
+      "viz": "clause"
+    },
+    {
+      "id": "L04",
+      "dur": 15.85,
+      "style": "none",
+      "text": "Yang tidak hadir 32, yang tidak mengundi 44, yang bersetuju 146. Jadi keputusannya ialah kurang daripada dua pertiga majoriti.",
+      "viz": "clipvote"
+    },
+    {
+      "id": "L05",
+      "dur": 8.5,
+      "text": "146 setuju, tiada yang menentang. Tetapi 44 tidak mengundi dan 32 tidak hadir. Pindaan Perlembagaan perlukan 148.",
+      "hl": [
+        "tiada yang menentang",
+        "148"
+      ],
+      "src": "Keputusan belah bahagian, Dewan Rakyat, 2 Mac 2026",
+      "viz": "breakdown"
+    },
+    {
+      "id": "L06",
+      "dur": 8.5,
+      "text": "Lapan Ahli Parlimen kerajaan dilaporkan tidak hadir. Pembangkang pula meletakkan syarat.",
+      "hl": [
+        "Lapan",
+        "syarat"
+      ],
+      "src": "Sinar Harian, 3 Mac 2026; Fahmi Fadzil, 4 Mac 2026",
+      "viz": "reported"
+    },
+    {
+      "id": "L07",
+      "dur": 9,
+      "text": "Sejak Merdeka, hanya dua Perdana Menteri pernah melebihi 10 tahun: Tunku Abdul Rahman dan Mahathir Mohamad.",
+      "hl": [
+        "hanya dua"
+      ],
+      "src": "Tarikh lantikan rasmi Perdana Menteri",
+      "viz": "tenures"
+    },
+    {
+      "id": "L08",
+      "dur": 8,
+      "text": "Had ini turut dikira ke belakang: Mahathir tidak boleh dilantik semula, Najib berbaki kurang setahun.",
+      "hl": [
+        "dikira ke belakang"
+      ],
+      "src": "RUU D.R.4/2026; kiraan Paksi",
+      "viz": "retro"
+    },
+    {
+      "id": "L09",
+      "dur": 8.5,
+      "text": "Kerajaan kata RUU ini akan dibentang semula sidang ini. Setakat laporan terkini, tarikhnya belum diumumkan.",
+      "hl": [
+        "belum diumumkan"
+      ],
+      "src": "Malay Mail, 18 Ogos; FMT, 3 dan 23 Sep 2026",
+      "viz": "next"
+    },
+    {
+      "id": "L10",
+      "dur": 5,
+      "style": "hook",
+      "text": "Bila patut RUU ini dibentang semula?",
+      "hl": [
+        "Bila patut"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L11",
+      "dur": 7,
+      "style": "credits",
+      "text": "Sumber: saluran YouTube rasmi Parlimen Malaysia (2 Mac 2026), RUU Perlembagaan (Pindaan) 2026 (D.R.4/2026), Sinar Harian, Malay Mail, FMT, The Star, Bernama, Berita Harian, senarai rasmi Perdana Menteri Malaysia.",
+      "viz": "credits"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.halal.tsx", "src/**/*.d.ts"]}

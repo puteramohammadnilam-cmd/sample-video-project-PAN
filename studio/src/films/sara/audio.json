@@ -1,0 +1,11 @@
+{
+  "sfx": {
+    "flap": {"text": "Mechanical split-flap departure board flipping several letters rapidly, crisp plastic clacking, short", "dur": 1.2},
+    "card_beep": {"text": "Smart card tapped on a payment terminal, single short clean electronic confirmation beep", "dur": 0.6},
+    "scan": {"text": "Futuristic laser scanner sweeping across a document, smooth rising electronic hum with soft shimmer", "dur": 2.0},
+    "glitch": {"text": "Short digital glitch burst, data corruption crackle, modern tech transition", "dur": 0.6},
+    "holo": {"text": "Holographic interface panel powering on, soft futuristic synth swell with subtle digital sparkle", "dur": 1.4},
+    "lock": {"text": "Target lock-on confirmation, two quick high-tech UI beeps, clean", "dur": 0.6},
+    "data_tick": {"text": "Very fast sequence of tiny digital data ticks like numbers being computed, short", "dur": 1.0}
+  }
+}

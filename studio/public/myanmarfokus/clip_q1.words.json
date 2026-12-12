@@ -1,0 +1,117 @@
+{
+ "clip": "clip_q1.mp4",
+ "gaps": [
+  [
+   2.73,
+   3.08
+  ],
+  [
+   5.58,
+   6.1
+  ],
+  [
+   8.79,
+   9.0
+  ],
+  [
+   9.04,
+   9.34
+  ],
+  [
+   11.67,
+   12.5
+  ]
+ ],
+ "words": [
+  {
+   "word": "Tetapi",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": "pihak",
+   "start": 0.44,
+   "end": 0.68
+  },
+  {
+   "word": "Turki",
+   "start": 0.68,
+   "end": 1.44
+  },
+  {
+   "word": "secara",
+   "start": 1.44,
+   "end": 1.9
+  },
+  {
+   "word": "rasminya",
+   "start": 1.9,
+   "end": 3.14
+  },
+  {
+   "word": "belum",
+   "start": 3.14,
+   "end": 3.68
+  },
+  {
+   "word": "bersedia",
+   "start": 3.68,
+   "end": 4.54
+  },
+  {
+   "word": "menimbangkan",
+   "start": 4.54,
+   "end": 5.58
+  },
+  {
+   "word": "atas",
+   "start": 6.1,
+   "end": 6.54
+  },
+  {
+   "word": "alasan",
+   "start": 6.54,
+   "end": 7.0
+  },
+  {
+   "word": "Turkiah",
+   "start": 7.0,
+   "end": 7.6
+  },
+  {
+   "word": "sekarang",
+   "start": 7.6,
+   "end": 7.78
+  },
+  {
+   "word": "mendanggung",
+   "start": 7.78,
+   "end": 9.04
+  },
+  {
+   "word": "lebih",
+   "start": 9.34,
+   "end": 9.7
+  },
+  {
+   "word": "daripada",
+   "start": 9.7,
+   "end": 10.12
+  },
+  {
+   "word": "empat",
+   "start": 10.12,
+   "end": 10.52
+  },
+  {
+   "word": "juta",
+   "start": 10.52,
+   "end": 10.96
+  },
+  {
+   "word": "pelarian.",
+   "start": 10.96,
+   "end": 11.56
+  }
+ ]
+}

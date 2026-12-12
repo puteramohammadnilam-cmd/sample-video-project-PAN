@@ -1,0 +1,12 @@
+{
+  "sfx": {
+    "splitflap": {"text": "Mechanical split-flap departure board flipping letters rapidly, dense clattering, then settling", "dur": 3},
+    "airport_chime": {"text": "Airport public announcement chime, two soft tones, large terminal hall reverb", "dur": 2},
+    "terminal": {"text": "Quiet airport terminal ambience at night, distant rolling suitcase, soft hum, no voices", "dur": 8},
+    "vault_close": {"text": "Massive steel bank vault door swinging slowly, heavy creak, then a deep metallic thud that stops short", "dur": 3.5},
+    "vault_bolts": {"text": "Heavy steel locking bolts sliding into place, three mechanical clunks", "dur": 2},
+    "receipt": {"text": "Thermal receipt printer printing a long receipt, rapid whirr, then tear", "dur": 3},
+    "stamp_hard": {"text": "Hard rubber stamp slammed on a paper document on a desk", "dur": 0.8}
+  },
+  "music": {"prompt": "Tense restrained documentary score for a consumer-protection news story: low pulsing synth, soft ticking clock, muted piano motifs, sense of waiting at an airport, no vocals, builds slightly near the end, clean ending", "secs": 85}
+}

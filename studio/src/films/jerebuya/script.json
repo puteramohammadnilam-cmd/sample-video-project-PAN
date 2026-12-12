@@ -1,0 +1,145 @@
+{
+  "slug": "jerebuya",
+  "title": "Jerebu: ada syarikat Malaysia? Ya, tapi...",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Ya, ada"
+    },
+    {
+      "from": "L05",
+      "label": "Tapi"
+    },
+    {
+      "from": "L09",
+      "label": "Pendirian Malaysia"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 6.5,
+      "style": "none",
+      "text": "Betul ke ada syarikat Malaysia? Ya, satu kumpulan disebut. Tapi tengok dulu angka penuh.",
+      "viz": "answer"
+    },
+    {
+      "id": "L02",
+      "dur": 7,
+      "text": "37,105 titik panas dalam seminggu di Sumatera dan Kalimantan. Di Johor, 1,198 sekolah ditutup sampai 16 Okt.",
+      "hl": [
+        "37,105 titik panas",
+        "1,198 sekolah"
+      ],
+      "src": "NASA FIRMS VIIRS, 7 hingga 13 Okt; Kerajaan Johor via NST",
+      "viz": "fires"
+    },
+    {
+      "id": "L03",
+      "dur": 8,
+      "text": "Laporan Greenpeace senaraikan 20 konsesi sawit yang paling banyak titik asap. Satu milik kumpulan Malaysia: KLK, 19 titik.",
+      "hl": [
+        "KLK, 19 titik"
+      ],
+      "src": "Greenpeace dan Pantau Gambut, Ogos hingga 1 Okt 2026",
+      "viz": "board"
+    },
+    {
+      "id": "L04",
+      "dur": 7,
+      "text": "KLK nafi. Kata KLK, kebanyakan api bermula di luar kawasan konsesinya dan semuanya sudah dipadam.",
+      "hl": [
+        "KLK nafi"
+      ],
+      "src": "NST, 6 Okt 2026; Kementerian Perladangan dan Komoditi via FMT",
+      "viz": "denial"
+    },
+    {
+      "id": "L05",
+      "dur": 7,
+      "text": "Tapi 19 lagi dalam senarai itu bukan kumpulan Malaysia. Yang paling atas ada 52 titik, hampir tiga kali ganda.",
+      "hl": [
+        "19 lagi",
+        "52 titik"
+      ],
+      "src": "Greenpeace dan Pantau Gambut, Ogos hingga 1 Okt 2026",
+      "viz": "board2"
+    },
+    {
+      "id": "L06",
+      "dur": 8,
+      "text": "WALHI, NGO Indonesia, kira 372 syarikat yang konsesinya terbakar sejak Januari. Kira-kira 26 berkait Malaysia. Itu 7 peratus.",
+      "hl": [
+        "7 peratus"
+      ],
+      "src": "WALHI via IT-NEWS, 10 Okt 2026; peratus kiraan PAKSI",
+      "viz": "waffle"
+    },
+    {
+      "id": "L07",
+      "dur": 7,
+      "text": "10 konsesi paling luas terbakar di Kalimantan, Januari hingga Julai. Tiada satu pun dikaitkan dengan syarikat Malaysia.",
+      "hl": [
+        "Tiada satu pun"
+      ],
+      "src": "The Jakarta Post via ANN, 11 Sep 2026 (data Nusantara Atlas)",
+      "viz": "burn10"
+    },
+    {
+      "id": "L08",
+      "dur": 8.2,
+      "text": "Polis Indonesia setakat 30 Sep: 196 suspek individu, 4 suspek korporat. Nama syarikat belum didedah, walaupun Prabowo minta sejak 7 Sep.",
+      "hl": [
+        "Nama syarikat belum didedah"
+      ],
+      "src": "Bareskrim Polri via iNews dan JawaPos; RRI, 8 Sep 2026",
+      "viz": "dossier"
+    },
+    {
+      "id": "L09",
+      "dur": 9.8,
+      "text": "PM Anwar, 8 Sep: Malaysia tak akan lindungi syarikat yang didapati melanggar undang-undang.",
+      "hl": [
+        "tak akan lindungi"
+      ],
+      "src": "Astro AWANI; Bernama, 8 Sep 2026",
+      "viz": "anwar"
+    },
+    {
+      "id": "L10",
+      "dur": 7.6,
+      "text": "Kementerian Perladangan jumpa 6 syarikat Malaysia pada 10 Sep. Pesawat pemadam api dan 3 helikopter ditawarkan sejak 17 Sep, masih tunggu jawapan rasmi.",
+      "hl": [
+        "masih tunggu jawapan rasmi"
+      ],
+      "src": "Kementerian Perladangan via NST; Katadata, 18 Sep; Bernama, 11 Okt 2026",
+      "viz": "actions"
+    },
+    {
+      "id": "L11",
+      "dur": 8.0,
+      "style": "none",
+      "text": "Jadi, ya. KLK disebut, dan KLK nafi. Tapi kebanyakan yang dikaitkan bukan syarikat Malaysia, dan Indonesia belum namakan sesiapa.",
+      "viz": "verdict"
+    },
+    {
+      "id": "L12",
+      "dur": 5.0,
+      "style": "hook",
+      "text": "Bila patut Indonesia dedah nama syarikat?",
+      "hl": [
+        "Bila patut"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L13",
+      "dur": 7.5,
+      "style": "credits",
+      "text": "Sumber: Greenpeace Indonesia, Greenpeace Malaysia dan Pantau Gambut (5 Okt 2026), WALHI via IT-NEWS, The Jakarta Post, Bareskrim Polri via iNews dan JawaPos, RRI, NST, FMT, Bernama, The Vibes, Katadata, NASA FIRMS. Video: Astro AWANI. Foto: Wikimedia Commons (CC0).",
+      "viz": "credits"
+    }
+  ]
+}

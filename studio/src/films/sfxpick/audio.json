@@ -1,0 +1,196 @@
+{
+ "sfx": {
+  "nw_dive_air": {
+   "text": "Smooth low airy whoosh descending, like a camera diving through clouds toward a city, clean, no music, no voices",
+   "dur": 1.4
+  },
+  "nw_dive_wind": {
+   "text": "Fast wind rush sweep rising then falling, bright airy whoosh with clear high frequencies, transition sound, no music, no voices",
+   "dur": 1.2
+  },
+  "nw_hit_drum": {
+   "text": "One single punchy cinematic drum hit, strong mid frequencies, short decay, no music, not a sustained tone",
+   "dur": 1.0
+  },
+  "nw_hit_steel": {
+   "text": "Single heavy steel door slam impact, tight and dry, short tail, no voices",
+   "dur": 1.0
+  },
+  "nw_type_soft": {
+   "text": "Quiet fast mechanical keyboard typing burst, close microphone, clean room, about ten keystrokes",
+   "dur": 1.4
+  },
+  "nw_type_tele": {
+   "text": "Old teleprinter news wire clatter, short burst, dry, no voices",
+   "dur": 1.4
+  },
+  "nw_pin_glass": {
+   "text": "Single soft glass tap ping, high and clean, short decay, map marker interface sound",
+   "dur": 0.7
+  },
+  "nw_pin_low": {
+   "text": "Single low rounded sonar blip, short and soft, clean, no echo",
+   "dur": 0.7
+  },
+  "nw_cut_paper": {
+   "text": "Single sheet of paper sliding quickly onto a desk, short, close, dry",
+   "dur": 0.8
+  },
+  "nw_cut_shutter": {
+   "text": "Single heavy analog camera shutter clack, short and dry",
+   "dur": 0.7
+  },
+  "nw_tick_block": {
+   "text": "Wood block struck once with a stick, loud bright knock, followed by silence",
+   "dur": 1.0
+  },
+  "nw_tick_mouse": {
+   "text": "A computer mouse button clicked once, loud crisp plastic click, followed by silence",
+   "dur": 1.0
+  },
+  "g_dive_sat": {
+   "text": "Satellite camera zooming down, digital servo whir with a rising electronic data sweep, tactical military briefing screen, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_dive_drone": {
+   "text": "Military drone diving fast, jet wash air rush with faint radio static, cinematic tactical transition, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_dive_jet": {
+   "text": "Distant fighter jet streaking past, short sharp cinematic whoosh, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_dive_rev": {
+   "text": "Dark reversed metallic swell rising then cut off, stealth thriller transition, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_dive_strings": {
+   "text": "Tense low strings rising quickly and stopping, dark spy thriller transition, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_dive_alt": {
+   "text": "Cold high altitude wind rushing past, bright and airy, cinematic descent, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_hit_bolt": {
+   "text": "One loud heavy steel bolt sliding and locking, tight mechanical clack, no music, no voices, followed by silence",
+   "dur": 1.5
+  },
+  "g_hit_stab": {
+   "text": "One single dark orchestral string stab, spy thriller reveal, short tail, no voices, followed by silence",
+   "dur": 1.5
+  },
+  "g_hit_dossier": {
+   "text": "Thick file folder slammed once on a metal table, loud and dry, no music, no voices, followed by silence",
+   "dur": 1.5
+  },
+  "g_hit_case": {
+   "text": "Heavy metal briefcase set down hard once on a concrete floor, deep thud with clear attack, no music, no voices, followed by silence",
+   "dur": 1.5
+  },
+  "g_type_term": {
+   "text": "Military terminal printing text, rapid electronic data chirps on a tactical computer display, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_type_radio": {
+   "text": "Short burst of encrypted radio data beeps, rapid and clean, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_type_hud": {
+   "text": "Quick digital stutter as text appears on a heads up display, bright electronic ticks, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_type_slow": {
+   "text": "A few slow typewriter key strikes in a quiet room, close and crisp, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_type_intel": {
+   "text": "Soft rapid digital ticks as letters appear on a secret dossier screen, subtle and precise, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_pin_lock": {
+   "text": "Target lock-on tone, two quick rising electronic beeps, clean, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_pin_radar": {
+   "text": "One sharp military radar contact ping, electronic, short decay, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_pin_squelch": {
+   "text": "One short walkie talkie squelch click burst, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_pin_latch": {
+   "text": "One small metal suitcase latch snapping open, crisp, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_pin_mark": {
+   "text": "Soft low two note electronic chime, target marked on a map, subtle and tense, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_tick_toggle": {
+   "text": "One heavy toggle switch flipped once on a military console, crisp and loud, no music, no voices, followed by silence",
+   "dur": 1.0
+  },
+  "g_tick_relay": {
+   "text": "One electrical relay clicking once, sharp and bright, no music, no voices, followed by silence",
+   "dur": 1.0
+  },
+  "g_tick_beep": {
+   "text": "One very short high electronic confirmation beep, no music, no voices, followed by silence",
+   "dur": 1.0
+  },
+  "g_tick_dial": {
+   "text": "One single click of a steel safe combination dial, crisp and close, no music, no voices, followed by silence",
+   "dur": 1.0
+  },
+  "g_tick_pen": {
+   "text": "One metal ballpoint pen clicked once, crisp and close, no music, no voices, followed by silence",
+   "dur": 1.0
+  },
+  "g_tick_clip": {
+   "text": "One small metal paper clip snapping once, sharp and bright, no music, no voices, followed by silence",
+   "dur": 1.0
+  },
+  "g_cut_static": {
+   "text": "Short burst of radio static cut off abruptly, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_cut_glitch": {
+   "text": "Quick digital screen glitch transition, bright electronic interference, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_cut_proj": {
+   "text": "One slide projector advancing, mechanical clack, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_cut_folder": {
+   "text": "A thick paper folder flipped shut once, crisp and close, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_cut_photo": {
+   "text": "A glossy photo slid quickly across a table, short and crisp, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_cut_lock": {
+   "text": "Two metal briefcase locks snapping open, quick and crisp, no music, no voices, followed by silence",
+   "dur": 1.2
+  },
+  "g_hit_clang": {
+   "text": "Digital target lock impact, sharp metallic electronic clang with a bright ring, high and mid frequencies, no sub bass, no music, no voices, followed by silence",
+   "dur": 1.5
+  },
+  "g_hit_horn": {
+   "text": "One short loud bright war film brass horn blast, strong midrange, short tail, no voices, followed by silence",
+   "dur": 1.5
+  },
+  "g_type_ops": {
+   "text": "Loud close fast computer keyboard typing, about twelve crisp keystrokes, no music, no voices, followed by silence",
+   "dur": 1.6
+  },
+  "g_pin_bell": {
+   "text": "One metal bell struck once, loud and clear, dark and tense mood, short ring, no music, no voices, followed by silence",
+   "dur": 1.5
+  }
+ }
+}

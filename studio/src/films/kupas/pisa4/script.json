@@ -1,0 +1,25 @@
+{
+  "slug": "kupas_pisa4",
+  "title": "PAKSI KUPAS: PISA 2025, Bahagian 4 dari 4. Negara lain buat apa?",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {"from": "L01", "label": "Formula OECD"},
+    {"from": "L02", "label": "Jelajah dunia"},
+    {"from": "L06", "label": "Pelan Malaysia"}
+  ],
+  "lines": [
+    {"id": "L00", "dur": 10, "style": "none", "text": "PAKSI KUPAS: PISA 2025, Bahagian 4", "viz": "intro"},
+    {"id": "L01", "dur": 5, "text": "Ketua OECD: sistem paling berjaya buat 4 perkara.", "hl": ["4 perkara"], "src": "OECD, kenyataan media, 8 Sep 2026", "viz": "formula"},
+    {"id": "L02", "dur": 5.5, "text": "Thailand naik 13 mata, kini atasi kita.", "hl": ["naik 13 mata"], "viz": "thailand"},
+    {"id": "L03", "dur": 5.5, "text": "Vietnam: pelajar paling miskin pun skor tinggi.", "hl": ["paling miskin"], "viz": "vietnam"},
+    {"id": "L04", "dur": 5.5, "text": "Singapura: 37% pelajar capai tahap tertinggi.", "hl": ["37%"], "src": "OECD, 8 Sep 2026", "viz": "singapore"},
+    {"id": "L05", "dur": 5, "text": "Türkiye: kenaikan terbesar dalam OECD.", "hl": ["kenaikan terbesar"], "viz": "turkiye"},
+    {"id": "L06", "dur": 5, "text": "Sasaran Malaysia: purata antarabangsa PISA menjelang 2030.", "hl": ["menjelang 2030"], "src": "Rancangan Malaysia Ke-13 via Bernama, 31 Jul 2025", "viz": "target"},
+    {"id": "L07", "dur": 4.5, "text": "Kurikulum baharu bermula 2027.", "hl": ["2027"], "viz": "curriculum"},
+    {"id": "L08", "dur": 4.5, "text": "Dan pelan khas untuk matematik.", "hl": ["pelan khas"], "viz": "mathsplan"},
+    {"id": "L09", "dur": 5, "text": "Nasihat OECD kepada Malaysia:", "hl": ["Nasihat OECD"], "viz": "advice"},
+    {"id": "L10", "dur": 6, "style": "none", "text": "Siri PISA selesai.", "viz": "next"},
+    {"id": "L11", "dur": 6, "style": "credits", "text": "Sumber: OECD (2026), kenyataan media dan nota negara PISA 2025; Khaosod English; Thairath; Bank Dunia; MOE Singapura; Hurriyet Daily News; Bernama; RTM. Imej satelit: Sentinel-2 cloudless 2016 oleh EOX (CC BY 4.0). Bendera: Wikimedia Commons.", "viz": "credits"}
+  ]
+}

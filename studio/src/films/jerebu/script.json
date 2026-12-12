@@ -1,0 +1,148 @@
+{
+  "slug": "jerebu",
+  "title": "Jerebu: bila sekolah ditutup?",
+  "mode": "silent",
+  "disclosure": "Data JAS setakat 9 Okt, 8 malam.",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Peraturan KPM"
+    },
+    {
+      "from": "L05",
+      "label": "Setakat 9 Oktober"
+    },
+    {
+      "from": "L07",
+      "label": "Apa kata data"
+    },
+    {
+      "from": "L10",
+      "label": "Siapa putuskan"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 4,
+      "style": "hook",
+      "text": "Sekolah anak anda tutup Isnin?",
+      "hl": [
+        "Isnin?"
+      ],
+      "viz": "slam"
+    },
+    {
+      "id": "L02",
+      "dur": 4,
+      "style": "hook",
+      "text": "Ini dua peraturan KPM yang menentukannya.",
+      "hl": [
+        "dua peraturan"
+      ],
+      "viz": "rules"
+    },
+    {
+      "id": "L03",
+      "dur": 7,
+      "text": "Menurut KPM, sekolah di kawasan yang mencatat Indeks Pencemar Udara atau IPU melebihi 180 ditutup mulai 9 Oktober.",
+      "hl": [
+        "melebihi 180"
+      ],
+      "src": "KPM melalui RTM, 8 Okt",
+      "viz": "gauge"
+    },
+    {
+      "id": "L04",
+      "dur": 8,
+      "text": "Kawasan yang mencatat IPU melebihi 150 secara berpanjangan selama tiga hari berturut-turut pula ditutup mulai Isnin, 12 Oktober.",
+      "hl": [
+        "melebihi 150",
+        "tiga hari berturut-turut",
+        "Isnin, 12 Oktober"
+      ],
+      "src": "KPM melalui RTM, 8 Okt",
+      "viz": "threedays"
+    },
+    {
+      "id": "L05",
+      "dur": 8,
+      "text": "Pada 9 Oktober, semua sekolah di Johor, Melaka, Negeri Sembilan, Selangor, Kuala Lumpur dan Putrajaya ditutup, termasuk daerah Rompin di Pahang.",
+      "hl": [
+        "semua sekolah"
+      ],
+      "src": "Menteri Pendidikan melalui Media Selangor, 8 Okt",
+      "viz": "closedmap"
+    },
+    {
+      "id": "L06",
+      "dur": 6,
+      "text": "Pada hari yang sama, sekolah di Kinta Utara, Kinta Selatan dan Kuala Kangsar di Perak turut ditutup serta-merta.",
+      "hl": [
+        "serta-merta"
+      ],
+      "src": "The Star; The Sun, 9 Okt",
+      "viz": "perak"
+    },
+    {
+      "id": "L07",
+      "dur": 8,
+      "text": "Pada 9 Oktober, pukul 8 malam, sembilan stesen Jabatan Alam Sekitar mencatat IPU melebihi 180. Bacaan tertinggi ialah 191 di Pasir Gudang.",
+      "hl": [
+        "sembilan stesen",
+        "191"
+      ],
+      "src": "JAS, APIMS",
+      "viz": "top9"
+    },
+    {
+      "id": "L08",
+      "dur": 8,
+      "text": "Data JAS juga menunjukkan 26 stesen mencatat IPU melebihi 150 pada setiap jam dari 7 hingga 9 Oktober.",
+      "hl": [
+        "26 stesen",
+        "setiap jam"
+      ],
+      "src": "Kiraan Paksi daripada data JAS",
+      "viz": "map26"
+    },
+    {
+      "id": "L09",
+      "dur": 8,
+      "text": "Tiga daripadanya berada di kawasan yang sekolahnya masih dibuka pada 9 Oktober, iaitu Tanjung Malim di Perak, serta Kuantan dan Temerloh di Pahang.",
+      "hl": [
+        "Tanjung Malim",
+        "Kuantan dan Temerloh"
+      ],
+      "src": "Kiraan Paksi daripada data JAS",
+      "viz": "three"
+    },
+    {
+      "id": "L10",
+      "dur": 7,
+      "text": "Keputusan penutupan dibuat oleh Jabatan Pendidikan Negeri dan Pejabat Pendidikan Daerah. Ikuti makluman rasmi sekolah anak anda.",
+      "hl": [
+        "makluman rasmi"
+      ],
+      "src": "KPM melalui RTM, 8 Okt",
+      "viz": "who"
+    },
+    {
+      "id": "L11",
+      "dur": 5,
+      "style": "hook",
+      "text": "IPU di kawasan anda hari ini berapa?",
+      "hl": [
+        "berapa?"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L12",
+      "dur": 4,
+      "style": "credits",
+      "text": "Sumber: KPM melalui RTM, Media Selangor, The Star, The Sun, Jabatan Alam Sekitar (APIMS).",
+      "viz": "credits"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+ "title": "Jerebu Johor, 8 Oktober 2026",
+ "lines": [
+  {
+   "id": "z1",
+   "label": "Zarah",
+   "source": "JAS APIMS · bahan pencemar dominan di semua stesen · 5 hingga 8 Okt 2026",
+   "text": "Ini PM2.5. Bahan pencemar utama di setiap stesen udara Malaysia, tiga hari berturut-turut.",
+   "speak": "Ini, P M dua perpuluhan lima. Bahan pencemar utama di setiap stesen udara Malaysia, tiga hari berturut-turut."
+  },
+  {
+   "id": "z2",
+   "label": "Zarah",
+   "source": "US EPA, Particulate Matter Basics",
+   "text": "Saiznya 2.5 mikrometer atau lebih kecil.",
+   "speak": "Saiznya dua perpuluhan lima mikrometer, atau lebih kecil."
+  },
+  {
+   "id": "z3",
+   "label": "Zarah",
+   "source": "US EPA: \"the average human hair is about 70 micrometers in diameter\"",
+   "text": "Ini sehelai rambut. Purata 70 mikrometer.",
+   "speak": "Ini sehelai rambut. Purata tujuh puluh mikrometer."
+  },
+  {
+   "id": "z4",
+   "label": "Zarah",
+   "source": "US EPA: \"30 times larger than the largest fine particle\"",
+   "text": "Rambut itu kira-kira 30 kali lebih lebar daripada zarah PM2.5 yang paling besar.",
+   "speak": "Rambut itu kira-kira tiga puluh kali lebih lebar, daripada zarah P M dua perpuluhan lima yang paling besar."
+  },
+  {
+   "id": "z5",
+   "label": "Zarah",
+   "source": "US EPA: \"can get deep into your lungs\"",
+   "text": "Zarah sekecil ini boleh masuk jauh ke dalam paru-paru.",
+   "gapAfter": 0.5
+  },
+  {
+   "id": "i1",
+   "label": "Indeks",
+   "source": "JAS: \"API is calculated based on 24hr running average of the most dominant parameter\"",
+   "text": "Untuk PM2.5, nombor IPU ialah purata 24 jam yang lepas.",
+   "speak": "Untuk P M dua perpuluhan lima, nombor I P U ialah purata dua puluh empat jam yang lepas."
+  },
+  {
+   "id": "i3",
+   "label": "Indeks",
+   "source": "JAS: 101 hingga 200 tidak sihat · 201 hingga 300 sangat tidak sihat",
+   "text": "Lebih 100, tidak sihat. Lebih 200, sangat tidak sihat.",
+   "speak": "Lebih seratus, tidak sihat. Lebih dua ratus, sangat tidak sihat."
+  },
+  {
+   "id": "i4",
+   "label": "Indeks",
+   "source": "JAS APIMS · 8 Okt 2026, 17:00",
+   "text": "Jam 5 petang 8 Oktober, 38 stesen di tahap tidak sihat.",
+   "speak": "Jam lima petang, lapan Oktober, tiga puluh lapan stesen di tahap tidak sihat."
+  },
+  {
+   "id": "i5",
+   "label": "Indeks",
+   "source": "JAS APIMS · 8 Okt 2026, 17:00",
+   "text": "Tertinggi di Malaysia, Segamat. 191.",
+   "speak": "Tertinggi di Malaysia, Segamat. Seratus sembilan puluh satu.",
+   "gapAfter": 0.5
+  },
+  {
+   "id": "p1",
+   "label": "Syarat",
+   "source": "Dr Muhammad Naqib Md Ghazali, Exco Pendidikan Johor · Bernama, 7.09.2026",
+   "text": "Pada 7 September, kerajaan Johor menetapkan satu syarat.",
+   "speak": "Pada tujuh September, kerajaan Johor menetapkan satu syarat."
+  },
+  {
+   "id": "p2",
+   "label": "Syarat",
+   "source": "Dr Muhammad Naqib Md Ghazali, Exco Pendidikan Johor · Bernama, 7.09.2026",
+   "text": "Sekolah ditutup hanya jika IPU melebihi 200.",
+   "speak": "Sekolah ditutup, hanya jika I P U melebihi dua ratus."
+  },
+  {
+   "id": "p3",
+   "label": "Syarat",
+   "source": "JAS APIMS · Batu Pahat · 6 Okt 20:00 hingga 7 Okt 03:00",
+   "text": "Selasa malam, 6 Oktober, Batu Pahat melepasi 200 selama lapan jam. Paling tinggi 211.",
+   "speak": "Selasa malam, enam Oktober, Batu Pahat melepasi dua ratus, selama lapan jam. Paling tinggi, dua ratus sebelas."
+  },
+  {
+   "id": "p4",
+   "label": "Syarat",
+   "source": "Media Digital Johor, 6.10.2026 · 176 sekolah KPM, 159 institusi lain",
+   "text": "Pejabat daerah menutup 335 sekolah dan institusi di Batu Pahat. Ikut syarat.",
+   "speak": "Pejabat daerah menutup tiga ratus tiga puluh lima sekolah dan institusi di Batu Pahat. Ikut syarat.",
+   "gapAfter": 0.6
+  },
+  {
+   "id": "d1",
+   "label": "Siapa putuskan",
+   "source": "Exco Pendidikan Johor · Malay Mail, 7.10.2026",
+   "text": "Esoknya, Pemangku Sultan Johor menitahkan semua sekolah di negeri itu ditutup dua hari."
+  },
+  {
+   "id": "d2",
+   "label": "Siapa putuskan",
+   "source": "Angka exco negeri · tiada angka KPM diterbitkan",
+   "text": "1,198 sekolah. 617,258 murid.",
+   "speak": "Seribu seratus sembilan puluh lapan sekolah. Enam ratus tujuh belas ribu, dua ratus lima puluh lapan murid."
+  },
+  {
+   "id": "d3",
+   "label": "Siapa putuskan",
+   "source": "JAS APIMS · 7 Okt 2026, 17:00",
+   "text": "Petang itu, bacaan tertinggi di Johor ialah 179.",
+   "speak": "Petang itu, bacaan tertinggi di Johor ialah seratus tujuh puluh sembilan."
+  },
+  {
+   "id": "d4",
+   "label": "Siapa putuskan",
+   "source": "Bernama, 8.10.2026, 15:30",
+   "text": "Pada 8 Oktober, Agong menasihatkan sekolah ditutup jika IPU kekal antara 150 dan 180.",
+   "speak": "Pada lapan Oktober, Agong menasihatkan sekolah ditutup, jika I P U kekal antara seratus lima puluh dan seratus lapan puluh."
+  },
+  {
+   "id": "d5",
+   "label": "Siapa putuskan",
+   "source": "KPM, 7.10.2026: \"IPU melebihi 200 ... hendaklah ditutup dengan serta-merta\"",
+   "text": "Arahan KPM yang terkini masih menyebut 200.",
+   "speak": "Arahan K P M yang terkini masih menyebut dua ratus.",
+   "gapAfter": 0.5
+  },
+  {
+   "id": "h1",
+   "label": "Asap",
+   "source": "JAS: kelompok titik panas di Kalimantan dan Sumatera",
+   "text": "Menurut Jabatan Alam Sekitar, asap ini datang dari titik panas di Sumatera dan Kalimantan."
+  },
+  {
+   "id": "h3",
+   "label": "Asap",
+   "source": "ASMC · NOAA-20 · keyakinan tinggi · siang · 7 Okt 2026",
+   "text": "Pusat meteorologi ASEAN, ASMC, mengira 203 di Sumatera pada 7 Oktober.",
+   "speak": "Pusat meteorologi ASEAN, A S M C, mengira dua ratus tiga di Sumatera, pada tujuh Oktober."
+  },
+  {
+   "id": "h4",
+   "label": "Asap",
+   "source": "BMKG Pekanbaru via Riau Aktual · 8 Okt 2026, 07:00 WIB",
+   "text": "BMKG Indonesia mengira 4,845.",
+   "speak": "B M K G Indonesia mengira empat ribu lapan ratus empat puluh lima."
+  },
+  {
+   "id": "h5",
+   "label": "Asap",
+   "source": "BMKG: NOAA20, S-NPP, Terra, Aqua · siang dan malam",
+   "text": "ASMC guna satu satelit, siang, keyakinan tinggi. BMKG gabung empat satelit, siang dan malam.",
+   "speak": "A S M C guna satu satelit, siang, keyakinan tinggi. B M K G gabung empat satelit, siang dan malam."
+  },
+  {
+   "id": "h6",
+   "label": "Asap",
+   "source": "NASA FIRMS · VIIRS NOAA-20 · 7 Okt 13:08 hingga 8 Okt 14:31 waktu Malaysia",
+   "text": "Kami kira sendiri data NASA, satelit NOAA-20, untuk 24 jam yang sama.",
+   "speak": "Kami kira sendiri data NASA, satelit NOAA dua puluh, untuk dua puluh empat jam yang sama."
+  },
+  {
+   "id": "h7",
+   "label": "Asap",
+   "source": "NASA FIRMS · Sumatera · semua tahap keyakinan",
+   "text": "Semua pengesanan di Sumatera, 3,172.",
+   "speak": "Semua pengesanan di Sumatera, tiga ribu seratus tujuh puluh dua."
+  },
+  {
+   "id": "h8",
+   "label": "Asap",
+   "source": "NASA FIRMS · Sumatera · keyakinan tinggi sahaja",
+   "text": "Yang berkeyakinan tinggi sahaja, 129.",
+   "speak": "Yang berkeyakinan tinggi sahaja, seratus dua puluh sembilan."
+  },
+  {
+   "id": "g3",
+   "label": "Perjanjian",
+   "source": "FMT, 6.11.2023 · The Star, 26.09.2026",
+   "text": "Malaysia menggugurkan rancangan undang-undang jerebunya pada 2023. Belum ada rang undang-undang baharu.",
+   "speak": "Malaysia menggugurkan rancangan undang-undang jerebunya pada tahun dua ribu dua puluh tiga. Belum ada rang undang-undang baharu."
+  },
+  {
+   "id": "g4",
+   "label": "Perjanjian",
+   "source": "Anwar Ibrahim · Malay Mail, 8.10.2026",
+   "text": "Pada 8 Oktober, Perdana Menteri berkata Presiden Prabowo bersetuju mengambil langkah yang perlu.",
+   "speak": "Pada lapan Oktober, Perdana Menteri berkata, Presiden Prabowo bersetuju mengambil langkah yang perlu."
+  },
+  {
+   "id": "g5",
+   "label": "Belum diterbitkan",
+   "source": "Kenyataan kerajaan Indonesia tentang episod ini: tiada ditemui setakat 8.10.2026",
+   "text": "Kenyataan kerajaan Indonesia tentang episod ini belum kami temui.",
+   "gapAfter": 0.5
+  },
+  {
+   "id": "n1",
+   "label": "Seterusnya",
+   "source": "MetMalaysia, kenyataan media 6.10.2026",
+   "text": "MetMalaysia menjangka peralihan monsun bermula 9 Oktober. Jerebu rentas sempadan dijangka beransur kurang.",
+   "speak": "MetMalaysia menjangka peralihan monsun bermula sembilan Oktober. Jerebu rentas sempadan dijangka beransur kurang."
+  },
+  {
+   "id": "n3",
+   "label": "Seterusnya",
+   "source": "Tiada pengumuman setakat 8.10.2026, 17:30",
+   "text": "Keputusan untuk sekolah di Johor selepas Jumaat belum diumumkan.",
+   "gapAfter": 0.6
+  },
+  {
+   "id": "n4",
+   "label": "Zarah",
+   "source": "JAS APIMS · Segamat · 8 Okt 2026, 17:00",
+   "text": "Segamat, jam 5 petang. 191.",
+   "speak": "Segamat, jam lima petang. Seratus sembilan puluh satu."
+  }
+ ]
+}

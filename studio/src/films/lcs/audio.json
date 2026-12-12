@@ -1,0 +1,11 @@
+{
+  "sfx": {
+    "weld": {"text": "Welding arc crackle and sizzle in a shipyard, short burst", "dur": 1.5},
+    "clang": {"text": "Heavy steel plate impact clang echoing in a large shipyard hall", "dur": 1.5},
+    "sonar": {"text": "Submarine sonar ping, single clean ping with long underwater echo", "dur": 2.0},
+    "horn": {"text": "Deep naval ship horn blast, distant, short", "dur": 2.0},
+    "gavel": {"text": "Wooden gavel striking twice in a parliament chamber", "dur": 1.0},
+    "alarm": {"text": "Short warning klaxon alarm on a warship, two pulses", "dur": 1.2}
+  },
+  "music": {"prompt": "Tense investigative documentary score about a delayed naval warship programme, low pulsing strings, deep synth drones, steady military snare ticks, sense of unfinished business and accountability, no vocals, builds slowly, clean ending", "secs": 105}
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "bajet",
+  "title": "RM461.84 bilion: ke mana duit pergi?",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Anwar Ibrahim.",
+  "chapters": [
+    {"from": "L03", "label": "Resit anda"},
+    {"from": "L04", "label": "Aliran wang"},
+    {"from": "L07", "label": "Hujah kerajaan"},
+    {"from": "L08", "label": "Lonjakan"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 7.5, "style": "none", "text": "Terminal membaca Anggaran Perbelanjaan Persekutuan 2027 dan menemui jumlah besar RM461.84 bilion.", "viz": "terminal"},
+    {"id": "L02", "dur": 4, "style": "hook", "text": "RM461.84 bilion. Ke mana duit itu pergi?", "hl": ["pergi?"], "viz": "slam"},
+    {"id": "L03", "dur": 12, "text": "Bahagikan kepada 34.4 juta penduduk: kira-kira RM13,400 seorang setahun. Ini resitnya.", "hl": ["RM13,400 seorang"], "src": "Kiraan Paksi: Anggaran Perbelanjaan Persekutuan 2027 (MOF) ÷ penduduk S2 2026 (DOSM)", "viz": "receipt"},
+    {"id": "L04", "dur": 9, "text": "Tiga saluran: RM261.4 bilion untuk kementerian, RM115.5 bilion tanggungan wajib seperti hutang dan pencen, dan RM85 bilion pembangunan.", "hl": ["RM261.4 bilion", "RM115.5 bilion", "RM85 bilion"], "src": "Anggaran Perbelanjaan Persekutuan 2027, MOF · hlm 1", "viz": "river"},
+    {"id": "L05", "dur": 9, "text": "Pendidikan menerima RM69.0 bilion, Kesihatan RM47.7 bilion.", "hl": ["RM69.0 bilion", "RM47.7 bilion"], "src": "Anggaran Perbelanjaan Persekutuan 2027, MOF · B.63, B.42", "viz": "city"},
+    {"id": "L06", "dur": 8, "text": "Tetapi perbelanjaan kerana hutang negara, RM61.0 bilion, lebih besar daripada peruntukan Kesihatan.", "hl": ["RM61.0 bilion", "lebih besar"], "src": "Anggaran Perbelanjaan Persekutuan 2027, MOF · T.13, B.42", "viz": "debt"},
+    {"id": "L07", "dur": 8.55, "style": "none", "text": "Insya-Allah, defisit 2027 akan turun lagi kepada 3.3 peratus, menuju sasaran 3 peratus…", "viz": "clipdefisit"},
+    {"id": "L08", "dur": 8, "text": "Kenaikan paling besar: subsidi dan bantuan tunai di bawah Perbendaharaan, daripada RM29.8 bilion kepada RM53.0 bilion.", "hl": ["RM53.0 bilion"], "src": "Anggaran Perbelanjaan Persekutuan 2027, MOF · B.11, hlm 177", "viz": "subsidi"},
+    {"id": "L09", "dur": 5.4, "style": "none", "text": "Krisis Asia Barat meningkatkan subsidi bahan api hingga 40 bilion ringgit.", "viz": "clipsubsidi"},
+    {"id": "L10", "dur": 6.5, "text": "Peruntukan Suruhanjaya Pilihan Raya pula naik lebih tiga kali ganda: RM367 juta kepada RM1.18 bilion.", "hl": ["lebih tiga kali ganda"], "src": "Anggaran Perbelanjaan Persekutuan 2027, MOF · B.4, hlm 24", "viz": "spr"},
+    {"id": "L11", "dur": 7, "text": "Ada pakar ekonomi menyifatkannya “belanjawan pilihan raya”. PN pula kata ia “berlari di tempat sama”.", "hl": ["“belanjawan pilihan raya”", "“berlari di tempat sama”"], "src": "FMT dan Malaysiakini, 9 Okt 2026", "viz": "reactions"},
+    {"id": "L12", "dur": 5, "style": "hook", "text": "Daripada RM13,400 anda, mana patut dapat lebih?", "hl": ["patut dapat lebih?"], "viz": "question"},
+    {"id": "L13", "dur": 4, "style": "credits", "text": "Sumber: Anggaran Perbelanjaan Persekutuan 2027 dan Ucapan Belanjawan 2027 (MOF), DOSM (penduduk S2 2026), saluran YouTube rasmi Anwar Ibrahim, FMT, Malaysiakini.", "viz": "credits"}
+  ]
+}

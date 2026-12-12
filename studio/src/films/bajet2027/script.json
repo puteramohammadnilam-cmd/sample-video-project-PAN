@@ -1,0 +1,224 @@
+{
+ "title": "Belanjawan 2027: membaca jumlahnya, 8 Oktober 2026",
+ "lines": [
+  {
+   "id": "k1",
+   "label": "Kotak",
+   "source": "Paksi · 1 kotak = RM1 bilion",
+   "text": "Kita bayangkan ni satu kotak. Nilainya RM1 bilion.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Kita bayangkan ni satu kotak. Nilainya satu bilion ringgit."
+  },
+  {
+   "id": "k2",
+   "label": "Kotak",
+   "source": "MOF · Belanjawan 2026",
+   "text": "Dalam video ini, setiap kotak mewakili RM1 bilion daripada belanjawan kerajaan bagi tahun 2026.",
+   "gapAfter": 0.6,
+   "volatile": false,
+   "speak": "Dalam video ini, setiap kotak mewakili satu bilion ringgit, daripada belanjawan kerajaan bagi tahun dua ribu dua puluh enam."
+  },
+  {
+   "id": "j1",
+   "label": "Jadual",
+   "source": "MOF · Bernama, 6.10.2026",
+   "text": "Belanjawan 2027 akan dibentangkan di Dewan Rakyat pada 9 Oktober 2026, jam 3.30 petang.",
+   "gapAfter": 0.35,
+   "volatile": true,
+   "speak": "Belanjawan dua ribu dua puluh tujuh akan dibentangkan di Dewan Rakyat pada sembilan Oktober, dua ribu dua puluh enam, jam tiga setengah petang."
+  },
+  {
+   "id": "j3",
+   "label": "Jadual",
+   "source": "MOF · Kenyataan Prabelanjawan 2027",
+   "text": "Perdana Menteri Anwar Ibrahim, yang juga Menteri Kewangan, akan membentangkannya.",
+   "gapAfter": 0.6,
+   "volatile": true
+  },
+  {
+   "id": "u1",
+   "label": "Jumlah",
+   "source": "MOF · Ucapan Belanjawan 2026, perenggan 16",
+   "text": "Bagi Belanjawan 2026, angka yang diumumkan dalam ucapan belanjawan ialah RM470 bilion.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Bagi Belanjawan dua ribu dua puluh enam, angka yang diumumkan dalam ucapan belanjawan ialah empat ratus tujuh puluh bilion ringgit."
+  },
+  {
+   "id": "u2",
+   "label": "Jumlah",
+   "source": "MOF · Ucapan Belanjawan 2026",
+   "text": "Namun, angka itu tidak semuanya perbelanjaan kerajaan persekutuan.",
+   "gapAfter": 0.35,
+   "volatile": false
+  },
+  {
+   "id": "u3",
+   "label": "Jumlah",
+   "source": "MOF · GLIC RM30b · awam swasta RM10b · badan berkanun dan MKD RM10.8b",
+   "text": "Sebanyak RM50.8 bilion daripadanya ialah pelaburan oleh syarikat pelaburan berkaitan kerajaan, projek kerjasama awam swasta, badan berkanun persekutuan dan syarikat Menteri Kewangan Diperbadankan.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Sebanyak lima puluh perpuluhan lapan bilion ringgit daripadanya, ialah pelaburan oleh syarikat pelaburan berkaitan kerajaan, projek kerjasama awam swasta, badan berkanun persekutuan, dan syarikat Menteri Kewangan Diperbadankan."
+  },
+  {
+   "id": "u4",
+   "label": "Jumlah",
+   "source": "MOF · Anggaran Perbelanjaan Persekutuan 2026",
+   "text": "Pelaburan ini tidak dibentangkan untuk diundi oleh Ahli Parlimen.",
+   "gapAfter": 0.35,
+   "volatile": false
+  },
+  {
+   "id": "u5",
+   "label": "Jumlah",
+   "source": "MOF · Tinjauan Fiskal 2026",
+   "text": "Perbelanjaan kerajaan persekutuan sendiri bagi tahun 2026 ialah RM419.2 bilion.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Perbelanjaan kerajaan persekutuan sendiri bagi tahun dua ribu dua puluh enam, ialah empat ratus sembilan belas perpuluhan dua bilion ringgit."
+  },
+  {
+   "id": "u6",
+   "label": "Jumlah",
+   "source": "MOF · Tinjauan Fiskal 2026 · RM338.202b + RM81.0b",
+   "text": "Jumlah ini terdiri daripada perbelanjaan mengurus sebanyak RM338.2 bilion dan perbelanjaan pembangunan sebanyak RM81 bilion.",
+   "gapAfter": 0.6,
+   "volatile": false,
+   "speak": "Jumlah ini terdiri daripada perbelanjaan mengurus sebanyak tiga ratus tiga puluh lapan perpuluhan dua bilion ringgit, dan perbelanjaan pembangunan sebanyak lapan puluh satu bilion ringgit."
+  },
+  {
+   "id": "m1",
+   "label": "Mengurus",
+   "source": "MOF · Tinjauan Fiskal 2026",
+   "text": "Perbelanjaan mengurus ialah kos menjalankan kerajaan setiap tahun.",
+   "gapAfter": 0.35,
+   "volatile": false
+  },
+  {
+   "id": "m2",
+   "label": "Mengurus",
+   "source": "MOF · Tinjauan Fiskal 2026, Jadual 3.1",
+   "text": "Dua bahagian terbesarnya ialah emolumen penjawat awam, iaitu gaji dan elaun, sebanyak RM109.4 bilion, serta bayaran khidmat hutang sebanyak RM58.3 bilion.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Dua bahagian terbesarnya ialah emolumen penjawat awam, iaitu gaji dan elaun, sebanyak seratus sembilan perpuluhan empat bilion ringgit, serta bayaran khidmat hutang, sebanyak lima puluh lapan perpuluhan tiga bilion ringgit."
+  },
+  {
+   "id": "m3",
+   "label": "Mengurus",
+   "source": "Kiraan Paksi · RM167.666b daripada RM338.202b",
+   "text": "Emolumen dan khidmat hutang merangkumi 49.6 peratus daripada perbelanjaan mengurus.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Emolumen dan khidmat hutang merangkumi empat puluh sembilan perpuluhan enam peratus, daripada perbelanjaan mengurus."
+  },
+  {
+   "id": "m4",
+   "label": "Mengurus",
+   "source": "MOF · anggaran Oktober 2025",
+   "text": "Angka ini ialah anggaran yang dibentangkan pada Oktober 2025, bukan jumlah sebenar yang telah dibelanjakan.",
+   "gapAfter": 0.6,
+   "volatile": false,
+   "speak": "Angka ini ialah anggaran yang dibentangkan pada Oktober dua ribu dua puluh lima, bukan jumlah sebenar yang telah dibelanjakan."
+  },
+  {
+   "id": "d1",
+   "label": "Defisit",
+   "source": "MOF · Tinjauan Fiskal 2026 · sebelum langkah cukai",
+   "text": "Hasil kerajaan bagi tahun 2026 dianggarkan sebanyak RM343.1 bilion.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Hasil kerajaan bagi tahun dua ribu dua puluh enam, dianggarkan sebanyak tiga ratus empat puluh tiga perpuluhan satu bilion ringgit."
+  },
+  {
+   "id": "d2",
+   "label": "Defisit",
+   "source": "MOF · Tinjauan Fiskal 2026",
+   "text": "Kekurangan antara hasil dan perbelanjaan ditampung melalui pinjaman, dan dikenali sebagai defisit fiskal.",
+   "gapAfter": 0.35,
+   "volatile": false
+  },
+  {
+   "id": "d3",
+   "label": "Defisit",
+   "source": "MOF · Tinjauan Fiskal 2026 · RM74.578b",
+   "text": "Kerajaan menyasarkan defisit sebanyak 3.5 peratus daripada Keluaran Dalam Negara Kasar bagi tahun 2026, iaitu kira-kira RM74.6 bilion.",
+   "gapAfter": 0.6,
+   "volatile": false,
+   "speak": "Kerajaan menyasarkan defisit sebanyak tiga perpuluhan lima peratus daripada Keluaran Dalam Negara Kasar bagi tahun dua ribu dua puluh enam, iaitu kira-kira tujuh puluh empat perpuluhan enam bilion ringgit."
+  },
+  {
+   "id": "p1",
+   "label": "Proses",
+   "source": "Bernama, 1.12.2025 · MOF, 15.12.2025",
+   "text": "Belanjawan 2026 diluluskan oleh Dewan Rakyat pada 1 Disember 2025, dan oleh Dewan Negara pada 15 Disember.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Belanjawan dua ribu dua puluh enam diluluskan oleh Dewan Rakyat pada satu Disember, dua ribu dua puluh lima, dan oleh Dewan Negara pada lima belas Disember."
+  },
+  {
+   "id": "p2",
+   "label": "Proses",
+   "source": "Bernama, 6.10.2026",
+   "text": "Bagi Belanjawan 2027, perbahasan peringkat dasar di Dewan Rakyat dijadualkan dari 12 hingga 22 Oktober.",
+   "gapAfter": 0.35,
+   "volatile": true,
+   "speak": "Bagi Belanjawan dua ribu dua puluh tujuh, perbahasan peringkat dasar di Dewan Rakyat dijadualkan dari dua belas, hingga dua puluh dua Oktober."
+  },
+  {
+   "id": "p3",
+   "label": "Proses",
+   "source": "Bernama, 6.10.2026",
+   "text": "Peringkat jawatankuasa, iaitu perbahasan bagi setiap kementerian, dijadualkan dari 2 hingga 26 November.",
+   "gapAfter": 0.35,
+   "volatile": true,
+   "speak": "Peringkat jawatankuasa, iaitu perbahasan bagi setiap kementerian, dijadualkan dari dua, hingga dua puluh enam November."
+  },
+  {
+   "id": "p4",
+   "label": "Proses",
+   "source": "Takwim Dewan Rakyat · tiada tarikh diterbitkan",
+   "text": "Tarikh undian akhir di Dewan Rakyat belum diumumkan.",
+   "gapAfter": 0.6,
+   "volatile": true
+  },
+  {
+   "id": "b1",
+   "label": "Selepas ini",
+   "source": "Rafizi Ramli · Utusan, 5.10.2026",
+   "text": "Rafizi Ramli dari Parti Bersama Malaysia berkata Belanjawan 2027 berkemungkinan belanjawan terakhir sebelum Pilihan Raya Umum ke-16.",
+   "gapAfter": 0.35,
+   "volatile": true,
+   "speak": "Rafizi Ramli dari Parti Bersama Malaysia berkata, Belanjawan dua ribu dua puluh tujuh berkemungkinan belanjawan terakhir, sebelum Pilihan Raya Umum keenam belas."
+  },
+  {
+   "id": "b2",
+   "label": "Selepas ini",
+   "source": "The Star, 6.10.2026",
+   "text": "Penggal Parlimen ke-15 akan tamat dengan sendirinya pada 19 Disember 2027.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Penggal Parlimen kelima belas akan tamat dengan sendirinya, pada sembilan belas Disember, dua ribu dua puluh tujuh."
+  },
+  {
+   "id": "b3",
+   "label": "Selepas ini",
+   "source": "MOF · Tinjauan Fiskal 2026",
+   "text": "Apabila Belanjawan 2027 dibentangkan, perbandingan yang adil ialah antara perbelanjaan kerajaan persekutuan bagi kedua-dua tahun, iaitu RM419.2 bilion bagi tahun 2026.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Apabila Belanjawan dua ribu dua puluh tujuh dibentangkan, perbandingan yang adil ialah antara perbelanjaan kerajaan persekutuan bagi kedua-dua tahun, iaitu empat ratus sembilan belas perpuluhan dua bilion ringgit, bagi tahun dua ribu dua puluh enam."
+  },
+  {
+   "id": "b4",
+   "label": "Kotak",
+   "source": "Paksi · 1 kotak = RM1 bilion",
+   "text": "Setiap kotak dalam rajah ini kekal bernilai RM1 bilion.",
+   "gapAfter": 0.35,
+   "volatile": false,
+   "speak": "Setiap kotak dalam rajah ini kekal bernilai satu bilion ringgit."
+  }
+ ]
+}

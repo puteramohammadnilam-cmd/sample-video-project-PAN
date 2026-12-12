@@ -1,0 +1,23 @@
+{
+  "slug": "seagames",
+  "title": "Sukan SEA 2027: RM700 juta, dan kos yang belum dikira",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {"from": "L04", "label": "Kos anjuran"},
+    {"from": "L05", "label": "Naik taraf"},
+    {"from": "L07", "label": "Jumlah"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 7, "style": "none", "text": "Anggaran kos menganjurkan Sukan SEA 2027: RM700 juta.", "viz": "coldopen"},
+    {"id": "L02", "dur": 5, "style": "none", "text": "RM700 juta kos anjuran sahaja. RM280 juta naik taraf venue di Sarawak, berasingan. Jumlah penuh?", "viz": "hook"},
+    {"id": "L03", "dur": 7.6, "style": "none", "text": "Peruntukan RM240 juta disediakan untuk tujuan persiapan Sukan SEA dan Sukan Para ASEAN.", "viz": "clipbajet"},
+    {"id": "L04", "dur": 7, "text": "Kos anjuran dikongsi dua: Sarawak dan Persekutuan.", "hl": ["dikongsi dua:"], "src": "Kerajaan Sarawak, Feb 2026; Belanjawan 2027", "viz": "whopays"},
+    {"id": "L05", "dur": 8.5, "text": "Naik taraf venue di luar angka itu. Angka Sarawak pun berubah.", "hl": ["di luar angka itu."], "src": "UKAS Sarawak, 12 Feb & 28 Apr 2026", "viz": "upgrades"},
+    {"id": "L06", "dur": 8, "text": "Di Kuala Lumpur, nilai kontrak naik taraf Stadium Nasional tidak didedahkan.", "hl": ["tidak didedahkan."], "src": "FMT, 20 & 29 Mei 2026", "viz": "bukitjalil"},
+    {"id": "L07", "dur": 8, "text": "Yang diketahui: kira-kira RM980 juta. Selebihnya tiada angka.", "hl": ["tiada angka."], "viz": "tally"},
+    {"id": "L08", "dur": 7, "text": "Kali terakhir: RM608.7 juta, juara dengan 145 emas.", "hl": ["145 emas."], "viz": "bench"},
+    {"id": "L09", "dur": 5, "style": "hook", "text": "Bila patut kos penuh didedahkan?", "hl": ["Bila patut"], "viz": "question"},
+    {"id": "L10", "dur": 6.5, "style": "credits", "text": "Sumber: saluran YouTube rasmi Anwar Ibrahim (Belanjawan 2027, 9 Okt 2026), Dewan Rakyat (22 Okt 2024), UKAS Sarawak, Bernama, FMT, NST, Malay Mail, The Star, RTM. Dakwaan berkaitan tender belum dibuktikan. Visual stadium ialah ilustrasi.", "viz": "credits"}
+  ]
+}

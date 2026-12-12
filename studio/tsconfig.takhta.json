@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.takhta.tsx", "src/**/*.d.ts"]}

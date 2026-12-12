@@ -1,0 +1,8 @@
+{
+  "sfx": {
+    "bell": {"text": "Parliament division bell ringing continuously in a large chamber, electric school-style bell, 2 seconds", "dur": 2.0},
+    "sand": {"text": "Fine sand pouring steadily through an hourglass, soft close-up trickle", "dur": 3.0},
+    "clock": {"text": "Large old wall clock ticking, four slow ticks, resonant", "dur": 2.5}
+  },
+  "music": {"prompt": "Tense parliamentary drama score, steady ticking clock pulse, minimal piano motif, low strings swelling, sense of time running out, restrained, no vocals, builds to a firm final hit, clean ending", "secs": 95}
+}

@@ -1,0 +1,9 @@
+{
+  "sfx": {
+    "ballot": {"text": "Folded paper ballot dropped into a plastic ballot box, single soft thud", "dur": 0.8},
+    "chess": {"text": "Heavy wooden chess piece placed firmly on a wooden board, single click", "dur": 0.6},
+    "tally": {"text": "Felt pen quickly scratching tally marks on paper", "dur": 1.0},
+    "crowd": {"text": "Distant political rally crowd murmur outdoors at night, no clear words", "dur": 4.0}
+  },
+  "music": {"prompt": "Suspenseful modern election-night news score, pulsing synth bass, steady ticking hi-hat, taut strings, strategic and tense like a chess match, no vocals, builds to a firm final hit, clean ending", "secs": 95}
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "gig",
+  "title": "Pekerja gig: pakej RM160 juta, rider dapat berapa?",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Anwar Ibrahim.",
+  "chapters": [
+    {"from": "L03", "label": "600 ribu rakyat"},
+    {"from": "L04", "label": "Isi pakej"},
+    {"from": "L07", "label": "Perlindungan"},
+    {"from": "L09", "label": "Belum muktamad"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 9.95, "style": "none", "text": "Sementara itu, kerajaan dan pihak Grab bersetuju untuk membiayai bersama satu pakej bernilai 160 juta ringgit.", "viz": "coldopen"},
+    {"id": "L02", "dur": 4, "style": "hook", "text": "RM160 juta. Driver dan rider dapat berapa?", "hl": ["dapat berapa?"], "viz": "slam"},
+    {"id": "L03", "dur": 8.1, "style": "none", "text": "Pekerja gig sekarang ini dah mencecah 600 ribu rakyat. E-hailing, p-hailing.", "viz": "clip600"},
+    {"id": "L04", "dur": 8, "text": "Pakejnya meliputi kadar pendapatan minimum yang lebih tinggi, bantuan kos penyelenggaraan dan insurans kenderaan, serta caruman PERKESO.", "hl": ["kadar pendapatan minimum", "insurans", "PERKESO"], "src": "Ucapan Belanjawan 2027, para 34", "viz": "package"},
+    {"id": "L05", "dur": 10.45, "style": "none", "text": "Ini bermakna pendapatan bersih untuk pemandu e-hailing pada tahap median dijangka meningkat sehingga 227 ringgit sebulan.", "viz": "clip227"},
+    {"id": "L06", "dur": 9, "text": "Setahun, itu sehingga RM2,724 bagi pemandu e-hailing median. Penghantar p-hailing pula sehingga RM100 sebulan, atau RM1,200 setahun.", "hl": ["RM2,724", "RM1,200"], "src": "Kiraan Paksi daripada unjuran kerajaan", "viz": "earnings"},
+    {"id": "L07", "dur": 15.0, "style": "none", "text": "Kerajaan bersetuju menawarkan insentif caruman padanan PERKESO 35% kepada pekerja e-hailing dan p-hailing. Insentif akan ditingkatkan kepada 50% sekiranya syarikat platform turut menanggung caruman untuk pekerja.", "viz": "clipperkeso"},
+    {"id": "L08", "dur": 9, "text": "KWSP pula padankan simpanan sehingga RM600 setahun, maksimum RM6,000 seumur hidup. BSN dan Agrobank sediakan RM270 juta untuk berniaga dan beli rumah pertama.", "hl": ["RM600 setahun", "RM270 juta"], "src": "Ucapan Belanjawan 2027, para 34", "viz": "perks"},
+    {"id": "L09", "dur": 9, "text": "Grab kata matlamatnya naikkan pendapatan tanpa naikkan tambang. Kadar pendapatan minimum muktamad masih dirunding Majlis Perundingan Gig, dijangka awal 2027.", "hl": ["tanpa naikkan tambang", "awal 2027"], "src": "Malay Mail, 10 Okt 2026; Ucapan Belanjawan 2027; KESUMA", "viz": "status"},
+    {"id": "L10", "dur": 8.5, "text": "Persatuan Rakan Grab Malaysia sambut baik, dan kata bantuan kos insurans paling penting.", "hl": ["bantuan kos insurans"], "src": "Bernama, 9 Okt 2026", "viz": "reactions"},
+    {"id": "L11", "dur": 5, "style": "hook", "text": "Driver dan rider, cukup ke?", "hl": ["cukup ke?"], "viz": "question"},
+    {"id": "L12", "dur": 7, "style": "credits", "text": "Sumber: Ucapan Belanjawan 2027 (MOF), saluran YouTube rasmi Anwar Ibrahim, Bernama, Malay Mail, KESUMA (Akta Pekerja Gig 2025). Kiraan Paksi: unjuran 'sehingga', pada tahap median.", "viz": "credits"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "nepal",
+  "title": "54 rakyat Malaysia masih hilang di Nepal",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {"from": "L03", "label": "Banjir"},
+    {"from": "L05", "label": "Pencarian"},
+    {"from": "L09", "label": "Sijil"},
+    {"from": "L11", "label": "Waris"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 8, "style": "none", "text": "26 Ogos, 8:37 pagi. Runtuhan ais dan batu. Banjir kilat menuruni lembah Bhote Koshi.", "viz": "coldopen"},
+    {"id": "L02", "dur": 4.5, "style": "none", "text": "54 rakyat Malaysia. 46 hari. Masih hilang.", "viz": "hook"},
+    {"id": "L03", "dur": 7, "text": "Lebih 1,400 maut. 5,285 masih hilang, termasuk 636 warga asing.", "hl": ["5,285", "636 warga asing."], "src": "NDRRMA Nepal via Reuters, 7 Okt; Menteri Luar Negeri, 5 Okt", "viz": "missing"},
+    {"id": "L04", "dur": 7.6, "style": "none", "text": "… bahawa 54 orang rakyat Malaysia itu masih dalam kategori hilang dan tak dapat dikesan.", "viz": "clip54"},
+    {"id": "L05", "dur": 8.6, "style": "none", "text": "Beberapa hari kemudian, banjir lumpur dan yang berbatu-batu itu telah menjadi keras, menjadi simen. Jadi tak dapat apa yang dilakukan.", "viz": "clipsimen"},
+    {"id": "L06", "dur": 5, "text": "5 Okt: Nepal hentikan operasi mencari dan menyelamat.", "hl": ["hentikan"], "src": "Majlis Kebangsaan DRRM Nepal, 5 Okt 2026", "viz": "sarstop"},
+    {"id": "L07", "dur": 6.5, "text": "Asalnya 55. Pada 1 Okt, seorang hadir sendiri di pejabat Malaysia di Kathmandu.", "hl": ["hadir sendiri"], "src": "Mohamad Hasan, Dewan Rakyat, 5 Okt 2026", "viz": "logbook"},
+    {"id": "L08", "dur": 9.3, "style": "none", "text": "Mereka perlu mendaftar dan tulis nama di buku catatan di setiap pos yang mereka lalui. Tetapi ia memerlukan masa.", "viz": "clipbuku"},
+    {"id": "L09", "dur": 9, "text": "Tanpa jasad, sijil kematian tertangguh.", "hl": ["tertangguh."], "src": "Kathmandu Post, 9 Okt; Akta Keterangan 1950", "viz": "clocks"},
+    {"id": "L10", "dur": 7, "text": "Tanpa sijil, urusan waris tersekat.", "hl": ["tersekat."], "src": "MASFIH (keluarga mangsa), Malaysiakini, Sep 2026", "viz": "paperwork"},
+    {"id": "L11", "dur": 8.5, "text": "Ada yang bergerak. Pertemuan dengan PM masih ditunggu.", "hl": ["masih ditunggu."], "src": "Bernama & The Star, 8–9 Okt; Dewan Rakyat, 5 Okt", "viz": "movers"},
+    {"id": "L12", "dur": 5, "style": "hook", "text": "Berapa lama lagi waris perlu menunggu?", "hl": ["Berapa lama lagi"], "viz": "question"},
+    {"id": "L13", "dur": 6.5, "style": "credits", "text": "Sumber: saluran YouTube rasmi Parlimen Malaysia (Dewan Rakyat, 5 Okt 2026), peta ERCC/DG ECHO (2 Sep 2026), NDRRMA Nepal, Reuters, Bernama, The Star, Malaysiakini, Kathmandu Post. Rupa bumi: AWS Terrain Tiles (SRTM). Foto: Pustam.EGR, Wikimedia Commons (CC BY 4.0).", "viz": "credits"}
+  ]
+}

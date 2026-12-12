@@ -1,0 +1,13 @@
+{
+  "sfx": {
+    "typing": {"text": "Fast mechanical keyboard typing on a computer terminal, crisp clicky keys, short burst", "dur": 1.5},
+    "boot": {"text": "Retro computer terminal powering on, short digital chirp and soft electronic hum rising", "dur": 1.2},
+    "printer": {"text": "Thermal receipt printer printing a long receipt, rapid whirring buzz with paper feeding out", "dur": 3.0},
+    "tear": {"text": "Paper receipt torn off a printer, one quick crisp paper tear", "dur": 0.6},
+    "flow": {"text": "Rushing stream of digital energy flowing through glowing pipes, futuristic whoosh with sparkling particles", "dur": 3.0},
+    "flyby": {"text": "Fast cinematic camera dive fly-through whoosh, deep rush of air passing by", "dur": 1.6},
+    "register": {"text": "Cash register ka-ching bell, single clean ring", "dur": 0.8},
+    "counter": {"text": "Fast mechanical odometer counter rolling digits, rising pitch, short", "dur": 1.5}
+  },
+  "music": {"prompt": "Dark investigative documentary electronic score for a news explainer about a national budget, pulsing analog synth bass, ticking clock-like percussion, tense but driving, builds gradually with a confident lift in the second half, no vocals, clean ending", "secs": 95}
+}

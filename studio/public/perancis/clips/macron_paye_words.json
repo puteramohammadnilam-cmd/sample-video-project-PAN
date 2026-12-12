@@ -1,0 +1,62 @@
+[
+ {
+  "w": "Ceux",
+  "start": 0.42,
+  "end": 0.74
+ },
+ {
+  "w": "qui",
+  "start": 0.74,
+  "end": 0.8
+ },
+ {
+  "w": "ont",
+  "start": 0.8,
+  "end": 0.94
+ },
+ {
+  "w": "détruit",
+  "start": 0.94,
+  "end": 1.36
+ },
+ {
+  "w": "doivent",
+  "start": 1.36,
+  "end": 1.6
+ },
+ {
+  "w": "payer.",
+  "start": 1.6,
+  "end": 1.93
+ },
+ {
+  "w": "Ceux",
+  "start": 2.52,
+  "end": 2.66
+ },
+ {
+  "w": "qui",
+  "start": 2.66,
+  "end": 2.78
+ },
+ {
+  "w": "ont",
+  "start": 2.78,
+  "end": 3.0
+ },
+ {
+  "w": "pillé",
+  "start": 3.0,
+  "end": 3.27
+ },
+ {
+  "w": "doivent",
+  "start": 3.45,
+  "end": 3.64
+ },
+ {
+  "w": "rembourser.",
+  "start": 3.64,
+  "end": 4.1
+ }
+]

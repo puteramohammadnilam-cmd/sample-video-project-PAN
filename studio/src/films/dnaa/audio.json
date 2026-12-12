@@ -1,0 +1,10 @@
+{
+  "sfx": {
+    "drawer": {"text": "Heavy metal filing cabinet drawer sliding open in a quiet records room", "dur": 1.2},
+    "door_creak": {"text": "Old heavy wooden door creaking slowly open, single creak", "dur": 2.0},
+    "door_shut": {"text": "Heavy door slamming shut with a deep thud and latch click", "dur": 1.0},
+    "redact": {"text": "Thick black marker swiping firmly across paper, single quick stroke", "dur": 0.6},
+    "room": {"text": "Low hum of a large empty archive room, fluorescent light buzz, distant air conditioning", "dur": 5.0}
+  },
+  "music": {"prompt": "Tense courtroom investigative score, low cello ostinato, muted piano hits, subtle ticking clock texture, ominous but restrained, steady pulse, no vocals, slow build to a firm final hit, clean ending", "secs": 90}
+}

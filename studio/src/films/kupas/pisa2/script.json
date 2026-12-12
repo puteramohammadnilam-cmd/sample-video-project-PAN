@@ -1,0 +1,28 @@
+{
+  "slug": "kupas_pisa2",
+  "title": "PAKSI KUPAS: PISA 2025, Bahagian 2 dari 4. Cuba jawab soalan PISA sebenar",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {"from": "L01", "label": "Tangga PISA"},
+    {"from": "L04", "label": "Soalan 1"},
+    {"from": "L07", "label": "Soalan 2"},
+    {"from": "L11", "label": "Maksudnya"}
+  ],
+  "lines": [
+    {"id": "L00", "dur": 10, "style": "none", "text": "PAKSI KUPAS: PISA 2025, Bahagian 2", "viz": "intro"},
+    {"id": "L01", "dur": 4.5, "text": "PISA susun pelajar ikut tahap. Tahap 2 ialah garis asas OECD.", "hl": ["garis asas"], "src": "OECD, PISA 2022 Results Jilid I, Jadual I.3.1", "viz": "ladder"},
+    {"id": "L02", "dur": 4, "text": "Contoh OECD untuk pelajar tahap 2:", "hl": ["tahap 2"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "l2ex"},
+    {"id": "L03", "dur": 4, "text": "Purata Malaysia 397, masih bawah garis itu.", "hl": ["bawah garis itu"], "src": "OECD, 8 Sep 2026; Singapura via seasia.co", "viz": "ladderMy"},
+    {"id": "L04", "dur": 3.5, "text": "Ini soalan sebenar PISA 2022.", "hl": ["soalan sebenar"], "src": "OECD (2023), PISA 2022 Released Mathematics Items", "viz": "item"},
+    {"id": "L05", "dur": 6.5, "text": "Soalan 1. Cuba jawab dalam 5 saat.", "hl": ["5 saat"], "viz": "quiz1"},
+    {"id": "L06", "dur": 5.5, "text": "Jawapan: 40%. Soalan tahap 2, cuma 35% pelajar kita capai.", "hl": ["40%"], "src": "OECD (2023), panduan markah dan Jadual I.3.2; Nota Negara Malaysia 2025", "viz": "reveal1"},
+    {"id": "L07", "dur": 8, "text": "Soalan 2. Lebih susah. Juga 5 saat.", "hl": ["Lebih susah"], "viz": "quiz2"},
+    {"id": "L08", "dur": 4.5, "text": "Jawapan: ya. Setiap baris, merah lebih satu.", "hl": ["Setiap baris"], "src": "OECD (2023), panduan markah, hlm. 13", "viz": "reveal2"},
+    {"id": "L09", "dur": 4.5, "text": "Jawab ya tanpa sebab? Markah kosong.", "hl": ["Markah kosong"], "src": "OECD (2023), panduan markah, hlm. 14", "viz": "rubric"},
+    {"id": "L10", "dur": 4, "text": "Soalan tahap 5. Cuma 0.6% pelajar kita capai.", "hl": ["0.6%"], "src": "OECD, Jadual I.3.2 (620 mata); Nota Negara Malaysia 2025", "viz": "ladderQ2"},
+    {"id": "L11", "dur": 4.5, "text": "KPM akui murid lemah faham konsep dan menaakul.", "hl": ["faham konsep dan menaakul"], "src": "Bernama, 13 Okt 2026", "viz": "kpm"},
+    {"id": "L12", "dur": 6, "style": "none", "text": "Bahagian 2 dari 4 selesai.", "viz": "next"},
+    {"id": "L13", "dur": 6, "style": "credits", "text": "Soalan: OECD (2023), PISA 2022 Released Main Survey New Mathematics Items, oecd.org. Tahap dan skor: OECD (2023), PISA 2022 Results Jilid I. Data Malaysia: OECD (2026), PISA 2025 Results: Malaysia. Corak dilukis semula oleh PAKSI. Imej satelit: Sentinel-2 cloudless 2016 oleh EOX (CC BY 4.0).", "viz": "credits"}
+  ]
+}

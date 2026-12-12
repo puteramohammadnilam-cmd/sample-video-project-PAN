@@ -1,0 +1,118 @@
+{
+  "slug": "pnros",
+  "title": "PN lawan RoS: boleh cabar, masih digantung",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {
+      "from": "L04",
+      "label": "Punca"
+    },
+    {
+      "from": "L05",
+      "label": "Kesan"
+    },
+    {
+      "from": "L07",
+      "label": "Hujah"
+    },
+    {
+      "from": "L09",
+      "label": "Jam undur"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 9.2,
+      "style": "none",
+      "text": "…tetapi menggantung sebuah parti politik itu dari segi undang-undang dan dari segi perlembagaan seolah-olah membunuh parti politik tersebut.",
+      "viz": "coldopen"
+    },
+    {
+      "id": "L02",
+      "dur": 6,
+      "style": "none",
+      "text": "18 hari ke penamaan calon PRN Melaka. PN masih digantung.",
+      "viz": "hook"
+    },
+    {
+      "id": "L03",
+      "dur": 9,
+      "text": "Hari ini, mahkamah benarkan PN cabar RoS. Tetapi penggantungan kekal.",
+      "hl": [
+        "penggantungan kekal."
+      ],
+      "viz": "ruling"
+    },
+    {
+      "id": "L04",
+      "dur": 12,
+      "text": "Puncanya: aduan Bersatu, rakan PN sendiri.",
+      "hl": [
+        "rakan PN sendiri."
+      ],
+      "viz": "timeline"
+    },
+    {
+      "id": "L05",
+      "dur": 9.5,
+      "text": "Sejak 23 September, menurut afidavit PN:",
+      "hl": [
+        "23 September,"
+      ],
+      "viz": "blocked"
+    },
+    {
+      "id": "L06",
+      "dur": 9,
+      "text": "Melaka 2021: dua kerusi PN dimenangi calon Bersatu.",
+      "hl": [
+        "calon Bersatu."
+      ],
+      "src": "Keputusan rasmi PRN Melaka 2021 (SPR); The Star (27 Sep, 5 Okt 2026)",
+      "viz": "melaka"
+    },
+    {
+      "id": "L07",
+      "dur": 10.5,
+      "text": "Di mahkamah, dua hujah bertembung.",
+      "hl": [
+        "dua hujah"
+      ],
+      "viz": "hujah"
+    },
+    {
+      "id": "L08",
+      "dur": 10.5,
+      "text": "Di luar mahkamah:",
+      "viz": "reaksi"
+    },
+    {
+      "id": "L09",
+      "dur": 11,
+      "text": "9 hari ke pendengaran. RoS belum buat keputusan.",
+      "hl": [
+        "belum buat keputusan."
+      ],
+      "viz": "countdown"
+    },
+    {
+      "id": "L10",
+      "dur": 5.5,
+      "style": "hook",
+      "text": "Bila patut RoS putuskan status PN?",
+      "hl": [
+        "Bila patut"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L11",
+      "dur": 7.5,
+      "style": "credits",
+      "text": "Sumber: Mahkamah Tinggi Kuala Lumpur (13 Okt 2026), Jabatan Pendaftaran Pertubuhan (RoS), SPR, Bernama, RTM, The Star, FMT, Malaysiakini, Berita Harian, Kosmo, Utusan Malaysia, Sinar Harian. Rakaman: MalaysiaGazette TV.",
+      "viz": "credits"
+    }
+  ]
+}

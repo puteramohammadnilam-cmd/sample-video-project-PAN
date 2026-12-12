@@ -1,0 +1,7 @@
+{
+  "sfx": {
+    "file_drop": {"text": "Thick paper file folder dropped onto a wooden desk, single thud", "dur": 0.8},
+    "seal": {"text": "Heavy rubber stamp pressed onto paper with a dull thump", "dur": 0.6}
+  },
+  "music": {"prompt": "Investigative noir news score, dark pulsing low synth bass, muted piano notes, slow ticking clock texture, sense of unanswered questions, restrained and serious, no vocals, slow build to a firm final hit, clean ending", "secs": 90}
+}

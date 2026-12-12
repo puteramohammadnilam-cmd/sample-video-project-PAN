@@ -1,0 +1,18 @@
+{
+  "_note": "Unsubsidised RON95 retail price (RM/litre), Peninsular, weekly from Thursday. MOF weekly media releases (5 Aug and 7 Oct 2026 checked directly); other weeks from MOF figures as reported by The Vibes, Berita Harian, Paul Tan and hargaminyak.my.",
+  "budi95": 1.99,
+  "launch": {"date": "2025-09-30", "ron95": 2.60, "subsidy": 0.61, "monthlyMax": 183},
+  "weeks": [
+    {"from": "30 Jul", "ron95": 3.82},
+    {"from": "6 Ogo", "ron95": 3.77},
+    {"from": "13 Ogo", "ron95": 3.62},
+    {"from": "20 Ogo", "ron95": 3.77},
+    {"from": "27 Ogo", "ron95": 3.82},
+    {"from": "3 Sep", "ron95": 3.77},
+    {"from": "10 Sep", "ron95": 4.02},
+    {"from": "17 Sep", "ron95": 4.37},
+    {"from": "24 Sep", "ron95": 4.57},
+    {"from": "1 Okt", "ron95": 4.52},
+    {"from": "8 Okt", "ron95": 4.67}
+  ]
+}

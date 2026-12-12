@@ -1,0 +1,257 @@
+{
+  "title": "Belanjawan 2027: cara membaca jumlahnya, 8 Oktober 2026",
+  "lines": [
+    {
+      "id": "k1",
+      "label": "KOTAK",
+      "source": "PAKSI · unit grafik · 8 Okt 2026",
+      "text": "Ini satu kotak. Dalam grafik ini, nilainya RM1 bilion.",
+      "speak": "Ini satu kotak. Dalam grafik ini, nilainya satu bilion ringgit.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "k2",
+      "label": "KOTAK",
+      "source": "PAKSI · unit grafik · 8 Okt 2026",
+      "text": "Setiap kotak mewakili anggaran wang setahun.",
+      "speak": "Setiap kotak mewakili anggaran wang setahun.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "k3",
+      "label": "KOTAK",
+      "source": "MOF · dokumen Belanjawan 2026 · dibentang 10 Okt 2025",
+      "text": "Pembandingnya ialah dokumen rasmi Belanjawan 2026.",
+      "speak": "Pembandingnya ialah dokumen rasmi Belanjawan dua ribu dua puluh enam.",
+      "gapAfter": 0.95,
+      "volatile": false
+    },
+    {
+      "id": "j1",
+      "label": "JADUAL",
+      "source": "MOF · Portal Belanjawan · semakan 8 Okt 2026, 20:35 MYT",
+      "text": "Belanjawan 2027 dijadualkan pada 9 Oktober 2026.",
+      "speak": "Belanjawan dua ribu dua puluh tujuh dijadualkan pada sembilan Oktober dua ribu dua puluh enam.",
+      "gapAfter": 0.35,
+      "volatile": true
+    },
+    {
+      "id": "j2",
+      "label": "JADUAL",
+      "source": "MOF · Portal Belanjawan · semakan 8 Okt 2026, 20:35 MYT",
+      "text": "Portal MOF menyatakan waktunya, jam 3.30 petang.",
+      "speak": "Portal M O F menyatakan waktunya, jam tiga setengah petang.",
+      "gapAfter": 0.35,
+      "volatile": true
+    },
+    {
+      "id": "j3",
+      "label": "JADUAL",
+      "source": "MOF · Portal Belanjawan · semakan 8 Okt 2026, 20:35 MYT",
+      "text": "Perdana Menteri dan Menteri Kewangan dijadualkan membentangkannya di Parlimen.",
+      "speak": "Perdana Menteri dan Menteri Kewangan dijadualkan membentangkannya di Parlimen.",
+      "gapAfter": 0.95,
+      "volatile": true
+    },
+    {
+      "id": "u1",
+      "label": "JUMLAH",
+      "source": "MOF · infografik · anggaran 2026",
+      "text": "Infografik Belanjawan 2026 memaparkan RM470 bilion.",
+      "speak": "Infografik Belanjawan dua ribu dua puluh enam memaparkan empat ratus tujuh puluh bilion ringgit.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "u2",
+      "label": "JUMLAH",
+      "source": "MOF · infografik · anggaran 2026",
+      "text": "Ia menggabungkan perbelanjaan mengurus, pembangunan dan tiga komponen pelaburan.",
+      "speak": "Ia menggabungkan perbelanjaan mengurus, pembangunan dan tiga komponen pelaburan.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "u3",
+      "label": "JUMLAH",
+      "source": "MOF · infografik · anggaran 2026",
+      "text": "Pelaburan itu melibatkan GLIC, kerjasama awam swasta, serta badan berkanun Persekutuan dan syarikat MKD.",
+      "speak": "Pelaburan itu melibatkan G L I C, kerjasama awam swasta, serta badan berkanun Persekutuan dan syarikat M K D.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "u4",
+      "label": "JUMLAH",
+      "source": "MOF · Tinjauan Fiskal · anggaran 2026, Seksyen 1",
+      "text": "Tinjauan Fiskal merekodkan perbelanjaan Persekutuan sebanyak RM419.2 bilion.",
+      "speak": "Tinjauan Fiskal merekodkan perbelanjaan Persekutuan sebanyak empat ratus sembilan belas perpuluhan dua bilion ringgit.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "u5",
+      "label": "JUMLAH",
+      "source": "MOF · Tinjauan Fiskal · anggaran 2026, Seksyen 1",
+      "text": "Jumlah ini menggunakan perbelanjaan mengurus dan pembangunan kasar.",
+      "speak": "Jumlah ini menggunakan perbelanjaan mengurus dan pembangunan kasar.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "u6",
+      "label": "JUMLAH",
+      "source": "MOF · Anggaran Persekutuan · anggaran 2026, hlm. v",
+      "text": "Dalam Buku Anggaran Persekutuan, jumlahnya dibundarkan kepada RM421.2 bilion.",
+      "speak": "Dalam Buku Anggaran Persekutuan, jumlahnya dibundarkan kepada empat ratus dua puluh satu perpuluhan dua bilion ringgit.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "u7",
+      "label": "JUMLAH",
+      "source": "MOF · Anggaran Persekutuan · anggaran 2026, hlm. v",
+      "text": "Di dalamnya, Simpanan Luar Jangka berjumlah RM2 bilion.",
+      "speak": "Di dalamnya, Simpanan Luar Jangka berjumlah dua bilion ringgit.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "u8",
+      "label": "JUMLAH",
+      "source": "PAKSI · kiraan dokumen MOF · anggaran 2026",
+      "text": "Simpanan itu menerangkan perbezaan antara dua jumlah tersebut.",
+      "speak": "Simpanan itu menerangkan perbezaan antara dua jumlah tersebut.",
+      "gapAfter": 0.95,
+      "volatile": false
+    },
+    {
+      "id": "m1",
+      "label": "MENGURUS",
+      "source": "MOF · Statistik Kewangan Awam · anggaran 2026, Jadual 3.1",
+      "text": "Perbelanjaan mengurus dibundarkan kepada RM338.2 bilion.",
+      "speak": "Perbelanjaan mengurus dibundarkan kepada tiga ratus tiga puluh lapan perpuluhan dua bilion ringgit.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "m2",
+      "label": "MENGURUS",
+      "source": "PAKSI · kiraan Jadual 3.1 MOF · anggaran 2026",
+      "text": "PAKSI menjumlahkan emolumen dan khidmat hutang daripada jadual itu.",
+      "speak": "Paksi menjumlahkan emolumen dan khidmat hutang daripada jadual itu.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "m3",
+      "label": "MENGURUS",
+      "source": "PAKSI · kiraan Jadual 3.1 MOF · anggaran 2026",
+      "text": "Bahagian dua komponen itu daripada perbelanjaan mengurus ialah 49.6%.",
+      "speak": "Bahagian dua komponen itu daripada perbelanjaan mengurus ialah empat puluh sembilan perpuluhan enam peratus.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "m4",
+      "label": "MENGURUS",
+      "source": "PAKSI · kiraan Jadual 3.1 MOF · anggaran 2026",
+      "text": "Kiraan menggunakan sepuluh komponen utama, tanpa mengulangi pecahan.",
+      "speak": "Kiraan menggunakan sepuluh komponen utama, tanpa mengulangi pecahan.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "m5",
+      "label": "MENGURUS",
+      "source": "MOF · Statistik Kewangan Awam · anggaran 2026",
+      "text": "Jadual ini memaparkan anggaran, tanpa mengukur pembayaran sebenar.",
+      "speak": "Jadual ini memaparkan anggaran, tanpa mengukur pembayaran sebenar.",
+      "gapAfter": 0.95,
+      "volatile": false
+    },
+    {
+      "id": "p1",
+      "label": "KELULUSAN",
+      "source": "MOF · rekod pembentangan · 10 Okt 2025",
+      "text": "Belanjawan 2026 dibentangkan pada 10 Oktober 2025.",
+      "speak": "Belanjawan dua ribu dua puluh enam dibentangkan pada sepuluh Oktober dua ribu dua puluh lima.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "p2",
+      "label": "KELULUSAN",
+      "source": "MOF · rekod kelulusan · 15 Dis 2025",
+      "text": "Parlimen meluluskannya pada 15 Disember tahun yang sama.",
+      "speak": "Parlimen meluluskannya pada lima belas Disember tahun yang sama.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "p3",
+      "label": "KELULUSAN",
+      "source": "MOF · rekod pewartaan · 31 Dis 2025",
+      "text": "Selepas Perkenan Diraja, akta perbekalan diwartakan pada 31 Disember.",
+      "speak": "Selepas Perkenan Diraja, akta perbekalan diwartakan pada tiga puluh satu Disember.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "p4",
+      "label": "KELULUSAN",
+      "source": "MOF · rekod Belanjawan 2026 · 2 Jan 2026",
+      "text": "Pembentangan, kelulusan dan pewartaan mempunyai tarikh yang berbeza.",
+      "speak": "Pembentangan, kelulusan dan pewartaan mempunyai tarikh yang berbeza.",
+      "gapAfter": 0.95,
+      "volatile": false
+    },
+    {
+      "id": "b1",
+      "label": "BELUM DITEMUI",
+      "source": "MOF · halaman penerbitan · 8 Okt 2026, 20:35 MYT",
+      "text": "Dokumen akhir Belanjawan 2027 belum ditemui pada halaman MOF yang dibaca.",
+      "speak": "Dokumen akhir Belanjawan dua ribu dua puluh tujuh belum ditemui pada halaman M O F yang dibaca.",
+      "gapAfter": 0.35,
+      "volatile": true
+    },
+    {
+      "id": "b2",
+      "label": "BELUM DITEMUI",
+      "source": "MOF · ucapan dan perbelanjaan · 8 Okt 2026, 20:35 MYT",
+      "text": "Halaman ucapan dan perbelanjaan masih memaparkan dokumen Belanjawan 2026.",
+      "speak": "Halaman ucapan dan perbelanjaan masih memaparkan dokumen Belanjawan dua ribu dua puluh enam.",
+      "gapAfter": 0.35,
+      "volatile": true
+    },
+    {
+      "id": "b3",
+      "label": "BELUM DITEMUI",
+      "source": "PAKSI · kaedah semakan sumber · 8 Okt 2026",
+      "text": "Jumlah belanjawan baharu perlu merujuk dokumen akhir kementerian.",
+      "speak": "Jumlah belanjawan baharu perlu merujuk dokumen akhir kementerian.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "b4",
+      "label": "BELUM DITEMUI",
+      "source": "PAKSI · perbandingan dokumen MOF · anggaran 2026",
+      "text": "Perbandingan ini memerlukan takrif angka yang sama.",
+      "speak": "Perbandingan ini memerlukan takrif angka yang sama.",
+      "gapAfter": 0.35,
+      "volatile": false
+    },
+    {
+      "id": "b5",
+      "label": "BELUM DITEMUI",
+      "source": "PAKSI · unit grafik · 8 Okt 2026",
+      "text": "Kotak pembukaan ini masih mewakili RM1 bilion dalam pembanding tadi.",
+      "speak": "Kotak pembukaan ini masih mewakili satu bilion ringgit dalam pembanding tadi.",
+      "gapAfter": 0.35,
+      "volatile": false
+    }
+  ]
+}

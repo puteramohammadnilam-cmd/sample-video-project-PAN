@@ -1,0 +1,21 @@
+{
+  "sfx": {
+    "impact": {"text": "Massive cinematic boom impact with deep sub drop and short metallic ring tail, punchy", "dur": 2.5},
+    "whip": {"text": "Very fast whip pan whoosh transition, short and punchy, airy", "dur": 0.6},
+    "tick": {"text": "Single crisp digital UI tick click, very short, clean", "dur": 0.5},
+    "roll": {"text": "Mechanical slot machine digit counter rolling fast then locking into place with a heavy clunk", "dur": 2},
+    "stamp": {"text": "Heavy metal rubber stamp slammed hard on paper on a wooden desk, loud thud with slight ring", "dur": 1},
+    "cascade": {"text": "Rapid cascade of forty soft UI pop blips accelerating over two seconds", "dur": 2.2},
+    "cash": {"text": "Old cash register drawer opening with a bright ka-ching bell", "dur": 1.5},
+    "card_flip": {"text": "Two stiff cards flipped quickly onto a table, crisp snap", "dur": 1},
+    "step": {"text": "Single short punchy synth stab note, modern, dry", "dur": 0.6},
+    "riser": {"text": "Cinematic tension riser, reversed cymbal and rising synth swell building for 2.5 seconds then abruptly cutting to silence", "dur": 2.6},
+    "bass_drop": {"text": "Deep 808 bass drop boom with sub rumble, modern trailer style", "dur": 2.5},
+    "swoosh_up": {"text": "Quick upward swoosh rising in pitch, short", "dur": 0.8},
+    "shutter": {"text": "Quick mechanical shutter slide, several thin metal slats snapping across in sequence, crisp", "dur": 0.8}
+  },
+  "music": {
+    "prompt": "Instrumental only, no vocals. Bold modern news motion-graphics underscore, 112 BPM, punchy tight kick, staccato synth bass, ticking hi-hats and claps, confident and driving but serious, like a Bloomberg or Vox explainer. Steady energy so text can be read over it. Ends cleanly.",
+    "secs": 80
+  }
+}

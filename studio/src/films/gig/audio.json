@@ -1,0 +1,11 @@
+{
+  "sfx": {
+    "notif": {"text": "Smartphone app notification chime, short bright two-note ding", "dur": 0.8},
+    "vibrate": {"text": "Phone vibrating on a table, two short buzzes", "dur": 1.0},
+    "tap": {"text": "Single soft touchscreen tap click", "dur": 0.5},
+    "scooter": {"text": "Motorcycle delivery scooter passing by on a city street, quick engine whoosh", "dur": 1.8},
+    "mapping": {"text": "Navigation app route recalculating, soft rising digital blip sequence", "dur": 1.2},
+    "coins": {"text": "Digital wallet balance increasing, quick bright coin cascade sound", "dur": 1.2}
+  },
+  "music": {"prompt": "Upbeat urban night-city lo-fi electronic beat for a news explainer about delivery riders and e-hailing drivers, steady driving groove, warm synth chords, hopeful but grounded, no vocals, clean ending", "secs": 105}
+}

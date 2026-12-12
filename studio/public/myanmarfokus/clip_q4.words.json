@@ -1,0 +1,131 @@
+{
+ "clip": "clip_q4.mp4",
+ "gaps": "gaps [(0.0, 0.16), (4.28, 4.46), (5.14, 5.51), (5.52, 6.0), (8.17, 9.01), (10.7, 11.53), (15.13, 16.21)]",
+ "words": [
+  {
+   "word": "keputusan",
+   "start": 0.16,
+   "end": 1.18
+  },
+  {
+   "word": "kita",
+   "start": 1.18,
+   "end": 1.56
+  },
+  {
+   "word": "mengundang",
+   "start": 1.56,
+   "end": 2.16
+  },
+  {
+   "word": "itu",
+   "start": 2.16,
+   "end": 2.44
+  },
+  {
+   "word": "sebelum",
+   "start": 2.44,
+   "end": 3.18
+  },
+  {
+   "word": "keputusan",
+   "start": 3.18,
+   "end": 3.74
+  },
+  {
+   "word": "ECG,",
+   "start": 3.74,
+   "end": 4.28
+  },
+  {
+   "word": "yang",
+   "start": 4.5,
+   "end": 4.62
+  },
+  {
+   "word": "itu",
+   "start": 4.62,
+   "end": 4.74
+  },
+  {
+   "word": "pertama.",
+   "start": 4.74,
+   "end": 5.14
+  },
+  {
+   "word": "Yang",
+   "start": 6.04,
+   "end": 6.22
+  },
+  {
+   "word": "kedua,",
+   "start": 6.22,
+   "end": 6.58
+  },
+  {
+   "word": "kita",
+   "start": 6.84,
+   "end": 6.89
+  },
+  {
+   "word": "ada",
+   "start": 6.86,
+   "end": 7.02
+  },
+  {
+   "word": "masalah",
+   "start": 7.02,
+   "end": 7.46
+  },
+  {
+   "word": "dalam",
+   "start": 7.46,
+   "end": 7.76
+  },
+  {
+   "word": "negara",
+   "start": 7.76,
+   "end": 8.17
+  },
+  {
+   "word": "dalam",
+   "start": 9.01,
+   "end": 9.24
+  },
+  {
+   "word": "memutuskan",
+   "start": 9.24,
+   "end": 10.12
+  },
+  {
+   "word": "dasar",
+   "start": 10.12,
+   "end": 10.7
+  },
+  {
+   "word": "keutamanya",
+   "start": 11.53,
+   "end": 12.32
+  },
+  {
+   "word": "adalah",
+   "start": 12.32,
+   "end": 12.74
+  },
+  {
+   "word": "memelihara",
+   "start": 12.74,
+   "end": 13.54
+  },
+  {
+   "word": "kepentingan",
+   "start": 13.54,
+   "end": 14.52
+  },
+  {
+   "word": "negara.",
+   "start": 14.52,
+   "end": 15.08
+  }
+ ]
+}

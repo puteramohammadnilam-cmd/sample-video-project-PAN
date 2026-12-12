@@ -1,0 +1,19 @@
+BYD Atto 3 reference photos - credits
+
+atto3_1.jpg
+  Source page: https://commons.wikimedia.org/wiki/File:BYD_Atto_3_front-left.jpg
+  Direct file: https://upload.wikimedia.org/wikipedia/commons/4/46/BYD_Atto_3_front-left.jpg
+  Author: Hubert Berberich (HubiB), via Wikimedia Commons
+  Licence: CC BY 4.0 (attribution required)
+  Pixel size: 4500 x 3000
+  File size: see ls -l (approx. 5.0 MB)
+  Notes: Front-left 3/4 view, whole car visible, outdoor parking (German-market car, not Malaysian).
+
+atto3_2.jpg
+  Source page: https://commons.wikimedia.org/wiki/File:BYD_Atto_3_Premium_Ski_White.jpg
+  Direct file: https://upload.wikimedia.org/wikipedia/commons/a/a1/BYD_Atto_3_Premium_Ski_White.jpg
+  Author: Ethan Llamas, via Wikimedia Commons
+  Licence: CC BY-SA 4.0 (attribution and share-alike required)
+  Pixel size: 4654 x 2992
+  File size: see ls -l (approx. 6.1 MB)
+  Notes: Front 3/4 view, showroom, whole car visible (Philippines-market car, not Malaysian).

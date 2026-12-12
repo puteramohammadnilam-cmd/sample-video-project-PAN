@@ -1,0 +1,119 @@
+{
+  "slug": "mafia",
+  "title": "Dakwaan 'mafia korporat': tujuh bulan kemudian",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Parlimen Malaysia.",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Dakwaan"
+    },
+    {
+      "from": "L05",
+      "label": "Siasatan"
+    },
+    {
+      "from": "L07",
+      "label": "Janji"
+    },
+    {
+      "from": "L08",
+      "label": "Desakan"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 9.1,
+      "style": "none",
+      "text": "Prematur, terlalu awal, kerana pertama siasatan yang diketuai oleh Peguam Negara itu akan siap minggu ini.",
+      "viz": "coldopen"
+    },
+    {
+      "id": "L02",
+      "dur": 4,
+      "style": "hook",
+      "text": "Tujuh bulan kemudian, dapatan masih tidak didedahkan.",
+      "hl": [
+        "tidak didedahkan."
+      ],
+      "viz": "slam"
+    },
+    {
+      "id": "L03",
+      "dur": 10.5,
+      "text": "Februari: Bloomberg melaporkan dakwaan pegawai SPRM membantu sekumpulan ahli perniagaan menguasai syarikat tersenarai. SPRM menafikan.",
+      "hl": [
+        "dakwaan",
+        "menafikan."
+      ],
+      "src": "Bloomberg, 11 Feb 2026; kenyataan SPRM, 24 Feb 2026; Menteri Dalam Negeri, Jul 2026",
+      "viz": "allegation"
+    },
+    {
+      "id": "L04",
+      "dur": 8.5,
+      "text": "Bloomberg turut melaporkan isu pemilikan saham Ketua Pesuruhjaya SPRM ketika itu, Azam Baki. Azam menafikan salah laku dan menyaman Bloomberg.",
+      "hl": [
+        "menyaman Bloomberg."
+      ],
+      "src": "Mahkamah Tinggi Kuala Lumpur, 20 Feb 2026; Bernama",
+      "viz": "lawsuit"
+    },
+    {
+      "id": "L05",
+      "dur": 10.5,
+      "text": "Kerajaan bentuk jawatankuasa khas. Kabinet bincang dapatannya pada 11 Mac, tetapi dapatan itu tidak didedahkan.",
+      "hl": [
+        "tidak didedahkan."
+      ],
+      "src": "Fahmi Fadzil, 11 Mac, 1 & 25 Apr 2026; AGC, 10 Jun 2026",
+      "viz": "tracker"
+    },
+    {
+      "id": "L06",
+      "dur": 12.5,
+      "style": "none",
+      "text": "Saya tanya dan mesti ada proses siasatan yang telus, termasuk pemilikan saham dan tuduhan, tohmahan tentang mafia korporat. Kedua-duanya itu tidak ditutup.",
+      "viz": "cliptelus"
+    },
+    {
+      "id": "L07",
+      "dur": 8.5,
+      "text": "April, kerajaan kata perkembangan akan didedahkan. Julai, butiran saham itu disifatkan dokumen siasatan yang dilindungi undang-undang.",
+      "hl": [
+        "didedahkan",
+        "dilindungi undang-undang."
+      ],
+      "src": "Fahmi Fadzil, 1 Apr 2026; Azalina Othman Said, Jul 2026",
+      "viz": "promises"
+    },
+    {
+      "id": "L08",
+      "dur": 8.5,
+      "text": "Desakan datang rentas parti: DAP, PAS, Bersih dan Transparency International mahu jawapan.",
+      "hl": [
+        "rentas parti"
+      ],
+      "src": "NST, Mac; BH, 16 Jul; FMT, 8 Jul, 5 Sep & 27 Sep 2026",
+      "viz": "pressure"
+    },
+    {
+      "id": "L09",
+      "dur": 5,
+      "style": "hook",
+      "text": "Bila siasatan patut didedahkan?",
+      "hl": [
+        "Bila"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L10",
+      "dur": 7,
+      "style": "credits",
+      "text": "Sumber: saluran YouTube rasmi Parlimen Malaysia (3 Mac 2026), Bloomberg, kenyataan SPRM, Bernama, Malay Mail, The Star, FMT, NST, Berita Harian, Utusan Malaysia, Malaysiakini, The Edge. Semua dakwaan belum dibuktikan di mahkamah. Foto: Philip Nalangan, Wikimedia Commons (CC BY 4.0).",
+      "viz": "credits"
+    }
+  ]
+}

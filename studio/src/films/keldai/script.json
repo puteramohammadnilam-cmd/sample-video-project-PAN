@@ -1,0 +1,127 @@
+{
+  "slug": "keldai",
+  "title": "Keldai dadah direkrut di Telegram: upah RM8,000, risiko seumur hidup",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {
+      "from": "L04",
+      "label": "Corak sindiket"
+    },
+    {
+      "from": "L07",
+      "label": "Cara merekrut"
+    },
+    {
+      "from": "L08",
+      "label": "Kiraan Paksi"
+    },
+    {
+      "from": "L10",
+      "label": "Siapa bertindak"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 6.8,
+      "style": "none",
+      "text": "Haneda, 10 Okt: 5 rakyat Malaysia ditahan. Kokain di bawah tapak kasut.",
+      "viz": "coldopen"
+    },
+    {
+      "id": "L02",
+      "dur": 9.4,
+      "style": "none",
+      "text": "perkhidmatan kurier, keldai dadah, malah memanfaatkan platform digital untuk mengembangkan rangkaian pengedaran mereka.",
+      "viz": "cliphussein"
+    },
+    {
+      "id": "L03",
+      "dur": 8.5,
+      "style": "none",
+      "text": "13 rakyat Malaysia. 3 negara. 71 hari.",
+      "viz": "hook"
+    },
+    {
+      "id": "L04",
+      "dur": 12,
+      "text": "Tiga kes. Siasatan di setiap negara menyebut sindiket di Malaysia.",
+      "hl": [
+        "sindiket di Malaysia."
+      ],
+      "viz": "routes"
+    },
+    {
+      "id": "L05",
+      "dur": 9,
+      "text": "Jakarta 25 Sep, Tokyo 10 Okt: kaedah sama.",
+      "hl": [
+        "kaedah sama."
+      ],
+      "src": "Polis Indonesia (Bernama, 29 Sep); polis Tokyo (FNN, ANN, 12 Okt 2026)",
+      "viz": "kasut"
+    },
+    {
+      "id": "L06",
+      "dur": 9.5,
+      "text": "Siapa keldai? Sekurang-kurangnya 6 daripada 13 dari Sarawak.",
+      "hl": [
+        "6 daripada 13"
+      ],
+      "src": "Bukit Aman (5 Ogos, 29 Sep); NNN, NHK (12 Okt 2026)",
+      "viz": "siapa"
+    },
+    {
+      "id": "L07",
+      "dur": 15.6,
+      "style": "none",
+      "text": "Ada kerja bawa dadah ke luar negara. Upah RM8,000. Kasut disediakan. Orang airport dah dibayar, takkan diperiksa. Sampai hotel, masukkan kasut dalam beg merah. Serah di lobi.",
+      "viz": "chat"
+    },
+    {
+      "id": "L08",
+      "dur": 10.5,
+      "text": "Upah 5 keldai: hanya 1.3% nilai kokain yang dibawa.",
+      "hl": [
+        "1.3%"
+      ],
+      "viz": "kiraan"
+    },
+    {
+      "id": "L09",
+      "dur": 8.5,
+      "text": "Hukuman di negara mereka ditahan:",
+      "hl": [
+        "Hukuman"
+      ],
+      "viz": "hukuman"
+    },
+    {
+      "id": "L10",
+      "dur": 12,
+      "text": "13 keldai ditahan. Perekrut di Telegram: masih dikesan.",
+      "hl": [
+        "masih dikesan."
+      ],
+      "viz": "respons"
+    },
+    {
+      "id": "L11",
+      "dur": 5.5,
+      "style": "hook",
+      "text": "Siapa patut hentikan perekrut di Telegram?",
+      "hl": [
+        "Siapa patut"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L12",
+      "dur": 7.5,
+      "style": "credits",
+      "text": "Sumber: PDRM (JSJN Bukit Aman), Bernama, Bernama Radio, Polis Indonesia, ONCB Thailand, Polis Metropolitan Tokyo, FNN, ANN, NHK, NNN, TBS, The Star, NST, FMT, Malay Mail, Sinar Harian, SKMM, MHLW Jepun. Rakaman: FNN Prime Online, ANN News, Bernama Radio. Peta: Natural Earth.",
+      "viz": "credits"
+    }
+  ]
+}

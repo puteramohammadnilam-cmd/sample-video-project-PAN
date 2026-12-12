@@ -1,0 +1,15 @@
+Pada 7 Oktober 2026, Pemangku Sultan Johor menitahkan semua sekolah di negeri itu ditutup pada 8 dan 9 Oktober kerana jerebu. Menurut exco pendidikan negeri, ia melibatkan 1,198 sekolah dan 617,258 murid.
+
+Sebulan sebelum itu, pada 7 September, kerajaan Johor berkata sekolah hanya akan ditutup jika bacaan IPU melebihi 200. Pada malam 6 Oktober, Batu Pahat melepasi 200 selama lapan jam, paling tinggi 211, dan pejabat daerah menutup 335 sekolah dan institusi di daerah itu. Ketika penutupan seluruh negeri diumumkan pada petang 7 Oktober, bacaan tertinggi di Johor ialah 179. Pada 8 Oktober, Agong menasihatkan sekolah ditutup jika IPU kekal antara 150 dan 180 untuk tempoh yang panjang. Arahan KPM bertarikh 7 Oktober masih menyebut 200.
+
+Bacaan IPU dikemas kini setiap jam, tetapi untuk PM2.5 ia ialah purata 24 jam. Pada jam 5 petang 8 Oktober, 38 stesen berada di tahap tidak sihat dan bacaan tertinggi di Malaysia ialah Segamat, 191.
+
+Jumlah titik panas bergantung pada kaedah. ASMC mengira 203 di Sumatera pada 7 Oktober, menggunakan satelit NOAA-20, waktu siang, keyakinan tinggi. BMKG Pekanbaru melaporkan 4,845 di Sumatera, menggabungkan empat satelit siang dan malam. Kiraan kami sendiri daripada data NASA FIRMS (VIIRS NOAA-20, 7 Okt 13:08 hingga 8 Okt 14:31 waktu Malaysia): 3,172 pengesanan di Sumatera, 129 daripadanya berkeyakinan tinggi.
+
+MetMalaysia menjangka peralihan monsun bermula 9 Oktober hingga hujung bulan dan jerebu rentas sempadan beransur kurang. ASMC memberi amaran kawasan yang kekal kering masih berisiko. Keputusan untuk sekolah Johor selepas 9 Oktober belum diumumkan setakat 8 Oktober, 17:30.
+
+Suara naratif ialah suara sintetik. Muzik digubah dengan kod, 128 BPM, daripada satu kord piano. Geometri peta: Natural Earth (domain awam) dan geoBoundaries (CC BY 4.0).
+
+Sumber: JAS APIMS (eqms.doe.gov.my), data jam 5 Okt hingga 8 Okt 2026; US EPA, Particulate Matter Basics; Bernama, 7 Sep 2026 dan 8 Okt 2026; Malay Mail, 7 Okt dan 8 Okt 2026; The Star, 7 Okt 2026; Media Digital Johor, 6 Okt 2026; KPM via Bernama, 7 Okt 2026; ASMC; BMKG Pekanbaru via Riau Aktual, 8 Okt 2026; NASA FIRMS; MetMalaysia, kenyataan media 6 Okt 2026; FMT, 6 Nov 2023; The Star, 26 Sep 2026; ASEAN Secretariat; Singapore MFA.
+
+#jerebu #Johor #IPU #PM25 #Malaysia

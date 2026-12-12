@@ -1,0 +1,8 @@
+{
+  "sfx": {
+    "bell": {"text": "Old Malaysian school bell ringing electrically for two seconds then cutting off abruptly, slightly distant hallway", "dur": 2.5},
+    "ping": {"text": "Single soft radar sonar ping, clean, modern UI, short tail", "dur": 0.8},
+    "alert": {"text": "Two short urgent digital alert beeps, warning tone, clean", "dur": 0.9},
+    "wind": {"text": "Low hazy city ambience, distant traffic hum muffled through thick smog, soft wind, eerie and still", "dur": 6}
+  }
+}

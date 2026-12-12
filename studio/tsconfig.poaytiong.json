@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.poaytiong.tsx", "src/**/*.d.ts"]}

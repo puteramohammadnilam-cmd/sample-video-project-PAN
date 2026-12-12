@@ -1,0 +1,11 @@
+{
+  "sfx": {
+    "pump": {"text": "Petrol pump nozzle click then fuel flowing into a car tank, steady gurgle with pump motor hum", "dur": 3.0},
+    "pump_beep": {"text": "Petrol pump digital display beep, one short clean electronic chirp", "dur": 0.5},
+    "servo": {"text": "Car dashboard gauge needle sweeping, smooth small electric servo whir", "dur": 1.2},
+    "passby": {"text": "Single car passing by fast on a highway at night, quick doppler whoosh", "dur": 1.5},
+    "indicator": {"text": "Car turn signal indicator ticking, clean rhythmic clicks", "dur": 1.5},
+    "ignition": {"text": "Modern car engine ignition start with a short confident rev", "dur": 2.0}
+  },
+  "music": {"prompt": "Night drive synthwave underscore for a news explainer, steady pulsing analog bass like driving on a highway at night, tight electronic drums, tense but confident, builds slightly in the second half, no vocals, clean ending", "secs": 92}
+}

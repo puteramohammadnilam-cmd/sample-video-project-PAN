@@ -1,0 +1,83 @@
+# paksi-news-video-guide: the how-to (code, tools, skills, docs), not the finished products
+
+# secrets
+.env
+.env.*
+*.env
+**/buffer.env
+
+# finished products, renders, bundles
+studio/out/
+out/
+**/bundle*/
+!studio/bundle_once.mjs
+.remotion/
+**/.remotion/
+studio/.remotion/
+
+# dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/scheduled_tasks.lock
+
+# per-story research, stills, scratch, tests
+research/
+backups/
+voice_tests/
+reference/
+
+# binary media (assets stay local; the guide ships text data only)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.ogg
+*.opus
+*.m4a
+*.aac
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.tif
+*.tiff
+*.exr
+*.hdr
+*.glb
+*.gltf
+*.bin
+*.blend
+*.blend1
+*.pdf
+*.zip
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# core asset pack (exception to the media rule above): enough for the engine to render
+# a new RADAR/FOKUS on a fresh clone. Story photos, state textures, music stay local.
+!studio/public/radar/world.jpg
+!studio/public/radar/seasia.jpg
+!studio/public/radar/asia.jpg
+!studio/public/radar/europe.jpg
+!studio/public/radar/mideast.jpg
+!studio/public/radar/indo.jpg
+!studio/public/radar/sfxn/*.wav
+!studio/public/shared/sfxkit/*.wav
+!studio/public/shared/assets/emblem_*
+!studio/public/shared/assets/silver_emblem_*
+!studio/public/shared/assets/flag_*
+!studio/public/radar/world_*.png
+!studio/public/radar/seasia_*.png
+!studio/public/radar/asia_*.png
+!studio/public/radar/europe_*.png
+!studio/public/radar/mideast_*.png
+!studio/public/radar/indo_*.png
+!studio/public/shared/grain/*

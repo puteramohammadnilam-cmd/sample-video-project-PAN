@@ -1,0 +1,258 @@
+{
+  "Johor": {
+    "tex": "states/johor.jpg",
+    "mask": "states/johor_mask.png",
+    "box": [
+      101.7248,
+      -0.9395,
+      105.287,
+      4.1881
+    ],
+    "view": {
+      "lat": 2.0929,
+      "lon": 103.5059,
+      "alt": 1092.1
+    },
+    "texelM": 152.4
+  },
+  "Kedah": {
+    "tex": "states/kedah.jpg",
+    "mask": "states/kedah_mask.png",
+    "box": [
+      98.7947,
+      3.1161,
+      101.9738,
+      7.6718
+    ],
+    "view": {
+      "lat": 5.8103,
+      "lon": 100.3842,
+      "alt": 970.3
+    },
+    "texelM": 135.4
+  },
+  "Kelantan": {
+    "tex": "states/kelantan.jpg",
+    "mask": "states/kelantan_mask.png",
+    "box": [
+      100.1771,
+      2.3121,
+      103.8201,
+      7.5362
+    ],
+    "view": {
+      "lat": 5.4016,
+      "lon": 101.9986,
+      "alt": 1112.7
+    },
+    "texelM": 155.3
+  },
+  "Kuala Lumpur": {
+    "tex": "states/kuala_lumpur.jpg",
+    "mask": "states/kuala_lumpur_mask.png",
+    "box": [
+      101.46,
+      2.7525,
+      101.9143,
+      3.4059
+    ],
+    "view": {
+      "lat": 3.1389,
+      "lon": 101.6871,
+      "alt": 139.2
+    },
+    "texelM": 19.4
+  },
+  "Labuan": {
+    "tex": "states/labuan.jpg",
+    "mask": "states/labuan_mask.png",
+    "box": [
+      115.0338,
+      4.9801,
+      115.4165,
+      5.5291
+    ],
+    "view": {
+      "lat": 5.3048,
+      "lon": 115.2251,
+      "alt": 116.9
+    },
+    "texelM": 16.3
+  },
+  "Melaka": {
+    "tex": "states/malacca.jpg",
+    "mask": "states/malacca_mask.png",
+    "box": [
+      101.8415,
+      1.5495,
+      102.7215,
+      2.8161
+    ],
+    "view": {
+      "lat": 2.2986,
+      "lon": 102.2815,
+      "alt": 269.8
+    },
+    "texelM": 37.6
+  },
+  "Negeri Sembilan": {
+    "tex": "states/negeri_sembilan.jpg",
+    "mask": "states/negeri_sembilan_mask.png",
+    "box": [
+      101.2344,
+      1.1928,
+      103.1691,
+      3.9761
+    ],
+    "view": {
+      "lat": 2.8389,
+      "lon": 102.2017,
+      "alt": 592.8
+    },
+    "texelM": 82.7
+  },
+  "Pahang": {
+    "tex": "states/pahang.jpg",
+    "mask": "states/pahang_mask.png",
+    "box": [
+      99.9696,
+      -0.6546,
+      105.0036,
+      6.582
+    ],
+    "view": {
+      "lat": 3.6251,
+      "lon": 102.4866,
+      "alt": 1541.3
+    },
+    "texelM": 215.1
+  },
+  "Perak": {
+    "tex": "states/perak.jpg",
+    "mask": "states/perak_mask.png",
+    "box": [
+      98.6087,
+      0.6453,
+      103.5043,
+      7.6722
+    ],
+    "view": {
+      "lat": 4.801,
+      "lon": 101.0565,
+      "alt": 1496.7
+    },
+    "texelM": 208.9
+  },
+  "Perlis": {
+    "tex": "states/perlis.jpg",
+    "mask": "states/perlis_mask.png",
+    "box": [
+      99.7372,
+      5.6228,
+      100.7614,
+      7.0886
+    ],
+    "view": {
+      "lat": 6.4897,
+      "lon": 100.2493,
+      "alt": 312.2
+    },
+    "texelM": 43.6
+  },
+  "Pulau Pinang": {
+    "tex": "states/penang.jpg",
+    "mask": "states/penang_mask.png",
+    "box": [
+      99.8617,
+      4.5037,
+      100.864,
+      5.9412
+    ],
+    "view": {
+      "lat": 5.3538,
+      "lon": 100.3629,
+      "alt": 306.2
+    },
+    "texelM": 42.7
+  },
+  "Putrajaya": {
+    "tex": "states/putrajaya.jpg",
+    "mask": "states/putrajaya_mask.png",
+    "box": [
+      101.5824,
+      2.736,
+      101.81,
+      3.0634
+    ],
+    "view": {
+      "lat": 2.9296,
+      "lon": 101.6962,
+      "alt": 69.7
+    },
+    "texelM": 9.7
+  },
+  "Sabah": {
+    "tex": "states/sabah.jpg",
+    "mask": "states/sabah_mask.png",
+    "box": [
+      113.7916,
+      -0.2157,
+      120.8168,
+      9.8529
+    ],
+    "view": {
+      "lat": 5.7388,
+      "lon": 117.3042,
+      "alt": 2144.5
+    },
+    "texelM": 299.3
+  },
+  "Sarawak": {
+    "tex": "states/sarawak.jpg",
+    "mask": "states/sarawak_mask.png",
+    "box": [
+      108.1513,
+      -4.6612,
+      117.0647,
+      8.1612
+    ],
+    "view": {
+      "lat": 2.922,
+      "lon": 112.608,
+      "alt": 2731.0
+    },
+    "texelM": 381.1
+  },
+  "Selangor": {
+    "tex": "states/selangor.jpg",
+    "mask": "states/selangor_mask.png",
+    "box": [
+      100.0151,
+      0.8927,
+      102.7657,
+      4.8485
+    ],
+    "view": {
+      "lat": 3.2322,
+      "lon": 101.3904,
+      "alt": 842.5
+    },
+    "texelM": 117.6
+  },
+  "Terengganu": {
+    "tex": "states/terengganu.jpg",
+    "mask": "states/terengganu_mask.png",
+    "box": [
+      100.8672,
+      1.2588,
+      105.1994,
+      7.4759
+    ],
+    "view": {
+      "lat": 4.9356,
+      "lon": 103.0333,
+      "alt": 1324.2
+    },
+    "texelM": 184.8
+  }
+}

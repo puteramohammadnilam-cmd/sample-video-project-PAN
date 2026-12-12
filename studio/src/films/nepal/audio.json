@@ -1,0 +1,11 @@
+{
+  "sfx": {
+    "wind_high": {"text": "Cold high-altitude Himalayan wind howling softly across a bare mountain ridge, steady airy ambience, no music", "dur": 9},
+    "avalanche": {"text": "Distant massive ice and rock avalanche: a sharp deep crack, then a long low rumble rolling down a mountain valley", "dur": 5},
+    "flood_roar": {"text": "Debris flood roaring through a narrow rocky river gorge, boulders knocking under rushing water, building then fading", "dur": 7},
+    "pen_write": {"text": "Ballpoint pen quickly writing a name on paper in a logbook, close up, dry room", "dur": 2},
+    "page_turn": {"text": "Single page of an old paper logbook turned over, close up", "dur": 1},
+    "tick_slow": {"text": "Single dry heavy clock tick, close up, no reverb", "dur": 0.5}
+  },
+  "music": {"prompt": "Solemn, tense documentary score: low sustained strings drone, sparse muted piano notes, faint distant mountain wind texture, soft deep pulses like a slow clock, restrained and respectful, no vocals, no drums, gradual build in the final third to a firm unresolved chord, clean ending", "secs": 95}
+}

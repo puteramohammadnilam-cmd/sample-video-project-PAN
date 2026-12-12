@@ -1,0 +1,27 @@
+{
+  "slug": "cukai",
+  "title": "Cukai turun: siapa jimat berapa?",
+  "mode": "silent",
+  "disclosure": "Klip: saluran YouTube rasmi Anwar Ibrahim.",
+  "chapters": [
+    {"from": "L03", "label": "Apa berubah"},
+    {"from": "L06", "label": "Siapa jimat berapa"},
+    {"from": "L10", "label": "Siapa bayar lebih"},
+    {"from": "L11", "label": "Reaksi"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 11.5, "style": "none", "text": "...lebihan pendapatan boleh guna sehingga 1,600 ringgit kepada kira-kira 5 juta orang pembayar cukai.", "viz": "clip1600"},
+    {"id": "L02", "dur": 4, "style": "hook", "text": "Tetapi siapa yang dapat RM1,600?", "hl": ["RM1,600?"], "viz": "slam"},
+    {"id": "L03", "dur": 11.6, "style": "none", "text": "Had pelepasan cukai individu yang tidak disemak sejak 2010, dinaikkan daripada 9,000 ringgit kepada 12,000 ringgit.", "viz": "cliprelief"},
+    {"id": "L04", "dur": 8, "text": "Kadar cukai juga turun satu mata peratusan, iaitu 18 peratus bagi pendapatan bercukai RM70,001 hingga RM100,000, dan 24 peratus bagi RM100,001 hingga RM150,000.", "hl": ["18 peratus", "24 peratus"], "src": "Langkah Cukai Belanjawan 2027, MOF, Lampiran 1", "viz": "docrates"},
+    {"id": "L05", "dur": 6, "text": "Pelepasan cukai turut diperluas kepada kasut sukan, langganan AI, tuisyen anak, penjagaan selepas bersalin dan pengambilan haiwan peliharaan.", "hl": ["diperluas"], "src": "Ucapan Belanjawan 2027, MOF", "viz": "reliefs"},
+    {"id": "L06", "dur": 5, "text": "Bagi gaji RM5,000 sebulan, cukai setahun turun RM180, iaitu kira-kira RM15 sebulan.", "hl": ["RM180"], "src": "Kiraan Paksi", "viz": "slip5"},
+    {"id": "L07", "dur": 5, "text": "Bagi gaji RM9,000 sebulan, cukai setahun turun RM790.", "hl": ["RM790"], "src": "Kiraan Paksi", "viz": "slip9"},
+    {"id": "L08", "dur": 5, "text": "Bagi gaji RM14,000 sebulan, cukai setahun turun RM1,550.", "hl": ["RM1,550"], "src": "Kiraan Paksi", "viz": "slip14"},
+    {"id": "L09", "dur": 8, "text": "Penjimatan menghampiri RM1,600 hanya bagi pendapatan bercukai melebihi RM150,000 setahun. Bagi gaji RM3,000 sebulan pula, tiada perubahan kerana cukainya sudah sifar.", "hl": ["melebihi RM150,000", "tiada perubahan"], "src": "Kiraan Paksi", "viz": "curve"},
+    {"id": "L10", "dur": 9, "text": "Pada masa sama, kadar 30 peratus kini bermula pada pendapatan bercukai melebihi RM1 juta, bukan lagi RM2 juta. Bagi pendapatan bercukai RM2 juta, cukai setahun naik kira-kira RM18,300.", "hl": ["RM1 juta", "naik kira-kira RM18,300"], "src": "Ucapan Belanjawan 2027; Kiraan Paksi", "viz": "doctop"},
+    {"id": "L11", "dur": 8, "text": "Menteri Kewangan II Amir Hamzah Azizan berkata 5.116 juta pembayar cukai akan menerima manfaat. Reaksi lain pula berbeza-beza.", "hl": ["5.116 juta"], "src": "RTM; The Star; Malaysiakini; FMT, 9 Okt", "viz": "reactions"},
+    {"id": "L12", "dur": 5, "style": "hook", "text": "Cukai anda turun berapa tahun depan?", "hl": ["berapa"], "viz": "question"},
+    {"id": "L13", "dur": 4, "style": "credits", "text": "Sumber: Ucapan Belanjawan 2027 dan Langkah Cukai (MOF), saluran YouTube rasmi Anwar Ibrahim, RTM, The Star, Malaysiakini, FMT.", "viz": "credits"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "melaka",
+  "title": "PRN Melaka: siapa dengan siapa?",
+  "mode": "silent",
+  "disclosure": "Data setakat 10 Okt 2026.",
+  "chapters": [
+    {"from": "L03", "label": "Asas"},
+    {"from": "L04", "label": "Rekod"},
+    {"from": "L07", "label": "Melaka"},
+    {"from": "L10", "label": "Senario"}
+  ],
+  "lines": [
+    {"id": "L01", "dur": 6, "style": "none", "text": "28 kerusi. 687,697 pemilih. 14 November.", "viz": "coldopen"},
+    {"id": "L02", "dur": 4, "style": "hook", "text": "Kawan di Putrajaya. Lawan di Melaka?", "hl": ["Lawan di Melaka?"], "viz": "slam"},
+    {"id": "L03", "dur": 8, "text": "PRN Melaka ke-16: penamaan calon 31 Oktober, mengundi 14 November. SPR anggar kos RM28.45 juta.", "hl": ["14 November", "RM28.45 juta"], "src": "SPR, 7 Okt 2026; Berita Harian", "viz": "basics"},
+    {"id": "L04", "dur": 9, "text": "2021: dalam pertandingan tiga penjuru, BN menang 21 daripada 28 kerusi dengan 38% undi.", "hl": ["21 daripada 28", "38% undi"], "src": "Keputusan rasmi PRN Melaka 2021", "viz": "votesseats"},
+    {"id": "L05", "dur": 7.5, "text": "Julai lalu di Johor, BN dan PH bertembung di semua 56 kerusi. BN menang 48, PH 8.", "hl": ["bertembung", "48"], "src": "SPR; NST, Malay Mail, 11 Jul 2026", "viz": "johor"},
+    {"id": "L06", "dur": 7.5, "text": "Ogos di Negeri Sembilan, BN bekerjasama dengan PN dan menang 25 daripada 36 kerusi. PH hilang negeri itu.", "hl": ["bekerjasama dengan PN", "hilang"], "src": "SPR; The Edge; ISEAS, 2026", "viz": "n9"},
+    {"id": "L07", "dur": 8.5, "text": "Julai di Melaka: DUN lulus pindaan untuk melantik sehingga tujuh ADUN. PH membantah, lalu keluar kerajaan negeri.", "hl": ["tujuh ADUN", "keluar"], "src": "The Star; Malay Mail, 14–17 Jul 2026", "viz": "nominated"},
+    {"id": "L08", "dur": 9, "text": "Kini, BN mahu pertahan 21 kerusinya. PH sasar 18 hingga 21 kerusi. Hanya ada 28.", "hl": ["21 kerusinya", "18 hingga 21", "28"], "src": "The Vibes, 6 Ogos 2026; Utusan, 8 Okt 2026", "viz": "claims"},
+    {"id": "L09", "dur": 8, "text": "PAS buka pintu kepada BN dan mahu PH kalah. Logo PN pula digantung; mahkamah dengar kesnya 13 Oktober.", "hl": ["mahu PH kalah", "digantung"], "src": "NST, 2 Okt 2026; Bernama, 5 Okt 2026", "viz": "pn"},
+    {"id": "L10", "dur": 8.5, "text": "Tiga kemungkinan: BN bersama PH, BN bersama PN, atau semua bertanding sendiri.", "hl": ["Tiga kemungkinan"], "src": "Setakat 10 Okt 2026", "viz": "scenarios"},
+    {"id": "L11", "dur": 5, "style": "hook", "text": "BN di Melaka: pilih PH, pilih PN, atau solo?", "hl": ["atau solo?"], "viz": "question"},
+    {"id": "L12", "dur": 7, "style": "credits", "text": "Sumber: SPR (7 Okt 2026), keputusan rasmi PRN Melaka 2021, PRN Johor dan Negeri Sembilan 2026, Berita Harian, The Star, Malay Mail, NST, The Vibes, Utusan Malaysia, Bernama, The Edge, ISEAS. Foto: Sharon Hahn Darlin, Wikimedia Commons (CC BY 2.0). Susunan kerusi ialah ilustrasi, bukan peta sempadan.", "viz": "credits"}
+  ]
+}

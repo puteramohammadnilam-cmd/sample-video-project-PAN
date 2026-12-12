@@ -1,0 +1,27 @@
+Berapa banyak air dan elektrik yang pusat data di Malaysia guna?
+
+117 pusat data sudah diluluskan dan 55 beroperasi, kata Menteri MITI Johari Abdul Ghani pada 4 Nov.
+
+Di Semenanjung, pusat data dianggar guna 7% elektrik tahun ini, dan dijangka 31% menjelang 2035. Setakat Ogos, mereka cuma guna 1,374 MW daripada 2,346 MW yang dikontrak, kata Fadillah Yusof. Bil awak? Syarikat pusat data akan tanggung kos infrastruktur tambahan, tapi tarif masih tertakluk semakan, katanya.
+
+Air pula? 445 juta liter sehari diluluskan bagi 2025 hingga 2030 di Selangor, Johor dan Negeri Sembilan. Johor tak lagi luluskan pusat data Tier 1 dan 2 sejak hujung 2025.
+
+Di Kota Damansara, permohonan pusat data ditarik balik selepas petisyen lebih 9,000 tandatangan, lapor AFP. Menteri Sumber Manusia Ramanan Ramakrishnan kata rakyat mesti ada suara dalam projek besar.
+
+27 projek pusat data dengan anggaran pelaburan RM225.97 bilion dijangka wujudkan 4,053 peluang kerja, kata Kementerian Digital. Itu kira-kira RM55.8 juta setiap satu (kiraan PAKSI).
+
+Siapa patut dapat air dulu bila bekalan tak cukup: rumah atau pusat data?
+
+Sumber:
+https://www.freemalaysiatoday.com/category/nation/2026/11/04/govt-to-ensure-data-centres-don-t-affect-power-supply-to-industries
+https://www.nst.com.my/amp/news/nation/2026/07/1477411/data-centre-power-demand-peninsular-malaysia-surge-31pct-2035
+https://www.thestar.com.my/news/nation/2026/10/28/data-centres-using-just-585-of-contracted-power-says-fadillah
+https://www.thevibes.com/articles/news/129179/government-shields-households-from-data-centre-driven-utility-costs
+https://www.thestar.com.my/news/nation/2026/10/20/123gw-energy-capacity-approved-for-data-centres-as-of-august-parliament-told
+https://www.thestar.com.my/news/nation/2026/11/06/johor-taps-data-centres-to-boost-water-resources
+https://www.freemalaysiatoday.com/category/highlight/2026/11/08/malaysians-take-aim-at-data-centres
+https://www.thestar.com.my/news/nation/2026/10/14/task-force-approved-27-data-centre-projects-with-estimated-investments-of-rm22597bil
+
+Imej satelit: Esri World Imagery. Garis sungai: OpenStreetMap.
+
+#Paksi #PaksiFokus #PaksiPusatData

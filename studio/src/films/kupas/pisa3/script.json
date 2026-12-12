@@ -1,0 +1,32 @@
+{
+  "slug": "kupas_pisa3",
+  "title": "PAKSI KUPAS: PISA 2025, Bahagian 3 dari 4. Kenapa markah matematik jatuh?",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {"from": "L01", "label": "Fail siasatan"},
+    {"from": "L03", "label": "Petunjuk 1: COVID"},
+    {"from": "L06", "label": "Petunjuk 2: Guru"},
+    {"from": "L08", "label": "Petunjuk 3: Rumah dan sekolah"},
+    {"from": "L12", "label": "Pakar dan KPM"}
+  ],
+  "lines": [
+    {"id": "L00", "dur": 10, "style": "none", "text": "PAKSI KUPAS: PISA 2025, Bahagian 3", "viz": "intro"},
+    {"id": "L01", "dur": 6, "text": "Laporan OECD tak sebut punca kejatuhan matematik kita.", "hl": ["tak sebut punca"], "src": "OECD, Nota Negara Malaysia PISA 2025 (dibaca penuh)", "viz": "case"},
+    {"id": "L02", "dur": 5.5, "text": "Jadi kami buka fail petunjuk yang ada.", "hl": ["fail petunjuk"], "viz": "board"},
+    {"id": "L03", "dur": 6, "text": "Petunjuk 1: sekolah ditutup sejak 18 Mac 2020.", "hl": ["18 Mac 2020"], "src": "UNICEF, 2020 dan 2021", "viz": "covid"},
+    {"id": "L04", "dur": 5.5, "text": "Pelajar PISA 2025 ketika itu baru 10 atau 11 tahun.", "hl": ["10 atau 11 tahun"], "src": "Kiraan PAKSI daripada peraturan umur OECD", "viz": "cohort"},
+    {"id": "L05", "dur": 6, "text": "Tapi markah terus jatuh selepas sekolah dibuka semula.", "hl": ["terus jatuh"], "src": "OECD, 2022 dan 2025", "viz": "after"},
+    {"id": "L06", "dur": 5.5, "text": "Petunjuk 2: guru. Kurang guru? Pengetua kata tidak.", "hl": ["Pengetua kata tidak"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "shortage"},
+    {"id": "L07", "dur": 7, "text": "Isunya padanan opsyen. KPM sendiri akui.", "hl": ["padanan opsyen"], "src": "Bernama, 9 Sep dan 13 Okt 2026; The Star, 13 Sep 2026", "viz": "mismatch"},
+    {"id": "L08", "dur": 6, "text": "Petunjuk 3: sokongan keluarga menurun.", "hl": ["sokongan keluarga"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "family"},
+    {"id": "L09", "dur": 5, "text": "27% pelajar kita dibuli beberapa kali sebulan.", "hl": ["27%"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "bully"},
+    {"id": "L10", "dur": 5, "text": "Cuma 37% percaya kebolehan boleh dilatih.", "hl": ["37%"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "mindset"},
+    {"id": "L11", "dur": 6, "text": "Salah telefon? Data OECD tak sokong.", "hl": ["tak sokong"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "phones"},
+    {"id": "L12", "dur": 7, "text": "Kata pakar: sukatan terlalu padat, guru terlalu dibebani.", "hl": ["sukatan terlalu padat"], "src": "The Star, 13 Sep 2026; Bernama, 8 Sep 2026", "viz": "experts"},
+    {"id": "L13", "dur": 5.5, "text": "Berita baiknya, minat belajar pelajar kita tinggi.", "hl": ["minat belajar"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "positive"},
+    {"id": "L14", "dur": 7, "text": "KPM: kami tidak nafikan masih ada kelemahan.", "hl": ["tidak nafikan"], "src": "Bernama, 13 Okt 2026", "viz": "kpm"},
+    {"id": "L15", "dur": 7, "style": "none", "text": "Bahagian 3 dari 4 selesai.", "viz": "next"},
+    {"id": "L16", "dur": 7, "style": "credits", "text": "Sumber: OECD (2026), PISA 2025 Results (Volume I): Malaysia; UNICEF; Bernama; Bernama TV; The Star; FMT. Imej satelit: Sentinel-2 cloudless 2016 oleh EOX (CC BY 4.0).", "viz": "credits"}
+  ]
+}

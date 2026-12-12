@@ -1,0 +1,1 @@
+{"extends": "./tsconfig.json", "include": ["src/index.samad.tsx", "src/**/*.d.ts"]}

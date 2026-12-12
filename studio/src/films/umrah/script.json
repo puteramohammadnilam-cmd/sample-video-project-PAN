@@ -1,0 +1,107 @@
+{
+  "slug": "umrah",
+  "title": "Umrah ditangguh: duit jemaah siapa jamin?",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Siapa tanggung"
+    },
+    {
+      "from": "L04",
+      "label": "Jaminan bank"
+    },
+    {
+      "from": "L07",
+      "label": "Penipuan"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 7,
+      "style": "none",
+      "text": "Wisma Putra nasihat rakyat Malaysia tangguh perjalanan ke Makkah dan Madinah.",
+      "viz": "coldopen"
+    },
+    {
+      "id": "L02",
+      "dur": 5,
+      "style": "none",
+      "text": "81 hari lagi sebelum jaminan bank untuk wang jemaah umrah berkuat kuasa: 1 Januari 2027.",
+      "viz": "hook"
+    },
+    {
+      "id": "L03",
+      "dur": 8,
+      "style": "none",
+      "text": "Tetapi kita tidaklah sehingga terpaksa menanggung bebanan kewangan.",
+      "viz": "clipbeban"
+    },
+    {
+      "id": "L04",
+      "dur": 9.5,
+      "text": "Januari: jaminan bank diwajibkan. Mei: ditangguh ke 2027.",
+      "hl": [
+        "ditangguh ke 2027."
+      ],
+      "src": "Bernama, 7 Jan 2026; notis MOTAC, 11 Mei 2026",
+      "viz": "vault"
+    },
+    {
+      "id": "L05",
+      "dur": 8,
+      "text": "Mac lalu, ruang udara Asia Barat ditutup. Jemaah Malaysia terkandas.",
+      "hl": [
+        "terkandas."
+      ],
+      "src": "Konsul Jeneral Malaysia di Jeddah; BH, 6 Mac; Malay Mail, 1 Mac 2026",
+      "viz": "receipt"
+    },
+    {
+      "id": "L06",
+      "dur": 11.2,
+      "style": "none",
+      "text": "Rakyat Malaysia yang banyak yang telah pun tertipu oleh ejen-ejen, menguruskan mereka pergi umrah, tapi beli tiket pergi saja, balik tak ada tiket.",
+      "viz": "clipejen"
+    },
+    {
+      "id": "L07",
+      "dur": 7.5,
+      "text": "204 aduan penipuan umrah. Rugi lebih RM3.6 juta.",
+      "hl": [
+        "RM3.6 juta."
+      ],
+      "src": "Jawapan Parlimen, Ogos 2025 (tempoh 2024 – Mei 2025)",
+      "viz": "fraud"
+    },
+    {
+      "id": "L08",
+      "dur": 8,
+      "text": "Sebelum bayar, atau jika perjalanan ditangguh:",
+      "hl": [
+        "ditangguh:"
+      ],
+      "src": "KPDN; MOTAC; Wisma Putra",
+      "viz": "checklist"
+    },
+    {
+      "id": "L09",
+      "dur": 5,
+      "style": "hook",
+      "text": "Sebelum 2027, siapa patut tanggung kerugian jemaah?",
+      "hl": [
+        "siapa patut"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L10",
+      "dur": 6.5,
+      "style": "credits",
+      "text": "Sumber: saluran YouTube rasmi Parlimen Malaysia (Dewan Rakyat, 5 Okt 2026), Bernama, MOTAC, KPDN, Konsulat Jeneral Malaysia di Jeddah, Berita Harian, Malay Mail, Kosmo, RTM. Peta: Natural Earth. Foto: Andy Mitchell, Wikimedia Commons (CC BY-SA 2.0).",
+      "viz": "credits"
+    }
+  ]
+}

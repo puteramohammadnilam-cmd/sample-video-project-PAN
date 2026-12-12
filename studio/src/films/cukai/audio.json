@@ -1,0 +1,11 @@
+{
+  "sfx": {
+    "coin_drop": {"text": "A handful of coins dropping onto a stack of coins on a wooden table, bright metallic clinks", "dur": 1.2},
+    "marker": {"text": "Highlighter marker pen swiping across paper, one quick squeaky stroke, close", "dur": 0.9},
+    "tv_on": {"text": "Old television switching on, short static crackle and electronic hum, broadcast feed starting", "dur": 1.0}
+  },
+  "music": {
+    "prompt": "Instrumental only, no vocals. Bold modern news motion-graphics underscore, 112 BPM, punchy tight kick, staccato synth bass, ticking hi-hats and claps, confident and driving but serious, like a Bloomberg or Vox explainer about money and taxes. Steady energy so text can be read over it. Ends cleanly.",
+    "secs": 95
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "gajimin",
+  "title": "Gaji minimum RM2,000. Siapa dikecualikan?",
+  "mode": "silent",
+  "accent": "#FFB000",
+  "disclosure": "Sumber di akhir video.",
+  "chapters": [
+    {
+      "from": "L03",
+      "label": "Apa berubah"
+    },
+    {
+      "from": "L06",
+      "label": "Siapa dikecualikan"
+    },
+    {
+      "from": "L09",
+      "label": "Sejarah kenaikan"
+    },
+    {
+      "from": "L11",
+      "label": "Langkah lain"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 4,
+      "style": "hook",
+      "text": "Gaji minimum naik kepada RM2,000.",
+      "hl": [
+        "RM2,000"
+      ],
+      "viz": "slam"
+    },
+    {
+      "id": "L02",
+      "dur": 4,
+      "style": "hook",
+      "text": "Tetapi bukan semua majikan wajib membayarnya.",
+      "hl": [
+        "bukan semua majikan"
+      ],
+      "viz": "stamp"
+    },
+    {
+      "id": "L03",
+      "dur": 6,
+      "text": "Dalam Belanjawan 2027, kerajaan menaikkan gaji minimum daripada RM1,700 kepada RM2,000 sebulan, berkuat kuasa Jun 2027.",
+      "hl": [
+        "RM2,000 sebulan",
+        "Jun 2027"
+      ],
+      "src": "Berita Harian, 9 Okt",
+      "viz": "odometer"
+    },
+    {
+      "id": "L04",
+      "dur": 5,
+      "text": "Kenaikan RM300 sebulan itu bersamaan RM3,600 setahun bagi setiap pekerja.",
+      "hl": [
+        "RM3,600 setahun"
+      ],
+      "src": "Kiraan Paksi",
+      "viz": "multiply"
+    },
+    {
+      "id": "L05",
+      "dur": 7,
+      "text": "Menurut Perdana Menteri, langkah ini membabitkan lebih empat juta pekerja.",
+      "hl": [
+        "lebih empat juta pekerja"
+      ],
+      "src": "The Star, 9 Okt",
+      "viz": "workers"
+    },
+    {
+      "id": "L06",
+      "dur": 7,
+      "text": "Namun, perusahaan mikro, kecil dan sederhana atau PMKS dengan hasil jualan di bawah RM50 juta dikecualikan daripada kadar baharu ini.",
+      "hl": [
+        "di bawah RM50 juta",
+        "dikecualikan"
+      ],
+      "src": "Ucapan Belanjawan 2027, MOF",
+      "viz": "exempt"
+    },
+    {
+      "id": "L07",
+      "dur": 7,
+      "text": "Menurut Jabatan Perangkaan Malaysia, PMKS menggaji 8.09 juta orang pada 2025, iaitu 48.7 peratus daripada semua pekerja.",
+      "hl": [
+        "8.09 juta orang",
+        "48.7 peratus"
+      ],
+      "src": "DOSM, Prestasi PMKS 2025",
+      "viz": "share"
+    },
+    {
+      "id": "L08",
+      "dur": 7,
+      "text": "Angka itu merangkumi semua PMKS. Bilangan pekerja yang dikecualikan dan tempoh pengecualian belum didedahkan.",
+      "hl": [
+        "belum didedahkan"
+      ],
+      "viz": "unknowns"
+    },
+    {
+      "id": "L09",
+      "dur": 7,
+      "text": "Sejak diperkenalkan pada 2013, gaji minimum telah dinaikkan enam kali, daripada RM900 kepada RM2,000.",
+      "hl": [
+        "enam kali"
+      ],
+      "src": "Perintah Gaji Minimum 2016, 2018, 2022; Belanjawan 2025, 2027",
+      "viz": "stairs"
+    },
+    {
+      "id": "L10",
+      "dur": 6,
+      "text": "Kenaikan 17.6 peratus kali ini ialah yang kedua terbesar, selepas kenaikan 25 peratus pada 2022.",
+      "hl": [
+        "kedua terbesar"
+      ],
+      "src": "Kiraan Paksi",
+      "viz": "rank"
+    },
+    {
+      "id": "L11",
+      "dur": 7,
+      "text": "Kerajaan juga memperkenalkan gaji minimum RM2,500 sebulan bagi pekerjaan separa mahir dan graduan, sebagai permulaan.",
+      "hl": [
+        "RM2,500 sebulan"
+      ],
+      "src": "Malay Mail, 9 Okt",
+      "viz": "tiers"
+    },
+    {
+      "id": "L12",
+      "dur": 5,
+      "style": "hook",
+      "text": "Majikan anda termasuk PMKS atau tidak?",
+      "hl": [
+        "PMKS"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L13",
+      "dur": 4,
+      "style": "credits",
+      "text": "Sumber: Berita Harian, The Star, The Sun, Malay Mail, Jabatan Perangkaan Malaysia, Jabatan Tenaga Kerja.",
+      "viz": "credits"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "kupas_pisa1",
+  "title": "PAKSI KUPAS: PISA 2025, Bahagian 1 dari 4. SPM cemerlang, PISA jatuh",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {"from": "L01", "label": "Apa itu PISA"},
+    {"from": "L06", "label": "Markah kita"},
+    {"from": "L12", "label": "Jiran kita"},
+    {"from": "L13", "label": "SPM dan PISA"},
+    {"from": "L19", "label": "Jawapan KPM"}
+  ],
+  "lines": [
+    {"id": "L00", "dur": 10, "style": "none", "text": "PAKSI KUPAS: PISA 2025", "viz": "intro"},
+    {"id": "L01", "dur": 5.5, "text": "PISA ialah ujian antarabangsa yang dikendalikan OECD.", "hl": ["ujian antarabangsa"], "src": "OECD, 8 Sep 2026", "viz": "world"},
+    {"id": "L02", "dur": 5, "text": "Yang diuji: remaja 15 tahun.", "hl": ["remaja 15 tahun"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "age"},
+    {"id": "L03", "dur": 5.5, "text": "Bukan hafal fakta. Ia uji cara guna ilmu.", "hl": ["cara guna ilmu"], "src": "OECD, rangka kerja PISA", "viz": "subjects"},
+    {"id": "L04", "dur": 5.5, "text": "Ujian 2 jam, diadakan setiap tiga tahun.", "hl": ["2 jam"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "clock"},
+    {"id": "L05", "dur": 6, "text": "Di Malaysia, 7,624 pelajar dari 157 sekolah diuji.", "hl": ["7,624 pelajar"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "sample"},
+    {"id": "L06", "dur": 5.5, "text": "Keputusan keluar 8 Sep 2026.", "hl": ["8 Sep 2026"], "src": "OECD, PISA 2025 Results, Country Note: Malaysia", "viz": "doc"},
+    {"id": "L07", "dur": 5.5, "text": "Matematik 397. Bacaan 393. Sains 419.", "hl": ["Matematik 397"], "src": "OECD; purata OECD via Euronews dan Hurriyet", "viz": "scores"},
+    {"id": "L08", "dur": 6, "text": "Matematik paling rendah sejak Malaysia sertai PISA.", "hl": ["paling rendah"], "src": "OECD; KPM di Dewan Rakyat via Bernama, 13 Okt 2026", "viz": "trend"},
+    {"id": "L09", "dur": 4, "text": "Jatuh 43 mata sejak 2018.", "hl": ["43 mata"], "src": "OECD", "viz": "trendzoom"},
+    {"id": "L10", "dur": 5.5, "text": "65 peratus pelajar kita bawah tahap asas matematik.", "hl": ["65 peratus"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "below"},
+    {"id": "L11", "dur": 4.5, "text": "Tahap tertinggi? Cuma 0.6 peratus. OECD 8 peratus.", "hl": ["0.6 peratus"], "src": "OECD, Nota Negara Malaysia PISA 2025", "viz": "top"},
+    {"id": "L12", "dur": 6.5, "text": "Thailand kini atasi kita. Singapura nombor dua dunia.", "hl": ["Thailand kini atasi kita"], "src": "Khaosod English, 18 Sep; Viet Nam News, 14 Sep; seasia.co, 13 Sep 2026", "viz": "asean"},
+    {"id": "L13", "dur": 5.5, "text": "Tapi SPM 2025 catat GPN terbaik dalam lima tahun.", "hl": ["terbaik dalam lima tahun"], "src": "KPM via Bernama dan RTM, 31 Mac 2026", "viz": "spm"},
+    {"id": "L14", "dur": 4.5, "text": "13,779 calon dapat semua A.", "hl": ["13,779"], "src": "KPM via Bernama dan RTM, 31 Mac 2026", "viz": "alla"},
+    {"id": "L15", "dur": 5, "text": "Jurang SPM dan PISA kini dibahas di Parlimen.", "hl": ["dibahas di Parlimen"], "src": "The Star, FMT, Sinar Bestari, 13 dan 14 Okt 2026", "viz": "headlines"},
+    {"id": "L16", "dur": 6, "text": "13 Okt, Dewan Rakyat. Wee Ka Siong bangkitkan jurang ini.", "hl": ["Wee Ka Siong"], "src": "The Star, 13 dan 14 Okt 2026 (diterjemah)", "viz": "debate"},
+    {"id": "L17", "dur": 7.5, "text": "Jawapan Timbalan Menteri Pendidikan Wong Kah Woh:", "hl": ["Wong Kah Woh"], "src": "Bernama via Sinar Bestari; FMT, 13 Okt 2026", "viz": "debate"},
+    {"id": "L18", "dur": 7, "text": "SPM dan PISA sebenarnya ukur benda berbeza.", "hl": ["ukur benda berbeza"], "src": "OECD; KPM via Bernama, 13 Okt 2026", "viz": "compare"},
+    {"id": "L19", "dur": 6.5, "text": "KPM akui: sasaran PISA dalam PPPM belum tercapai.", "hl": ["belum tercapai"], "src": "Bernama, 13 Okt 2026", "viz": "pppm"},
+    {"id": "L20", "dur": 6.5, "text": "Tiga langkah KPM untuk matematik.", "hl": ["Tiga langkah"], "src": "Bernama, 13 Okt 2026", "viz": "plan"},
+    {"id": "L21", "dur": 7, "style": "none", "text": "Bahagian 1 dari 4 selesai.", "viz": "next"},
+    {"id": "L22", "dur": 7, "style": "credits", "text": "Sumber: OECD (Nota Negara Malaysia PISA 2025), KPM, Bernama, RTM, The Star, FMT, Sinar Bestari, Khaosod English, Viet Nam News, seasia.co, Euronews, Hurriyet Daily News. Imej satelit: Sentinel-2 cloudless 2016 oleh EOX (CC BY 4.0). Foto: CEphoto, Uwe Aranas (CC BY-SA 3.0).", "viz": "credits"}
+  ]
+}

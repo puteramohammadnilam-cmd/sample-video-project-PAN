@@ -1,0 +1,898 @@
+{
+ "Amerika Syarikat": {
+  "file": "emblem_amerika_syarikat_pd.png",
+  "silver": "silver_emblem_amerika_syarikat_pd.png",
+  "kind": "emblem",
+  "lat": 39.261,
+  "lon": -98.157,
+  "fitKm": 1098.5,
+  "flagFile": "flag_amerika_syarikat_pd.png",
+  "ring": [
+   "#BF0A30",
+   "#003596"
+  ],
+  "wikidata": "Q30"
+ },
+ "Arab Saudi": {
+  "file": "emblem_saudi_pd.svg",
+  "silver": "silver_emblem_saudi_pd.png",
+  "kind": "emblem",
+  "lat": 23.594,
+  "lon": 44.813,
+  "fitKm": 598.3,
+  "flagFile": "flag_arab_saudi_pd.png",
+  "ring": [
+   "#009656",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q851"
+ },
+ "Australia": {
+  "file": "emblem_australia_pd.png",
+  "silver": "silver_emblem_australia_pd.png",
+  "kind": "emblem",
+  "lat": -23.082,
+  "lon": 131.986,
+  "fitKm": 941.3,
+  "flagFile": "flag_australia_pd.png",
+  "ring": [
+   "#012F96",
+   "#E4002B"
+  ],
+  "wikidata": "Q408"
+ },
+ "Bangladesh": {
+  "file": "emblem_bangladesh_pd.png",
+  "silver": "silver_emblem_bangladesh_pd.png",
+  "kind": "emblem",
+  "lat": 24.302,
+  "lon": 89.775,
+  "fitKm": 108.6,
+  "flagFile": "flag_bangladesh_pd.png",
+  "ring": [
+   "#009667",
+   "#DA291C"
+  ],
+  "wikidata": "Q902"
+ },
+ "Belgium": {
+  "file": "emblem_belgium_ccbysa.png",
+  "silver": "silver_emblem_belgium_ccbysa.png",
+  "kind": "emblem",
+  "lat": 50.777,
+  "lon": 4.685,
+  "fitKm": 68.0,
+  "flagFile": "flag_belgium_pd.png",
+  "ring": [
+   "#EF3340",
+   "#FDDA25"
+  ],
+  "wikidata": "Q31"
+ },
+ "Brunei": {
+  "file": "emblem_brunei_pd.png",
+  "silver": "silver_emblem_brunei_pd.png",
+  "kind": "emblem",
+  "lat": 4.453,
+  "lon": 114.55,
+  "fitKm": 26.7,
+  "flagFile": "flag_brunei_pd.png",
+  "ring": [
+   "#F7E017",
+   "#CC1226"
+  ],
+  "wikidata": "Q921"
+ },
+ "China": {
+  "file": "emblem_china_2020_pd.png",
+  "silver": "silver_emblem_china_2020_pd.png",
+  "kind": "emblem",
+  "lat": 32.777,
+  "lon": 108.001,
+  "fitKm": 1033.3,
+  "flagFile": "flag_china_pd.png",
+  "ring": [
+   "#EE1C25",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q148"
+ },
+ "Denmark": {
+  "file": "emblem_denmark_ccbysa.png",
+  "silver": "silver_emblem_denmark_ccbysa.png",
+  "kind": "emblem",
+  "lat": 56.059,
+  "lon": 9.085,
+  "fitKm": 55.9,
+  "flagFile": "flag_denmark_pd.png",
+  "ring": [
+   "#C8102E",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q35"
+ },
+ "Filipina": {
+  "file": "emblem_philippines_pd.svg",
+  "silver": "silver_emblem_philippines_pd.png",
+  "kind": "emblem",
+  "lat": 16.967,
+  "lon": 121.379,
+  "fitKm": 105.9,
+  "flagFile": "flag_filipina_pd.png",
+  "ring": [
+   "#0038A8",
+   "#CE1126"
+  ],
+  "wikidata": "Q928"
+ },
+ "Hungary": {
+  "file": "emblem_hungary_pd.png",
+  "silver": "silver_emblem_hungary_pd.png",
+  "kind": "emblem",
+  "lat": 47.158,
+  "lon": 20.095,
+  "fitKm": 111.0,
+  "flagFile": "flag_hungary_pd.png",
+  "ring": [
+   "#CE2939",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q28"
+ },
+ "India": {
+  "file": "emblem_india_pd.png",
+  "silver": "silver_emblem_india_pd.png",
+  "kind": "emblem",
+  "lat": 22.473,
+  "lon": 79.09,
+  "fitKm": 669.4,
+  "flagFile": "flag_india_pd.png",
+  "ring": [
+   "#FF6820",
+   "#06964F"
+  ],
+  "wikidata": "Q668"
+ },
+ "Indonesia": {
+  "file": "emblem_indonesia_pd.svg",
+  "silver": "silver_emblem_indonesia_pd.png",
+  "kind": "emblem",
+  "lat": -0.971,
+  "lon": 114.147,
+  "fitKm": 253.4,
+  "flagFile": "flag_indonesia_pd.png",
+  "ring": [
+   "#FF0000",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q252"
+ },
+ "Iran": {
+  "file": "emblem_iran_pd.png",
+  "silver": "silver_emblem_iran_pd.png",
+  "kind": "emblem",
+  "lat": 32.201,
+  "lon": 55.11,
+  "fitKm": 522.1,
+  "flagFile": "flag_iran_pd.png",
+  "ring": [
+   "#DA0000",
+   "#239F40"
+  ],
+  "wikidata": "Q794"
+ },
+ "Ireland": {
+  "file": "emblem_ireland_pd.png",
+  "silver": "silver_emblem_ireland_pd.png",
+  "kind": "emblem",
+  "lat": 53.079,
+  "lon": -7.533,
+  "fitKm": 95.3,
+  "flagFile": "flag_ireland_pd.png",
+  "ring": [
+   "#FF883E",
+   "#169B62"
+  ],
+  "wikidata": "Q27"
+ },
+ "Israel": {
+  "file": "emblem_israel_pd.png",
+  "silver": "silver_emblem_israel_pd.png",
+  "kind": "emblem",
+  "lat": 30.954,
+  "lon": 34.845,
+  "fitKm": 45.4,
+  "flagFile": "flag_israel_pd.png",
+  "ring": [
+   "#0038B8",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q801"
+ },
+ "Itali": {
+  "file": "emblem_itali_pd.png",
+  "silver": "silver_emblem_itali_pd.png",
+  "kind": "emblem",
+  "lat": 45.139,
+  "lon": 10.628,
+  "fitKm": 132.2,
+  "flagFile": "flag_itali_pd.png",
+  "ring": [
+   "#009648",
+   "#CE2B37"
+  ],
+  "wikidata": "Q38"
+ },
+ "Jepun": {
+  "file": "emblem_japan_pd.svg",
+  "silver": "silver_emblem_japan_pd.png",
+  "kind": "emblem",
+  "lat": 36.198,
+  "lon": 138.606,
+  "fitKm": 116.1,
+  "flagFile": "flag_jepun_pd.png",
+  "ring": [
+   "#BC002D",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q17"
+ },
+ "Jerman": {
+  "file": "emblem_jerman_pd.png",
+  "silver": "silver_emblem_jerman_pd.png",
+  "kind": "emblem",
+  "lat": 51.663,
+  "lon": 9.894,
+  "fitKm": 214.5,
+  "flagFile": "flag_jerman_pd.png",
+  "ring": [
+   "#FFCE00",
+   "#DD0000"
+  ],
+  "wikidata": "Q183"
+ },
+ "Johor": {
+  "file": "emblem_johor_pd.png",
+  "silver": "silver_emblem_johor_pd.png",
+  "kind": "emblem",
+  "lat": 1.989,
+  "lon": 103.538,
+  "fitKm": 53.1,
+  "flagFile": "flag_johor_pd.png",
+  "ring": [
+   "#003396",
+   "#CE1126"
+  ],
+  "wikidata": "Q183032"
+ },
+ "Kanada": {
+  "file": "emblem_kanada_ccbysa.png",
+  "silver": "silver_emblem_kanada_ccbysa.png",
+  "kind": "emblem",
+  "lat": 58.332,
+  "lon": -113.483,
+  "fitKm": 1046.8,
+  "flagFile": "flag_kanada_pd.png",
+  "ring": [
+   "#D52B1E",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q16"
+ },
+ "Kedah": {
+  "file": "emblem_kedah_pd.png",
+  "silver": "silver_emblem_kedah_pd.png",
+  "kind": "emblem",
+  "lat": 5.954,
+  "lon": 100.683,
+  "fitKm": 36.4,
+  "flagFile": "flag_kedah_pd.png",
+  "ring": [
+   "#D7111B",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q188947"
+ },
+ "Kelantan": {
+  "file": "emblem_kelantan_pd.png",
+  "silver": "silver_emblem_kelantan_pd.png",
+  "kind": "emblem",
+  "lat": 5.14,
+  "lon": 102.036,
+  "fitKm": 41.5,
+  "flagFile": "flag_kelantan_ccbysa.png",
+  "ring": [
+   "#CC0000",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q185944"
+ },
+ "Kemboja": {
+  "file": "emblem_kemboja_pd.png",
+  "silver": "silver_emblem_kemboja_pd.png",
+  "kind": "emblem",
+  "lat": 12.641,
+  "lon": 104.46,
+  "fitKm": 188.2,
+  "flagFile": "flag_kemboja_pd.png",
+  "ring": [
+   "#032EA1",
+   "#E00025"
+  ],
+  "wikidata": "Q424"
+ },
+ "Kenya": {
+  "file": "emblem_kenya_ccbysa.png",
+  "silver": "silver_emblem_kenya_ccbysa.png",
+  "kind": "emblem",
+  "lat": 0.451,
+  "lon": 37.821,
+  "fitKm": 348.7,
+  "flagFile": "flag_kenya_pd.png",
+  "ring": [
+   "#BB0000",
+   "#009600"
+  ],
+  "wikidata": "Q114"
+ },
+ "Korea Selatan": {
+  "file": "emblem_korea_pd.svg",
+  "silver": "silver_emblem_korea_pd.png",
+  "kind": "emblem",
+  "lat": 36.253,
+  "lon": 128.036,
+  "fitKm": 122.2,
+  "flagFile": "flag_korea_selatan_pd.png",
+  "ring": [
+   "#01479F",
+   "#CD2E3A"
+  ],
+  "wikidata": "Q884"
+ },
+ "Kuala Lumpur": {
+  "file": "emblem_kuala_lumpur_pd.png",
+  "silver": "silver_emblem_kuala_lumpur_pd.png",
+  "kind": "emblem",
+  "lat": 3.169,
+  "lon": 101.679,
+  "fitKm": 5.8,
+  "flagFile": "flag_kuala_lumpur_pd.png",
+  "ring": [
+   "#004B96",
+   "#DC241F"
+  ],
+  "wikidata": "Q1865"
+ },
+ "Labuan": {
+  "file": "flag_labuan_pd.png",
+  "silver": "flag_labuan_pd.png",
+  "kind": "flag",
+  "lat": 5.314,
+  "lon": 115.219,
+  "fitKm": 3.6,
+  "flagFile": "flag_labuan_pd.png",
+  "ring": [
+   "#004596",
+   "#DC221F"
+  ],
+  "wikidata": "Q214504"
+ },
+ "Laos": {
+  "file": "emblem_laos_pd.svg",
+  "silver": "silver_emblem_laos_pd.png",
+  "kind": "emblem",
+  "lat": 19.687,
+  "lon": 102.575,
+  "fitKm": 145.7,
+  "flagFile": "flag_laos_pd.png",
+  "ring": [
+   "#CE1126",
+   "#003A96"
+  ],
+  "wikidata": "Q819"
+ },
+ "Lubnan": {
+  "file": "emblem_lubnan_ccbysa.png",
+  "silver": "silver_emblem_lubnan_ccbysa.png",
+  "kind": "emblem",
+  "lat": 34.194,
+  "lon": 36.05,
+  "fitKm": 34.4,
+  "flagFile": "flag_lubnan_pd.png",
+  "ring": [
+   "#D31624",
+   "#009642"
+  ],
+  "wikidata": "Q822"
+ },
+ "Malaysia": {
+  "file": "emblem_malaysia_bulan_bintang_pd.svg",
+  "silver": "emblem_malaysia_bulan_bintang_pd.svg",
+  "kind": "emblem",
+  "lat": 3.9,
+  "lon": 102.3,
+  "fitKm": 114.9,
+  "flagFile": "flag_malaysia_pd.svg",
+  "ring": [
+   "#CC0000",
+   "#000096"
+  ],
+  "wikidata": "Q833"
+ },
+ "Mauritius": {
+  "file": "emblem_mauritius_ccbysa.png",
+  "silver": "silver_emblem_mauritius_ccbysa.png",
+  "kind": "emblem",
+  "lat": -20.305,
+  "lon": 57.555,
+  "fitKm": 19.2,
+  "flagFile": "flag_mauritius_pd.png",
+  "ring": [
+   "#009663",
+   "#F7B718"
+  ],
+  "wikidata": "Q1027"
+ },
+ "Melaka": {
+  "file": "emblem_melaka_pd.png",
+  "silver": "silver_emblem_melaka_pd.png",
+  "kind": "emblem",
+  "lat": 2.319,
+  "lon": 102.347,
+  "fitKm": 17.4,
+  "flagFile": "flag_melaka_pd.png",
+  "ring": [
+   "#C30000",
+   "#003396"
+  ],
+  "wikidata": "Q185221"
+ },
+ "Myanmar": {
+  "file": "emblem_myanmar_pd.png",
+  "silver": "silver_emblem_myanmar_pd.png",
+  "kind": "emblem",
+  "lat": 21.679,
+  "lon": 95.949,
+  "fitKm": 305.2,
+  "flagFile": "flag_myanmar_pd.png",
+  "ring": [
+   "#FECB00",
+   "#EA2839"
+  ],
+  "wikidata": "Q836"
+ },
+ "Negeri Sembilan": {
+  "file": "emblem_negeri_sembilan_pd.png",
+  "silver": "silver_emblem_negeri_sembilan_pd.png",
+  "kind": "emblem",
+  "lat": 2.822,
+  "lon": 102.214,
+  "fitKm": 36.1,
+  "flagFile": "flag_negeri_sembilan_pd.png",
+  "ring": [
+   "#FFD100",
+   "#DC241F"
+  ],
+  "wikidata": "Q213893"
+ },
+ "Norway": {
+  "file": "emblem_norway_pd.png",
+  "silver": "silver_emblem_norway_pd.png",
+  "kind": "emblem",
+  "lat": 60.733,
+  "lon": 9.778,
+  "fitKm": 123.6,
+  "flagFile": "flag_norway_pd.png",
+  "ring": [
+   "#BA0C2F",
+   "#003596"
+  ],
+  "wikidata": "Q20"
+ },
+ "Oman": {
+  "file": "emblem_oman_lic.png",
+  "silver": "silver_emblem_oman_lic.png",
+  "kind": "emblem",
+  "lat": 22.147,
+  "lon": 57.414,
+  "fitKm": 185.8,
+  "flagFile": "flag_oman_pd.png",
+  "ring": [
+   "#DB161B",
+   "#009600"
+  ],
+  "wikidata": "Q842"
+ },
+ "Pahang": {
+  "file": "emblem_pahang_pd.png",
+  "silver": "silver_emblem_pahang_pd.png",
+  "kind": "emblem",
+  "lat": 4.022,
+  "lon": 102.288,
+  "fitKm": 69.5,
+  "flagFile": "flag_pahang_pd.png",
+  "ring": [
+   "#E8E6DF",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q191346"
+ },
+ "Pakistan": {
+  "file": "emblem_pakistan_pd.png",
+  "silver": "silver_emblem_pakistan_pd.png",
+  "kind": "emblem",
+  "lat": 27.741,
+  "lon": 67.042,
+  "fitKm": 248.8,
+  "flagFile": "flag_pakistan_pd.png",
+  "ring": [
+   "#029641",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q843"
+ },
+ "Palestin": {
+  "file": "emblem_palestin_pd.png",
+  "silver": "silver_emblem_palestin_pd.png",
+  "kind": "emblem",
+  "lat": 32.147,
+  "lon": 35.249,
+  "fitKm": 27.3,
+  "flagFile": "flag_palestin_pd.png",
+  "ring": [
+   "#009639",
+   "#ED2E38"
+  ],
+  "wikidata": "Q219060"
+ },
+ "Perak": {
+  "file": "emblem_perak_pd.png",
+  "silver": "silver_emblem_perak_pd.png",
+  "kind": "emblem",
+  "lat": 4.948,
+  "lon": 100.992,
+  "fitKm": 46.3,
+  "flagFile": "flag_perak_pd.png",
+  "ring": [
+   "#FCD116",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q188953"
+ },
+ "Perancis": {
+  "file": "emblem_perancis_pd.png",
+  "silver": "silver_emblem_perancis_pd.png",
+  "kind": "emblem",
+  "lat": 47.227,
+  "lon": 2.399,
+  "fitKm": 291.0,
+  "flagFile": "flag_perancis_tricolore_pd.png",
+  "ring": [
+   "#000099",
+   "#FFD700"
+  ],
+  "wikidata": "Q142"
+ },
+ "Perlis": {
+  "file": "emblem_perlis_pd.png",
+  "silver": "silver_emblem_perlis_pd.png",
+  "kind": "emblem",
+  "lat": 6.509,
+  "lon": 100.261,
+  "fitKm": 11.3,
+  "flagFile": "flag_perlis_pd.png",
+  "ring": [
+   "#FBD015",
+   "#003296"
+  ],
+  "wikidata": "Q213467"
+ },
+ "Poland": {
+  "file": "emblem_poland_pd.png",
+  "silver": "silver_emblem_poland_pd.png",
+  "kind": "emblem",
+  "lat": 52.162,
+  "lon": 19.591,
+  "fitKm": 246.7,
+  "flagFile": "flag_poland_pd.png",
+  "ring": [
+   "#DC143C",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q36"
+ },
+ "Portugal": {
+  "file": "emblem_portugal_pd.png",
+  "silver": "silver_emblem_portugal_pd.png",
+  "kind": "emblem",
+  "lat": 40.623,
+  "lon": -7.782,
+  "fitKm": 81.1,
+  "flagFile": "flag_portugal_pd.png",
+  "ring": [
+   "#ED1C24",
+   "#009653"
+  ],
+  "wikidata": "Q45"
+ },
+ "Pulau Pinang": {
+  "file": "emblem_pulau_pinang_pd.png",
+  "silver": "silver_emblem_pulau_pinang_pd.png",
+  "kind": "emblem",
+  "lat": 5.405,
+  "lon": 100.448,
+  "fitKm": 8.6,
+  "flagFile": "flag_pulau_pinang_pd.png",
+  "ring": [
+   "#FFFF00",
+   "#3771C8"
+  ],
+  "wikidata": "Q188096"
+ },
+ "Putrajaya": {
+  "file": "emblem_putrajaya_ccbysa.png",
+  "silver": "silver_emblem_putrajaya_ccbysa.png",
+  "kind": "emblem",
+  "lat": 2.945,
+  "lon": 101.695,
+  "fitKm": 2.3,
+  "flagFile": "flag_putrajaya_pd.png",
+  "ring": [
+   "#000096",
+   "#FFFF00"
+  ],
+  "wikidata": "Q182378"
+ },
+ "Qatar": {
+  "file": "emblem_qatar_ccbysa.svg",
+  "silver": "silver_emblem_qatar_ccbysa.png",
+  "kind": "emblem",
+  "lat": 25.109,
+  "lon": 51.198,
+  "fitKm": 40.2,
+  "flagFile": "flag_qatar_pd.png",
+  "ring": [
+   "#96173D",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q846"
+ },
+ "Rusia": {
+  "file": "emblem_rusia_pd.png",
+  "silver": "silver_emblem_rusia_pd.png",
+  "kind": "emblem",
+  "lat": 62.219,
+  "lon": 107.492,
+  "fitKm": 1247.7,
+  "flagFile": "flag_rusia_pd.png",
+  "ring": [
+   "#D52B1E",
+   "#0039A6"
+  ],
+  "wikidata": "Q159"
+ },
+ "Sabah": {
+  "file": "emblem_sabah_pd.png",
+  "silver": "silver_emblem_sabah_pd.png",
+  "kind": "emblem",
+  "lat": 5.336,
+  "lon": 116.842,
+  "fitKm": 106.3,
+  "flagFile": "flag_sabah_pd.png",
+  "ring": [
+   "#F5362F",
+   "#77CCFF"
+  ],
+  "wikidata": "Q179029"
+ },
+ "Sarawak": {
+  "file": "emblem_sarawak_pd.png",
+  "silver": "silver_emblem_sarawak_pd.png",
+  "kind": "emblem",
+  "lat": 2.476,
+  "lon": 113.775,
+  "fitKm": 115.8,
+  "flagFile": "flag_sarawak_ccbysa.png",
+  "ring": [
+   "#FCD116",
+   "#CE1126"
+  ],
+  "wikidata": "Q170462"
+ },
+ "Selangor": {
+  "file": "emblem_selangor_pd.png",
+  "silver": "silver_emblem_selangor_pd.png",
+  "kind": "emblem",
+  "lat": 3.433,
+  "lon": 101.477,
+  "fitKm": 28.0,
+  "flagFile": "flag_selangor_ccbysa.png",
+  "ring": [
+   "#FDB913",
+   "#D2232A"
+  ],
+  "wikidata": "Q189710"
+ },
+ "Sepanyol": {
+  "file": "emblem_sepanyol_pd.png",
+  "silver": "silver_emblem_sepanyol_pd.png",
+  "kind": "emblem",
+  "lat": 39.458,
+  "lon": -3.654,
+  "fitKm": 285.4,
+  "flagFile": "flag_sepanyol_pd.png",
+  "ring": [
+   "#AD1519",
+   "#FABD00"
+  ],
+  "wikidata": "Q29"
+ },
+ "Singapura": {
+  "file": "emblem_singapura_ccbysa.png",
+  "silver": "silver_emblem_singapura_ccbysa.png",
+  "kind": "emblem",
+  "lat": 1.358,
+  "lon": 103.816,
+  "fitKm": 9.5,
+  "flagFile": "flag_singapura_pd.png",
+  "ring": [
+   "#ED2939",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q334"
+ },
+ "Sweden": {
+  "file": "emblem_sweden_pd.png",
+  "silver": "silver_emblem_sweden_pd.png",
+  "kind": "emblem",
+  "lat": 64.964,
+  "lon": 17.75,
+  "fitKm": 179.0,
+  "flagFile": "flag_sweden_pd.png",
+  "ring": [
+   "#005496",
+   "#FECB00"
+  ],
+  "wikidata": "Q34"
+ },
+ "Taiwan": {
+  "file": "emblem_taiwan_pd.png",
+  "silver": "silver_emblem_taiwan_pd.png",
+  "kind": "emblem",
+  "lat": 23.517,
+  "lon": 120.804,
+  "fitKm": 68.7,
+  "flagFile": "flag_taiwan_pd.png",
+  "ring": [
+   "#FE0000",
+   "#000096"
+  ],
+  "wikidata": "Q865"
+ },
+ "Terengganu": {
+  "file": "emblem_terengganu_pd.png",
+  "silver": "silver_emblem_terengganu_pd.png",
+  "kind": "emblem",
+  "lat": 5.126,
+  "lon": 102.861,
+  "fitKm": 38.4,
+  "flagFile": "flag_terengganu_ccbysa.png",
+  "ring": [
+   "#E8E6DF",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q189701"
+ },
+ "Thailand": {
+  "file": "emblem_thailand_pd.svg",
+  "silver": "silver_emblem_thailand_pd.png",
+  "kind": "emblem",
+  "lat": 15.508,
+  "lon": 101.32,
+  "fitKm": 227.0,
+  "flagFile": "flag_thailand_pd.png",
+  "ring": [
+   "#A51931",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q869"
+ },
+ "Timor-Leste": {
+  "file": "emblem_timor_leste_pd.png",
+  "silver": "silver_emblem_timor_leste_pd.png",
+  "kind": "emblem",
+  "lat": -8.898,
+  "lon": 125.463,
+  "fitKm": 37.2,
+  "flagFile": "flag_timor_leste_pd.png",
+  "ring": [
+   "#DA291C",
+   "#FFC72C"
+  ],
+  "wikidata": "Q574"
+ },
+ "Turkiye": {
+  "file": "emblem_turkiye_pd.png",
+  "silver": "silver_emblem_turkiye_pd.png",
+  "kind": "emblem",
+  "lat": 39.37,
+  "lon": 33.818,
+  "fitKm": 293.1,
+  "flagFile": "flag_turkiye_pd.png",
+  "ring": [
+   "#E30A17",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q43"
+ },
+ "UAE": {
+  "file": "emblem_uae_pd.png",
+  "silver": "silver_emblem_uae_pd.png",
+  "kind": "emblem",
+  "lat": 23.477,
+  "lon": 54.484,
+  "fitKm": 85.3,
+  "flagFile": "flag_uae_pd.png",
+  "ring": [
+   "#C8102E",
+   "#009645"
+  ],
+  "wikidata": "Q878"
+ },
+ "Ukraine": {
+  "file": "emblem_ukraine_pd.png",
+  "silver": "silver_emblem_ukraine_pd.png",
+  "kind": "emblem",
+  "lat": 49.39,
+  "lon": 32.345,
+  "fitKm": 252.3,
+  "flagFile": "flag_ukraine_pd.png",
+  "ring": [
+   "#0057B7",
+   "#FFD700"
+  ],
+  "wikidata": "Q212"
+ },
+ "United Kingdom": {
+  "file": "emblem_united_kingdom_ccbysa.png",
+  "silver": "silver_emblem_united_kingdom_ccbysa.png",
+  "kind": "emblem",
+  "lat": 52.567,
+  "lon": -1.583,
+  "fitKm": 114.6,
+  "flagFile": "flag_united_kingdom_pd.png",
+  "ring": [
+   "#C8102E",
+   "#012F96"
+  ],
+  "wikidata": "Q145"
+ },
+ "Vietnam": {
+  "file": "emblem_vietnam_pd.png",
+  "silver": "silver_emblem_vietnam_pd.png",
+  "kind": "emblem",
+  "lat": 21.684,
+  "lon": 105.39,
+  "fitKm": 145.4,
+  "flagFile": "flag_vietnam_pd.png",
+  "ring": [
+   "#DA251D",
+   "#FFFF00"
+  ],
+  "wikidata": "Q881"
+ },
+ "Yaman": {
+  "file": "emblem_yaman_pd.png",
+  "silver": "silver_emblem_yaman_pd.png",
+  "kind": "emblem",
+  "lat": 15.309,
+  "lon": 45.004,
+  "fitKm": 228.8,
+  "flagFile": "flag_yaman_pd.png",
+  "ring": [
+   "#CE1126",
+   "#E8E6DF"
+  ],
+  "wikidata": "Q805"
+ }
+}

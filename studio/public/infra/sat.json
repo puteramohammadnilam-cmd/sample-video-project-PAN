@@ -1,0 +1,153 @@
+[
+ {
+  "key": "gpulai",
+  "name": "LRA Gunung Pulai",
+  "lat": 1.5655,
+  "lon": 103.5772,
+  "zoom": 16,
+  "file": "infra/sat_gpulai.jpg",
+  "px": {
+   "x": 700,
+   "y": 700
+  },
+  "source": "Visual: large treatment basins seen in Esri imagery ~1.1 km ESE of OSM way 904434564 (1.56744,103.56970, small compound by the reservoir). Centre = visual works; confidence medium | Esri World Imagery (credit: Esri, Maxar, Earthstar Geographics)",
+  "osmWayPx": {
+   "x": 351,
+   "y": 610
+  }
+ },
+ {
+  "key": "sultanismail",
+  "name": "LRA Sultan Ismail",
+  "lat": 1.5545743,
+  "lon": 103.6634658,
+  "zoom": 16,
+  "file": "infra/sat_sultanismail.jpg",
+  "px": {
+   "x": 700,
+   "y": 700
+  },
+  "source": "OSM way 463349386 (name:en Sultan Ismail Water Treatment Plant) | Esri World Imagery (credit: Esri, Maxar, Earthstar Geographics)"
+ },
+ {
+  "key": "kahang",
+  "name": "LRA Kahang",
+  "lat": 2.0987132,
+  "lon": 103.4249885,
+  "zoom": 16,
+  "file": "infra/sat_kahang.jpg",
+  "px": {
+   "x": 700,
+   "y": 700
+  },
+  "source": "OSM way 1408120070; Nominatim | Esri World Imagery (credit: Esri, Maxar, Earthstar Geographics)"
+ },
+ {
+  "key": "jbsentral",
+  "name": "JB Sentral",
+  "lat": 1.463,
+  "lon": 103.7645,
+  "zoom": 17,
+  "file": "infra/sat_jbsentral.jpg",
+  "px": {
+   "x": 700,
+   "y": 700
+  },
+  "source": "OSM node 1639480363 / way 201940958 | Esri World Imagery (credit: Esri, Maxar, Earthstar Geographics)"
+ },
+ {
+  "key": "jbrts",
+  "name": "JB Sentral + RTS Bukit Chagar (z14)",
+  "lat": 1.46462,
+  "lon": 103.76334,
+  "zoom": 14,
+  "file": "infra/sat_jbrts.jpg",
+  "px": {
+   "x": 700,
+   "y": 700
+  },
+  "source": "OSM; JBS node 1639480363, Bukit Chagar RTS way 957459196 / station node 13377979326 | Esri World Imagery (credit: Esri, Maxar, Earthstar Geographics)",
+  "extraPx": [
+   {
+    "x": 714,
+    "y": 719
+   },
+   {
+    "x": 686,
+    "y": 681
+   }
+  ],
+  "stations": {
+   "jbsentral": {
+    "lat": 1.463,
+    "lon": 103.7645,
+    "px": {
+     "x": 714,
+     "y": 719
+    }
+   },
+   "bukitchagar": {
+    "lat": 1.46624,
+    "lon": 103.76218,
+    "px": {
+     "x": 686,
+     "y": 681
+    }
+   }
+  }
+ },
+ {
+  "key": "jbrts16",
+  "name": "JB Sentral + RTS Bukit Chagar (z16)",
+  "lat": 1.46462,
+  "lon": 103.76334,
+  "zoom": 16,
+  "file": "infra/sat_jbrts16.jpg",
+  "px": {
+   "x": 700,
+   "y": 700
+  },
+  "source": "same | Esri World Imagery (credit: Esri, Maxar, Earthstar Geographics)",
+  "extraPx": [
+   {
+    "x": 754,
+    "y": 776
+   },
+   {
+    "x": 646,
+    "y": 624
+   }
+  ],
+  "stations": {
+   "jbsentral": {
+    "lat": 1.463,
+    "lon": 103.7645,
+    "px": {
+     "x": 754,
+     "y": 776
+    }
+   },
+   "bukitchagar": {
+    "lat": 1.46624,
+    "lon": 103.76218,
+    "px": {
+     "x": 646,
+     "y": 624
+    }
+   }
+  }
+ },
+ {
+  "key": "dam_kahang",
+  "name": "Empangan Kahang",
+  "lat": 2.0703347,
+  "lon": 103.4464156,
+  "zoom": 16,
+  "file": "infra/sat_dam_kahang.jpg",
+  "px": {
+   "x": 700,
+   "y": 700
+  },
+  "source": "Nominatim way 873061751 | Esri World Imagery (credit: Esri, Maxar, Earthstar Geographics)"
+ }
+]

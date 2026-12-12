@@ -1,0 +1,28 @@
+{
+ "sfx": {
+  "waves": {
+   "text": "Open sea waves against a ship hull, deep ocean swell, short ambient bed",
+   "dur": 4.0
+  },
+  "engine": {
+   "text": "Large ship diesel engine low rumble starting up, heavy and distant",
+   "dur": 3.0
+  },
+  "radio": {
+   "text": "Short naval radio static burst with a beep, no voices",
+   "dur": 1.0
+  },
+  "chart": {
+   "text": "Paper nautical chart unfolding on a table, crisp rustle",
+   "dur": 1.2
+  },
+  "tick2": {
+   "text": "Single soft mechanical clock tick, dry",
+   "dur": 0.5
+  }
+ },
+ "music": {
+  "prompt": "Tense investigative news score, steady ticking pulse, low synth bass and taut staccato strings, determined and urgent, procedural and matter-of-fact, no vocals, builds to a firm hit then clean ending",
+  "secs": 80
+ }
+}

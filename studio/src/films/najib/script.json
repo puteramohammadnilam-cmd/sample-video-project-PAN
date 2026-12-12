@@ -1,0 +1,126 @@
+{
+  "slug": "najib",
+  "title": "Najib: dapat pengampunan bersyarat, belum pulang",
+  "mode": "silent",
+  "disclosure": "",
+  "chapters": [
+    {
+      "from": "L02",
+      "label": "Syarat pulang"
+    },
+    {
+      "from": "L05",
+      "label": "Loke menunggu"
+    },
+    {
+      "from": "L07",
+      "label": "Kes 1MDB"
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "dur": 7.0,
+      "style": "none",
+      "text": "18 Sep: Najib dapat pengampunan bersyarat. 27 hari kemudian, dia belum pulang ke rumah.",
+      "viz": "lock"
+    },
+    {
+      "id": "L02",
+      "dur": 8.0,
+      "text": "Syaratnya, bayar denda RM50 juta dulu. Lepas itu, baki hukuman dijalani di rumah hingga 23 Ogos 2028. Syarat lain tidak didedahkan.",
+      "hl": [
+        "RM50 juta",
+        "23 Ogos 2028"
+      ],
+      "src": "Kenyataan BHEUU, Jabatan Perdana Menteri, 18 Sep 2026, via Bernama dan Kosmo",
+      "viz": "terms"
+    },
+    {
+      "id": "L03",
+      "dur": 9.5,
+      "text": "Peguam Negara kata denda mesti dibayar di Mahkamah Tinggi KL dulu. Peguam Najib pula kata asetnya dibekukan. Setakat ini, tiada laporan denda sudah dibayar.",
+      "hl": [
+        "asetnya dibekukan",
+        "tiada laporan denda sudah dibayar"
+      ],
+      "src": "Peguam Negara via Malay Mail, 20 Sep; Shafee & Co via NST dan Sinar Harian",
+      "viz": "steps"
+    },
+    {
+      "id": "L04",
+      "dur": 8.5,
+      "text": "Angka RM50 juta itu dari 2024. Lembaga Pengampunan potong hukuman 12 tahun jadi 6, dan denda RM210 juta jadi RM50 juta.",
+      "hl": [
+        "12 tahun jadi 6",
+        "RM210 juta jadi RM50 juta"
+      ],
+      "src": "Lembaga Pengampunan, mesyuarat ke-61, 29 Jan 2024, diumumkan 2 Feb 2024",
+      "viz": "ledger"
+    },
+    {
+      "id": "L05",
+      "dur": 10.0,
+      "text": "Selepas keputusan itu, Anthony Loke serah surat letak jawatan pada 28 Sep. Tapi ia hanya berkuat kuasa bila Najib pulang. Jadi, dia masih Menteri Pengangkutan.",
+      "hl": [
+        "bila Najib pulang",
+        "masih Menteri Pengangkutan"
+      ],
+      "src": "BH, RTM dan Malaysiakini, 29 Sep; Bernama, 12 Okt 2026",
+      "viz": "letter"
+    },
+    {
+      "id": "L06",
+      "dur": 10.0,
+      "style": "none",
+      "text": "Anwar, 29 Sep: Masalahnya rasuah. Masalahnya rompakan dan sakau. Yang tak sakau, nak suruh letak jawatan.",
+      "viz": "anwar"
+    },
+    {
+      "id": "L07",
+      "dur": 8.5,
+      "text": "Kes 1MDB pula berasingan. Pada 26 Dis 2025, Najib dihukum penjara 15 tahun dan denda RM11.38 bilion. Dia sedang merayu.",
+      "hl": [
+        "15 tahun",
+        "RM11.38 bilion"
+      ],
+      "src": "Mahkamah Tinggi KL, 26 Dis 2025, via Bernama dan AP",
+      "viz": "fine"
+    },
+    {
+      "id": "L08",
+      "dur": 9.0,
+      "text": "14 Okt: Mahkamah Tinggi tolak permohonannya untuk tangguh hukuman itu sementara rayuan berjalan. Peguamnya akan cuba di Mahkamah Rayuan.",
+      "hl": [
+        "tolak",
+        "Mahkamah Rayuan"
+      ],
+      "src": "Bernama dan The Star, 14 Okt 2026",
+      "viz": "ruling"
+    },
+    {
+      "id": "L09",
+      "dur": 11.0,
+      "style": "none",
+      "text": "Jadi, kalau RM50 juta dibayar, dia pulang hingga 23 Ogos 2028. Selepas itu, dia dijadual kembali ke penjara untuk kes 1MDB, kecuali rayuan berjaya.",
+      "viz": "track"
+    },
+    {
+      "id": "L10",
+      "dur": 5.0,
+      "style": "hook",
+      "text": "Bila patut status bayaran RM50 juta didedahkan?",
+      "hl": [
+        "Bila patut"
+      ],
+      "viz": "question"
+    },
+    {
+      "id": "L11",
+      "dur": 7.5,
+      "style": "credits",
+      "text": "Sumber: kenyataan BHEUU (Bernama, Kosmo, The Star, Malay Mail), Peguam Negara (Malay Mail, Sinar Harian), Shafee & Co (NST, Sinar Harian), BH, RTM, Malaysiakini, AP, Suara Merdeka. Video: Astro AWANI. Foto: The Star; Kedutaan AS Kuala Lumpur (domain awam); Sekretariat Kabinet RI (CC BY 4.0); Khairul hazim (CC BY-SA 4.0).",
+      "viz": "credits"
+    }
+  ]
+}
