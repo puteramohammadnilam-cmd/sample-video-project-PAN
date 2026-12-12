@@ -56,6 +56,12 @@ User (1 Nov 2026): "for each state... a perfect visual of the whole state and no
     - Against a 3M-vertex reference, the error fell 65-74% at 12-160 km and 19% at 9 km (there the old cells were already 8 x 14 m).
     - Cost on an M1 with 8 GB at concurrency 2: about 15% slower renders and about +113 MB GPU for a 5-level dive. No context loss, and no pop at level handoffs.
     - Unset (old films) is pixel-identical.
+  - **GLO-30 heights (DEFAULT for new dives since 13 Dec 2026, user-approved after a Fable review):** `tools/state_tex.py dive` reads Copernicus GLO-30 for dive levels with texels under 20 m (`GLO_FROM_M`), heights and ground grid both, so pins stand on the drawn ground. The state level and the wide dive1 keep terrarium.
+    - Why: terrarium is SRTM, whose voids on steep peaks are filled smooth. Kinabalu's Low's Gully (~1 km deep) came out a gentle slope with the gully photo smeared over it; GLO-30 draws the chasm. Summit levels differed by 330-390 m (p95). Ground at Sayat-Sayat: 3,673 m (true 3,668).
+    - Tiles (1 x 1 deg, 25-50 MB) download once into `research/geo/glo30`; sea tiles do not exist and read 0. `--srtm` builds the old way. Old dives keep their PNGs, nothing is re-built.
+    - Steep walls now show the photo stretched down the cliff (the orthophoto has no pixels for a vertical face): expected.
+    - Credit in the caption when a GLO-30 dive is used: "Data ketinggian: Copernicus DEM GLO-30 (ESA)." next to the Esri satellite credit.
+    - Self-check: `/usr/bin/python3 tools/shade_check.py` (also checks GLO-30 sampling to 0.01 px, across a tile edge).
   - Demo frame-diff showed no flicker spikes during the dive.
 - Built in parallel by agents ([[feedback-parallel-agents]]). Each dive takes about 1 min with cached tiles; terrarium tiles are pre-fetched in parallel by state_tex.py.
 

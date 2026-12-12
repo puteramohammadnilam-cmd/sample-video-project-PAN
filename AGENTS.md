@@ -41,6 +41,6 @@ bash ../tools/finish.sh out/x_raw.mp4 out/x.mp4                   # -14 LUFS, 48
 
 ## Codex cloud notes
 - **Setup script:** `bash tools/setup_linux.sh`. It installs ffmpeg, the Chrome libraries, npm packages and the Remotion browser.
-- **Agent internet:** turn it on for the environment, with an allowlist of at least `fonts.googleapis.com`, `fonts.gstatic.com`, `server.arcgisonline.com` (map tiles) and the news or official sites you need. Fonts load from Google at render time; without the network the text falls back to a default font.
+- **Agent internet:** turn it on for the environment, with an allowlist of at least `fonts.googleapis.com`, `fonts.gstatic.com`, `server.arcgisonline.com` (map tiles), `copernicus-dem-30m.s3.amazonaws.com` (dive heights) and the news or official sites you need. Fonts load from Google at render time; without the network the text falls back to a default font.
 - **What a cloud run is good for:** writing the story code, captions, claim table, typecheck, slop lint and stills.
 - **Final videos:** render and finish them on the production machine, because a cloud task returns a diff, not an mp4.

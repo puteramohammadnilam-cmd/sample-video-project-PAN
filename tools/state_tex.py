@@ -42,11 +42,17 @@ dive:  nested, progressively sharper textures from that state view down to a 2.4
 
 usage (from the project root, no -I: numpy/PIL live in the user site):
   /usr/bin/python3 tools/state_tex.py state <shapeName|all>
-  /usr/bin/python3 tools/state_tex.py dive <shapeName> <lat> <lon> <slug> [--night]
+  /usr/bin/python3 tools/state_tex.py dive <shapeName> <lat> <lon> <slug> [--night] [--srtm]
+       Dive levels with texels under GLO_FROM_M take heights and ground from Copernicus GLO-30 (DEFAULT since 13 Dec 2026,
+       user-approved; 1 x 1 deg tiles, 25-50 MB each, fetched once into research/geo/glo30) instead of terrarium: SRTM's voids
+       on steep peaks are filled flat (Kinabalu's Low's Gully, ~1 km deep, came out a smooth slope; GLO-30 draws it). The state
+       level and wide dive levels keep terrarium. --srtm: all terrarium, as dives built before 13 Dec 2026.
+       credit: "Copernicus DEM GLO-30, (c) DLR e.V. 2010-2014 and (c) Airbus 2014-2018, provided under COPERNICUS by the
+       European Union and ESA"
   /usr/bin/python3 tools/state_tex.py shade <slug>      (add shade maps to an existing dive.json; its PNGs must be local)
 Textures also land in studio/public/radar/tex_meta.json (sat_tex does that) for the engine's map-HD check.
 """
-import importlib.util, json, math, os, sys
+import importlib.util, json, math, os, sys, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image, PngImagePlugin
@@ -68,6 +74,8 @@ M_LON, M_LAT = 111320, 110574              # metres per degree (lon x cos lat)
 ELEV_MAX_Z, HEIGHT_MAX_W = 12, 2048        # terrarium is SRTM 30 m: nothing new past z12; height PNGs at most 2048 px wide
 SCAN_Z, PEAK_WINDOW = 9, 0.2               # max_m: scan the box at z9, then re-read z12 within +-0.2 deg of the highest tile
 SMOOTH_SIGMA, GROUND_W = 0.8, 96           # height smoothing (px, float heights) and ground grid columns
+GLO30 = 'https://copernicus-dem-30m.s3.amazonaws.com/{n}/{n}.tif'  # Copernicus GLO-30 DSM on AWS open data, 1 x 1 deg COG tiles
+GLO_FROM_M = 20                            # dive levels with texels under this many metres read GLO-30 (unless --srtm)
 SUN_AZ, SUN_ALT = 60, 50                   # hillshade light: ENE, as the sun baked into the Esri photos (measured 13 Dec 2026 on
                                            # Sabah, Perak, Pahang, Sarawak dives: best fit 30-90 deg; the map convention NW fought it)
 SHADE_SMOOTH_M = 30                        # hillshade slope smoothing, Gaussian sigma in ground metres
@@ -204,11 +212,52 @@ def pack_height(h, max_m):
     return np.dstack([v >> 8, v & 255, np.zeros_like(v)]).astype(np.uint8)
 
 
-def height_png(z, box, tex_w, max_m, out):
-    """Height map of a texture's box (see the module docstring); returns its (width, height) in px."""
+def glo30_tile(la, lo):
+    """Copernicus GLO-30 tile whose south-west corner is (la, lo), metres (float32); None where there is none (open sea)."""
+    n = f'Copernicus_DSM_COG_10_{"N" if la >= 0 else "S"}{abs(la):02d}_00_{"E" if lo >= 0 else "W"}{abs(lo):03d}_00_DEM'
+    p = os.path.join(sat.GEO, 'glo30', n + '.tif')
+    if not os.path.exists(p):
+        try:
+            data = urllib.request.urlopen(GLO30.format(n=n), timeout=300).read()
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404):  # no tile: all sea
+                return None
+            raise
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p + '.part', 'wb').write(data)
+        os.replace(p + '.part', p)
+    return np.asarray(Image.open(p), np.float32)
+
+
+def glo30(box, width):
+    """GLO-30 heights (m) on radar_tex.grid(box, width), the grid rt.elevation samples, bilinear over a mosaic of the tiles it
+    covers. Tiles are PixelIsPoint: row 0 is the tile's north edge, column 0 its west edge. Sea and missing tiles are 0."""
+    LON, LAT = rt.grid(*box, width)
+    la0, la1, lo0, lo1 = (math.floor(v) for v in (LAT.min(), LAT.max(), LON.min(), LON.max()))
+    tiles = [[glo30_tile(la, lo) for lo in range(lo0, lo1 + 1)] for la in range(la1, la0 - 1, -1)]
+    shapes = {t.shape for row in tiles for t in row if t is not None}
+    if not shapes:
+        return np.zeros_like(LON, dtype=np.float32)
+    if len(shapes) > 1:  # GLO-30 tiles narrow past 50 deg latitude: a box across that line needs per-row widths
+        sys.exit(f'glo30: box {box} spans tiles of sizes {shapes}')
+    rows, cols = shapes.pop()
+    dem = np.block([[t if t is not None else np.zeros((rows, cols), np.float32) for t in row] for row in tiles])
+    fx = np.clip((LON - lo0) * cols, 0, dem.shape[1] - 1.001)
+    fy = np.clip((la1 + 1 - LAT) * rows, 0, dem.shape[0] - 1.001)
+    x0, y0 = fx.astype(int), fy.astype(int)
+    ax, ay = fx - x0, fy - y0
+    H = (dem[y0, x0] * (1 - ax) + dem[y0, x0 + 1] * ax) * (1 - ay) + (dem[y0 + 1, x0] * (1 - ax) + dem[y0 + 1, x0 + 1] * ax) * ay
+    return np.clip(H, 0, None)
+
+
+def height_png(z, box, tex_w, max_m, out, dem='terrarium'):
+    """Height map of a texture's box (see the module docstring); returns its (width, height) in px. dem 'glo30': Copernicus."""
     ze, w = min(ELEV_MAX_Z, z), min(HEIGHT_MAX_W, tex_w)
-    prefetch(ze, box, 16)
-    h, _ = rt.elevation(ze, *box, w)
+    if dem == 'glo30':
+        h = glo30(box, w)
+    else:
+        prefetch(ze, box, 16)
+        h, _ = rt.elevation(ze, *box, w)
     if h.max() > max_m:
         print(f'warning: {os.path.basename(out)} peaks at {h.max():.0f} m, over max_m {max_m} (clipped)')
     meta = PngImagePlugin.PngInfo()
@@ -293,10 +342,11 @@ def shade_dive(slug):
     print(path)
 
 
-def ground_grid(z, box):
-    """Coarse ground grid of a box for physics and camera clearance: GROUND_W columns, metres, <= 0 stored as 0."""
+def ground_grid(z, box, dem='terrarium'):
+    """Coarse ground grid of a box for physics and camera clearance: GROUND_W columns, metres, <= 0 stored as 0. It reads the
+    same dem as the level's height map, so pins stand on the drawn ground."""
     gh = max(2, round(GROUND_W * (box[3] - box[1]) / (box[2] - box[0])))
-    h, _ = rt.elevation(min(ELEV_MAX_Z, z), *box, GROUND_W)
+    h = glo30(box, GROUND_W) if dem == 'glo30' else rt.elevation(min(ELEV_MAX_Z, z), *box, GROUND_W)[0]
     if h.shape != (gh, GROUND_W):
         sys.exit(f'ground grid {h.shape} for box {box}, expected {(gh, GROUND_W)}')
     return {'box': box, 'w': GROUND_W, 'h': gh, 'm': np.rint(np.clip(h, 0, None)).astype(int).ravel().tolist()}
@@ -364,7 +414,7 @@ def state_height(name, state, max_m):
     return rel, z, height_png(z, state['box'], tex_w, max_m, out)
 
 
-def dive(name, lat, lon, slug, night=False):
+def dive(name, lat, lon, slug, night=False, glo=True):
     name = shape_name(name)
     state = read_registry().get(LABEL.get(name, name)) or build_state(name)
     r_prev = state['texelM']
@@ -397,22 +447,23 @@ def dive(name, lat, lon, slug, night=False):
         texture(z, box, width, os.path.join(PUBLIC, tex), match=parent)
         parent = (os.path.join(PUBLIC, tex), box)
         rt.mask(GEOJSON, name, *box, width, os.path.join(PUBLIC, mask))
-        size = height_png(z, box, width, max_m, os.path.join(PUBLIC, height))
+        dem = 'glo30' if glo and r < GLO_FROM_M else 'terrarium'
+        size = height_png(z, box, width, max_m, os.path.join(PUBLIC, height), dem)
         patches.append({'tex': tex, 'box': box, 'maskA': mask, 'height': height})
         if night:
             patches[-1]['lights'] = f'{slug}/dive{i}_lights.jpg'
             lights(box, width, os.path.join(PUBLIC, patches[-1]['lights']))
-        ground.append(ground_grid(z, box))
-        rows.append((i, z, r, box_width_m(box) / 1000, width, size, ground_at(ground[-1], lat, lon)))
+        ground.append(ground_grid(z, box, dem))
+        rows.append((i, z, r, box_width_m(box) / 1000, width, size, ground_at(ground[-1], lat, lon), dem))
         prev = r
     out = os.path.join(FILMS, slug, 'dive.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     patches = shade_patches(patches, max_m)
     write_dive(out, {'state': LABEL.get(name, name), 'target': [lat, lon], 'reliefKm': round(max_m / 1000, 2), 'patches': patches, 'ground': ground})
-    print(f'\n{out}\nlevel   z   texel m   box km     px   height px   ground at target m')
+    print(f'\n{out}\nlevel   z   texel m   box km     px   height px   ground at target m   dem')
     print(f'state   {z_state:>2}   {state["texelM"]:>7.1f}   {box_width_m(state["box"]) / 1000:>6.1f}  {round(box_width_m(state["box"]) / state["texelM"]):>5}   {h_size[0]}x{h_size[1]}   {ground_at(ground[0], lat, lon)}')
-    for i, z, r, km, w, size, g in rows:
-        print(f'dive{i}   {z:>2}   {r:>7.2f}   {km:>6.1f}  {w:>5}   {size[0]}x{size[1]}   {g}')
+    for i, z, r, km, w, size, g, dem in rows:
+        print(f'dive{i}   {z:>2}   {r:>7.2f}   {km:>6.1f}  {w:>5}   {size[0]}x{size[1]}   {g}   {dem}')
 
 
 if __name__ == '__main__':
@@ -420,9 +471,9 @@ if __name__ == '__main__':
     if cmd == 'state' and len(a) == 1:
         for n in STATES if a[0] == 'all' else [shape_name(a[0])]:
             build_state(n)
-    elif cmd == 'dive' and len([x for x in a if x != '--night']) == 4:
-        pos = [x for x in a if x != '--night']
-        dive(pos[0], float(pos[1]), float(pos[2]), pos[3], night='--night' in a)
+    elif cmd == 'dive' and len([x for x in a if x not in ('--night', '--srtm')]) == 4:
+        pos = [x for x in a if x not in ('--night', '--srtm')]
+        dive(pos[0], float(pos[1]), float(pos[2]), pos[3], night='--night' in a, glo='--srtm' not in a)
     elif cmd == 'shade' and len(a) == 1:
         shade_dive(a[0])
     else:
