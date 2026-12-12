@@ -33,7 +33,13 @@ User (1 Nov 2026): "for each state... a perfect visual of the whole state and no
     - polygon-offset dive stacks (old stories untouched);
     - check camera clearance ≥ 0.5 km.
   - Found 1 Nov: pins drawn at sea level on a tilted mountain sit km off. The posted Kinabalu film (old relief, no pin lift) likely had Sayat-Sayat on the lower forest.
-  - Costs: a dive build takes about 2 min, and height PNGs add about 26 MB. The finest level's DEM is 30 m, so ridges can facet slightly; unlit, so barely visible.
+  - Costs: a dive build takes about 2 min, and height PNGs add about 26 MB. The finest level's DEM is 30 m, so ridges can facet slightly (the hillshade smooths slopes at 30 m, so no facets show).
+  - **Hillshade (DEFAULT for new RADARs since 13 Dec 2026, user-approved):** relief was unlit, so tilted mountains read as a flat photo. Set `shade: DIVE_SHADE` (0.6, `states.ts`) next to `relief`.
+    - `state_tex.py dive` bakes `<name>_s.png` per level and lists it in dive.json. Old dives: `/usr/bin/python3 tools/state_tex.py shade <slug>` (~10 s). Self-check `tools/shade_check.py`.
+    - Strength 1.0 blacks out the shadow side of a summit; 0.6 keeps detail.
+    - Sun from the ENE (az 60, alt 50), because the Esri photos have the sun baked in from NNE to E (measured on Sabah, Perak, Pahang, Sarawak). The usual NW map light fought the photo.
+    - Baked, not computed in the shader: the 16-bit height PNG is split across two bytes, and GPU mipmaps round each byte (±8 m garbage far off).
+    - shade 0 (old films) is pixel-identical to before; shade maps load only when shade > 0. Set without maps, the engine throws.
   - Demo frame-diff showed no flicker spikes during the dive.
 - Built in parallel by agents ([[feedback-parallel-agents]]). Each dive takes about 1 min with cached tiles; terrarium tiles are pre-fetched in parallel by state_tex.py.
 

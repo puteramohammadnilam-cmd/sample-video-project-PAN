@@ -15,7 +15,8 @@
         9.8529
       ],
       "maskA": "states/sabah_mask.png",
-      "height": "states/sabah_h.png"
+      "height": "states/sabah_h.png",
+      "shade": "states/sabah_s.png"
     },
     {
       "tex": "kinabalu/dive1.jpg",
@@ -26,7 +27,8 @@
         7.0943
       ],
       "maskA": "kinabalu/dive1_mask.png",
-      "height": "kinabalu/dive1_h.png"
+      "height": "kinabalu/dive1_h.png",
+      "shade": "kinabalu/dive1_s.png"
     },
     {
       "tex": "kinabalu/dive2.jpg",
@@ -37,7 +39,8 @@
         6.3229
       ],
       "maskA": "kinabalu/dive2_mask.png",
-      "height": "kinabalu/dive2_h.png"
+      "height": "kinabalu/dive2_h.png",
+      "shade": "kinabalu/dive2_s.png"
     },
     {
       "tex": "kinabalu/dive3.jpg",
@@ -48,7 +51,8 @@
         6.13
       ],
       "maskA": "kinabalu/dive3_mask.png",
-      "height": "kinabalu/dive3_h.png"
+      "height": "kinabalu/dive3_h.png",
+      "shade": "kinabalu/dive3_s.png"
     },
     {
       "tex": "kinabalu/dive4.jpg",
@@ -59,7 +63,8 @@
         6.0818
       ],
       "maskA": "kinabalu/dive4_mask.png",
-      "height": "kinabalu/dive4_h.png"
+      "height": "kinabalu/dive4_h.png",
+      "shade": "kinabalu/dive4_s.png"
     }
   ],
   "ground": [

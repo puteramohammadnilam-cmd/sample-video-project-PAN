@@ -141,11 +141,15 @@ uniform sampler2D map; uniform sampler2D maskA; uniform sampler2D maskB;
 uniform float hlA; uniform float hlB; uniform float fillK; uniform float hasA; uniform float hasB; uniform float feather; uniform float dim; uniform float show;
 uniform vec3 colA; uniform vec3 colB; uniform vec4 hole; uniform float hasHole;
 uniform sampler2D lightsMap; uniform float hasL; uniform float night; uniform vec2 boxM;
+uniform sampler2D shadeMap; uniform float hasS; uniform float shade;
 float nightDetail(float l) { return pow(smoothstep(0.55, 1.0, l), 2.0); } // the day map's median in a city is ~0.7: typical ground ~0.05, bright roofs 0.55 to 0.9
 varying vec2 vUv;
 void main(){
   if (hasHole > 0.5 && vUv.x > hole.x && vUv.x < hole.z && vUv.y > hole.y && vUv.y < hole.w) discard;
   vec3 c = texture2D(map, vUv).rgb;
+  // Hillshade (Globe prop shade): the patch's baked shade map (tools/state_tex.py, k = v / 128, flat ground exactly 1.0) lights the
+  // relief, so slopes read as 3D and the tone match between nested levels holds. shade = 0 skips it: old stories draw as before.
+  if (shade > 0.0 && hasS > 0.5) c *= mix(1.0, texture2D(shadeMap, vUv).r * ${(255 / 128).toFixed(7)}, shade);
   float lum = c.r;
   // Night look (Story.night): grade the map cool and deep, then add the city lights (VIIRS Black Marble) as warm glow. Branch on the
   // uniform, so night = 0 skips all of it and old stories draw bit for bit as before. The lights map is ~500 m and saturates over a
@@ -169,7 +173,7 @@ void main(){
   gl_FragColor = vec4(c * dim, (feather > 0.0 ? smoothstep(0.0, feather, e) : 1.0) * show);
 }`;
 
-export type Patch = {tex: string; box: [number, number, number, number]; maskA?: string; maskB?: string; height?: string; lights?: string; reliefKm?: number; colB?: [number, number, number]; show?: string; hole?: [number, number, number, number]}; // show = hl key that fades the whole patch in (0..1; unset = always shown); box: lon0, lat0, lon1, lat1; height = elevation map (16-bit in RG, or grey), lights = VIIRS night-lights map of the same box (grey; only drawn when the Globe's `night` > 0), reliefKm = lift at 1.0; colB = maskB tint (default paper white); hole = the next finer patch's box: not drawn inside it (inset by its feather), so nested relief layers never fight
+export type Patch = {tex: string; box: [number, number, number, number]; maskA?: string; maskB?: string; height?: string; shade?: string; lights?: string; reliefKm?: number; colB?: [number, number, number]; show?: string; hole?: [number, number, number, number]}; // show = hl key that fades the whole patch in (0..1; unset = always shown); box: lon0, lat0, lon1, lat1; height = elevation map (16-bit in RG, or grey), shade = its baked hillshade (grey, v / 128; drawn when the Globe's `shade` > 0), lights = VIIRS night-lights map of the same box (grey; only drawn when the Globe's `night` > 0), reliefKm = lift at 1.0; colB = maskB tint (default paper white); hole = the next finer patch's box: not drawn inside it (inset by its feather), so nested relief layers never fight
 const FEATHER = 0.06; // edge fade of every partial patch, in its own uv
 /** A finer patch's box in this patch's uv (u = lon fraction, v = lat fraction, south 0, as SphereGeometry and flipY map it),
  * inset by the finer patch's feather band, so the two overlap only where the finer one fades in. */
@@ -183,7 +187,7 @@ export type Highlights = Record<string, number>;
 
 /** stacked: the scene nests relief layers with holes (dive stacks); only then do heighted layers take a polygon offset, so older
  * relief stories draw exactly as before. */
-const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number; hl: Highlights; dim: number; fillK: number; stacked: boolean; night: number}> = ({patch, tex, order, hl, dim, fillK, stacked, night}) => {
+const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number; hl: Highlights; dim: number; fillK: number; stacked: boolean; night: number; shade: number}> = ({patch, tex, order, hl, dim, fillK, stacked, night, shade}) => {
   const [lon0, lat0, lon1, lat1] = patch.box;
   const full = lon1 - lon0 >= 360;
   const solid = full || !!patch.height; // relief patches need their own depth so ridges hide valleys
@@ -224,6 +228,9 @@ const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number
           hasL: {value: patch.lights ? 1 : 0},
           boxM: {value: new Vector2((lon1 - lon0) * 111320 * Math.cos(((lat0 + lat1) / 2) * DEG), (lat1 - lat0) * 110574)},
           night: {value: 0},
+          shadeMap: {value: patch.shade ? tex[patch.shade] : null},
+          hasS: {value: patch.shade ? 1 : 0},
+          shade: {value: 0},
         },
       }),
     [full, solid, patch, tex, order, stacked],
@@ -234,6 +241,7 @@ const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number
   mat.uniforms.fillK.value = fillK;
   mat.uniforms.show.value = patch.show ? hl[patch.show] ?? 0 : 1;
   mat.uniforms.night.value = night;
+  mat.uniforms.shade.value = shade;
   return <mesh geometry={geo} material={mat} renderOrder={order} />;
 };
 
@@ -243,7 +251,7 @@ const Rig: React.FC<{pose: CamPose}> = ({pose}) => {
   return null;
 };
 
-const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: number; fillK: number; night: number}> = ({patches, pose, hl, dim, fillK, night}) => {
+const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: number; fillK: number; night: number; shade: number}> = ({patches, pose, hl, dim, fillK, night, shade}) => {
   // GPU out of memory (big dive stacks x parallel render tabs) drops the WebGL context and the map renders blank white;
   // fail the render loudly instead (seen 1 Nov 2026 on a relief dive at --concurrency=3)
   const gl = useThree((s) => s.gl);
@@ -255,7 +263,9 @@ const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: num
     return () => c.removeEventListener('webglcontextlost', on);
   }, [gl]);
   if (lost) throw new Error('RADAR globe: WebGL context lost (GPU memory); render again with a lower --concurrency');
-  const names = useMemo(() => [...new Set(patches.flatMap((p) => [p.tex, p.maskA, p.maskB, p.height, p.lights].filter(Boolean) as string[]))], [patches]);
+  // shade maps load only when drawn, so a dive.json that lists them still renders where its _s.png files were never built
+  const drawn = useMemo<Patch[]>(() => (shade > 0 ? patches : patches.map(({shade: _, ...p}) => p)), [patches, shade]);
+  const names = useMemo(() => [...new Set(drawn.flatMap((p) => [p.tex, p.maskA, p.maskB, p.height, p.shade, p.lights].filter(Boolean) as string[]))], [drawn]);
   const loaded = useLoader(TextureLoader, names.map((n) => staticFile(`radar/${n}`)));
   const tex = useMemo(() => {
     const out: Record<string, Texture> = {};
@@ -265,12 +275,12 @@ const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: num
     });
     return out;
   }, [names, loaded]);
-  const stacked = patches.some((p) => p.hole);
+  const stacked = drawn.some((p) => p.hole);
   return (
     <>
       <Rig pose={pose} />
-      {patches.map((p, i) => (
-        <Slice key={p.tex} patch={p} tex={tex} order={i} hl={hl} dim={dim} fillK={fillK} stacked={stacked} night={night} />
+      {drawn.map((p, i) => (
+        <Slice key={p.tex} patch={p} tex={tex} order={i} hl={hl} dim={dim} fillK={fillK} stacked={stacked} night={night} shade={shade} />
       ))}
     </>
   );
@@ -280,14 +290,17 @@ const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: num
 /** fillAlt: altitude band (km) over which the fill grows from a tint to full; big countries need a higher band. */
 /** children: extra three.js objects in the same scene (real 3D data that the relief can hide), drawn after the patches.
  * night: 0..1, the map turns to night and each patch's `lights` map glows warm on it (events that really happened at night);
- * 0 (default) is bit-identical to the day look. */
-export const Globe: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim?: number; night?: number; fillAlt?: [number, number]; children?: React.ReactNode}> = ({patches, pose, hl, dim = 1, night = 0, fillAlt = [450, 1800], children}) => {
+ * 0 (default) is bit-identical to the day look.
+ * shade: 0..1, strength of each patch's baked hillshade (`shade` maps from tools/state_tex.py), so relief reads as 3D; 0 (default)
+ * is bit-identical to before. Set without any shade map, it throws (run tools/state_tex.py shade <slug>). */
+export const Globe: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim?: number; night?: number; shade?: number; fillAlt?: [number, number]; children?: React.ReactNode}> = ({patches, pose, hl, dim = 1, night = 0, shade = 0, fillAlt = [450, 1800], children}) => {
+  if (shade > 0 && !patches.some((p) => p.shade)) throw new Error('Globe shade: no patch has a shade map; run /usr/bin/python3 tools/state_tex.py shade <slug>');
   // Close in, the lit region fills the whole frame: thin the fill to a tint and let the outline carry it.
   const fillK = 0.22 + 0.78 * Math.min(1, Math.max(0, (pose.alt - fillAlt[0]) / (fillAlt[1] - fillAlt[0])));
   return (
   <ThreeCanvas width={W} height={H} linear flat gl={{antialias: true}} style={{position: 'absolute', inset: 0}}>
     <color attach="background" args={['#050505']} />
-    <Scene patches={patches} pose={pose} hl={hl} dim={dim} fillK={fillK} night={night} />
+    <Scene patches={patches} pose={pose} hl={hl} dim={dim} fillK={fillK} night={night} shade={shade} />
     {children}
   </ThreeCanvas>
   );
