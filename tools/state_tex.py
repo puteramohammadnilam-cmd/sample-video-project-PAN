@@ -35,6 +35,10 @@ dive:  nested, progressively sharper textures from that state view down to a 2.4
        come from the decoded heights, Gaussian-smoothed at SHADE_SMOOTH_M ground metres (the DEM is ~38 m: finer levels only
        interpolate it, unsmoothed they facet). A separate PNG, not a shader slope: the 16-bit height PNG is packed in two
        bytes, and GPU mipmaps round each byte, so its far mips are garbage; an 8-bit shade map mips cleanly.
+       Ridge/valley term (Fable review, 13 Dec 2026): per RIDGE_M scale s, k *= 1 + RIDGE_K tanh((h - mean_s) / RIDGE_DH),
+       mean_s the Gaussian local mean at sigma s: ridges lift, valleys sink, whatever the sun. mean_s is blurred once, on
+       the coarsest level whose texel is <= s/2, and resampled into the finer ones, so nested levels agree at their hand-
+       over and no patch edge fakes a valley; a level too coarse to resolve s skips it. Flat ground stays exactly 1.0.
 
 usage (from the project root, no -I: numpy/PIL live in the user site):
   /usr/bin/python3 tools/state_tex.py state <shapeName|all>
@@ -67,6 +71,7 @@ SMOOTH_SIGMA, GROUND_W = 0.8, 96           # height smoothing (px, float heights
 SUN_AZ, SUN_ALT = 60, 50                   # hillshade light: ENE, as the sun baked into the Esri photos (measured 13 Dec 2026 on
                                            # Sabah, Perak, Pahang, Sarawak dives: best fit 30-90 deg; the map convention NW fought it)
 SHADE_SMOOTH_M = 30                        # hillshade slope smoothing, Gaussian sigma in ground metres
+RIDGE_M, RIDGE_K, RIDGE_DH = (400, 2000), 0.25, 60  # ridge/valley term: local-mean scales (m), strength, height step (m)
 EQ_M = 156543.03                           # metres per z0 pixel at the equator
 
 STATES = ['Selangor', 'Johor', 'Kuala Lumpur', 'Malacca', 'Negeri Sembilan', 'Sabah', 'Sarawak', 'Kelantan', 'Putrajaya',
@@ -212,26 +217,71 @@ def height_png(z, box, tex_w, max_m, out):
     return h.shape[1], h.shape[0]
 
 
-def shade_png(h_rel, box, max_m, out_rel):
-    """Hillshade PNG of a height PNG (see the module docstring), both paths relative to PUBLIC."""
-    a = np.asarray(Image.open(os.path.join(PUBLIC, h_rel)).convert('RGB'), dtype=np.float64)
-    h = (a[..., 0] * 256 + a[..., 1]) / 65535 * max_m
-    dx, dy = box_width_m(box) / h.shape[1], (box[3] - box[1]) * M_LAT / h.shape[0]
-    d_row, d_col = np.gradient(smooth(h, max(1.0, SHADE_SMOOTH_M / min(dx, dy))), dy, dx)
+def decode_height(h_rel, max_m):
+    """Metres from a packed height PNG (relative to PUBLIC). A state level's PNG is shared and rebuilt per max_m (state_height):
+    decoding it at another dive's max_m would put the shared ridge means on the wrong scale, so that fails."""
+    img = Image.open(os.path.join(PUBLIC, h_rel))
+    if img.text.get('max_m', str(max_m)) != str(max_m):
+        sys.exit(f"{h_rel}: built for max_m {img.text['max_m']}, this dive uses {max_m}; rebuild the dive")
+    a = np.asarray(img.convert('RGB'), dtype=np.float64)
+    return (a[..., 0] * 256 + a[..., 1]) / 65535 * max_m
+
+
+def texel_m(box, shape):
+    """Ground metres per texel (east, north) of a box drawn at shape (rows, cols)."""
+    return box_width_m(box) / shape[1], (box[3] - box[1]) * M_LAT / shape[0]
+
+
+def resample(a, src, box, shape):
+    """a (on lon/lat box src, north up) bilinear-resampled onto box at shape (rows, cols); box must lie inside src."""
+    if not (src[0] <= box[0] and src[1] <= box[1] and box[2] <= src[2] and box[3] <= src[3]):
+        sys.exit(f'resample: box {box} is not inside {src}')
+    (rows, cols), (lo0, la0, lo1, la1) = a.shape, src
+    crop = ((box[0] - lo0) / (lo1 - lo0) * cols, (la1 - box[3]) / (la1 - la0) * rows,
+            (box[2] - lo0) / (lo1 - lo0) * cols, (la1 - box[1]) / (la1 - la0) * rows)
+    img = Image.fromarray(a.astype(np.float32)).resize((shape[1], shape[0]), Image.BILINEAR, box=crop)
+    return np.asarray(img, dtype=np.float64)
+
+
+def shade_png(h_rel, box, max_m, out_rel, means=None):
+    """Hillshade PNG of a height PNG (see the module docstring), both paths relative to PUBLIC. means: {scale: local mean on
+    this grid} from shade_patches; None blurs this patch alone (fine for one patch, biased near its edges)."""
+    h = decode_height(h_rel, max_m)
+    dx, dy = texel_m(box, h.shape)
+    if means is None:
+        means = {s: smooth(h, s / min(dx, dy)) for s in RIDGE_M if max(dx, dy) <= s / 2}
+    hs = smooth(h, max(1.0, SHADE_SMOOTH_M / min(dx, dy)))
+    d_row, d_col = np.gradient(hs, dy, dx)
     gx, gy = d_col, -d_row  # east and north slopes (rows run north -> south)
     az, alt = math.radians(SUN_AZ), math.radians(SUN_ALT)
     sx, sy, sz = math.sin(az) * math.cos(alt), math.cos(az) * math.cos(alt), math.sin(alt)
     k = (sz - gx * sx - gy * sy) / np.sqrt(gx * gx + gy * gy + 1) / sz  # light on the surface normal, 1.0 on flat ground
+    for mean in means.values():
+        k *= 1 + RIDGE_K * np.tanh((hs - mean) / RIDGE_DH)
     Image.fromarray(np.rint(np.clip(k, 0, 255 / 128) * 128).astype(np.uint8)).save(os.path.join(PUBLIC, out_rel), compress_level=9)
 
 
-def with_shade(p, max_m):
-    """A dive.json patch plus its 'shade' map, built from its height map (<name>_h.png -> <name>_s.png)."""
-    if not p['height'].endswith('_h.png'):
-        sys.exit(f"{p['height']}: height maps end in _h.png")
-    rel = p['height'][:-len('_h.png')] + '_s.png'
-    shade_png(p['height'], p['box'], max_m, rel)
-    return {**p, 'shade': rel}
+def shade_patches(patches, max_m):
+    """dive.json patches, each relief one plus its 'shade' map (<name>_h.png -> <name>_s.png). Patches run coarse to fine and
+    nest; each ridge scale's local mean comes from the coarsest relief patch that resolves it (module docstring)."""
+    relief = [p for p in patches if 'height' in p]
+    bad = [p['height'] for p in relief if not p['height'].endswith('_h.png')]
+    if bad:
+        sys.exit(f'{bad}: height maps end in _h.png')
+    shapes = [Image.open(os.path.join(PUBLIC, p['height'])).size[::-1] for p in relief]
+    src = {}  # scale -> (index of the source patch, its box, local mean on its grid)
+    for s in RIDGE_M:
+        i = next((i for i, p in enumerate(relief) if max(texel_m(p['box'], shapes[i])) <= s / 2), None)
+        if i is not None:
+            h = decode_height(relief[i]['height'], max_m)
+            src[s] = (i, relief[i]['box'], smooth(h, s / min(texel_m(relief[i]['box'], h.shape))))
+    out = {}
+    for j, p in enumerate(relief):
+        means = {s: resample(m, b, p['box'], shapes[j]) for s, (i, b, m) in src.items() if j >= i}
+        rel = p['height'][:-len('_h.png')] + '_s.png'
+        shade_png(p['height'], p['box'], max_m, rel, means)
+        out[id(p)] = {**p, 'shade': rel}
+    return [out.get(id(p), p) for p in patches]
 
 
 def shade_dive(slug):
@@ -239,7 +289,7 @@ def shade_dive(slug):
     path = os.path.join(FILMS, slug, 'dive.json')
     doc = json.load(open(path))
     max_m = round(doc['reliefKm'] * 1000)
-    write_dive(path, {**doc, 'patches': [with_shade(p, max_m) if 'height' in p else p for p in doc['patches']]})
+    write_dive(path, {**doc, 'patches': shade_patches(doc['patches'], max_m)})
     print(path)
 
 
@@ -357,7 +407,7 @@ def dive(name, lat, lon, slug, night=False):
         prev = r
     out = os.path.join(FILMS, slug, 'dive.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    patches = [with_shade(p, max_m) for p in patches]
+    patches = shade_patches(patches, max_m)
     write_dive(out, {'state': LABEL.get(name, name), 'target': [lat, lon], 'reliefKm': round(max_m / 1000, 2), 'patches': patches, 'ground': ground})
     print(f'\n{out}\nlevel   z   texel m   box km     px   height px   ground at target m')
     print(f'state   {z_state:>2}   {state["texelM"]:>7.1f}   {box_width_m(state["box"]) / 1000:>6.1f}  {round(box_width_m(state["box"]) / state["texelM"]):>5}   {h_size[0]}x{h_size[1]}   {ground_at(ground[0], lat, lon)}')

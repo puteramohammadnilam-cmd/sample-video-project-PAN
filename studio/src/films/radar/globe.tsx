@@ -167,7 +167,11 @@ void main(){
   if (shade > 0.0 && hasS > 0.5) {
     float l0 = dot(c, vec3(0.299, 0.587, 0.114));
     float w = smoothstep(0.03, 0.18, l0) * (1.0 - smoothstep(0.70, 0.95, l0));
-    c *= mix(1.0, texture2D(shadeMap, vUv).r * ${(255 / 128).toFixed(7)}, shade * w);
+    float f = mix(1.0, texture2D(shadeMap, vUv).r * ${(255 / 128).toFixed(7)}, shade * w);
+    // brightening rolls off above luminance 0.8 (Reinhard shoulder, never below the photo), so lit ridges and granite never clip
+    float l1 = l0 * f;
+    if (f > 1.0 && l1 > 0.8) { float x = (l1 - 0.8) / 0.2; f = max(1.0, (0.8 + 0.2 * x / (1.0 + x)) / l0); }
+    c *= f;
   }
   float lum = c.r;
   // Night look (Story.night): grade the map cool and deep, then add the city lights (VIIRS Black Marble) as warm glow. Branch on the
