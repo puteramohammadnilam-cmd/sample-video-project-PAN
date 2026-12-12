@@ -46,6 +46,11 @@ User (1 Nov 2026): "for each state... a perfect visual of the whole state and no
     - It fades by distance relative to the target distance, from 1.1x, with a steep ramp (RATE 6, max 0.6). Peaks keep 0.6 of it. Constants are in `globe.tsx`.
     - A static ±0.5/255 dither comes with it, so H.264 doesn't band. A 60 fps dive clip showed no pop at the level handoff.
     - haze 0 (old films) is pixel-identical.
+  - **Dense mesh (DEFAULT for new RADARs since 13 Dec 2026, user-approved after a Fable review):** set `mesh: DIVE_MESH` ('dense', `states.ts`). Each relief patch gets about 650k vertices in square cells (`DENSE_VERTS` in `globe.tsx`), so ridges and summits follow the height map.
+    - The old mesh was 360 x 300, with 300 rows on the taller N-S side: 135 x 232 m cells on a 24 m height map at dive2.
+    - Against a 3M-vertex reference, the error fell 65-74% at 12-160 km and 19% at 9 km (there the old cells were already 8 x 14 m).
+    - Cost on an M1 with 8 GB at concurrency 2: about 15% slower renders and about +113 MB GPU for a 5-level dive. No context loss, and no pop at level handoffs.
+    - Unset (old films) is pixel-identical.
   - Demo frame-diff showed no flicker spikes during the dive.
 - Built in parallel by agents ([[feedback-parallel-agents]]). Each dive takes about 1 min with cached tiles; terrarium tiles are pre-fetched in parallel by state_tex.py.
 

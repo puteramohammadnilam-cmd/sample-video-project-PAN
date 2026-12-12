@@ -4,7 +4,7 @@
 // checks every sample of the dive and its speed (diveRule). Built on the Kinabalu RADAR: only the map layer differs, and the
 // dive window is stretched (a 238x whole-Sabah dive needs ~4.1 s) with every later beat slid back by the difference.
 import React from 'react';
-import {DIVE_HAZE, DIVE_SHADE, DiveSpec, divePatches, diveRelief, maskHl, stateView} from './states';
+import {DIVE_HAZE, DIVE_MESH, DIVE_SHADE, DiveSpec, divePatches, diveRelief, maskHl, stateView} from './states';
 import {WORLD} from './card';
 import {OverlayProps, Story, makeRadar} from './Radar';
 import {kinabalu} from './stories_kinabalu';
@@ -33,6 +33,7 @@ export const stateDive: Story = {
   relief: diveRelief(DIVE as DiveSpec), // true-scale 3D ground; pins, anchors and the camera target sit on it
   shade: DIVE_SHADE, // hillshade the relief (dive.json shade maps), so the slopes read as 3D
   haze: DIVE_HAZE, // far ground fades on tilted views: depth, and a calmer map behind the header chips
+  mesh: DIVE_MESH, // square-celled relief mesh ~6x denser, so ridges and summits follow the height map
   dur: at(kinabalu.dur!),
   patches: [WORLD, ...PATCHES],
   hl: maskHl(PATCHES, (t) => sabahLit(back(t))),

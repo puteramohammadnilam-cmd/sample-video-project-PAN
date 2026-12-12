@@ -42,6 +42,9 @@ export const DIVE_SHADE = 0.6;
 /** Aerial-perspective haze for dives (Story `haze`; DEFAULT for new RADARs since 13 Dec 2026, user-approved after the Fable
  * review): far ground on tilted views fades to warm dark grey, the target stays crisp, the top-down open is unchanged. */
 export const DIVE_HAZE = 1.0;
+/** Relief mesh for dives (Story `mesh`; DEFAULT for new RADARs since 13 Dec 2026, user-approved): square cells, ~650k vertices a
+ * relief patch, so ridges follow the height map (old 360 x 300: 135 x 232 m cells on a 24 m height map at dive2). */
+export const DIVE_MESH = 'dense' as const;
 
 /** The camera target follows the coarsest grid with cells this small (km), so it glides over ridges. */
 const LIFT_CELL_KM = 2.5;
