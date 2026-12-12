@@ -43,4 +43,4 @@ metadata:
 - Fast stills without the full Root: single-composition entry (`src/index.cipv2.tsx`) and a bundle kept in the scratchpad (delete it after, 1.4 GB); `tools/stills.mjs` rebundles all of public each run.
 - SendUserFile to phone viewers stops at 30 MB: make a smaller copy of long side-by-side clips.
 
-Related: [[feedback-3d-physics]], [[paksi-motion-grammar]], [[feedback-design-placement]], [[feedback-push-creative-each-film]], [[paksi-blender]], [[paksi-skills]].
+Related: [[paksi-smooth-3d]], [[feedback-3d-physics]], [[paksi-motion-grammar]], [[feedback-design-placement]], [[feedback-push-creative-each-film]], [[paksi-blender]], [[paksi-skills]].

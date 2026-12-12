@@ -1,17 +1,19 @@
-import React, {useMemo} from 'react';
+import React, {useContext, useMemo} from 'react';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import {Fog} from 'three';
 import {CamPose, Rig, V3, projector} from '../../components/three/Stage';
 import {Body, assertPhysics} from '../../components/three/physics';
+import {Smooth3D} from '../../components/three/Smooth3D';
+import {Shutter} from '../../components/three/Shutter';
 import {Ink, InkLines} from '../inkline/Ink';
 import {Figure, POINT, Pose, SIT, STAND, fitStride, mixPose, walkBy} from '../inkline/Figure';
-import {box, merge, wheel} from '../inkline/kit/geo';
+import {ROUND_SEG, box, merge, wheel} from '../inkline/kit/geo';
 import {Crate, SERVERS} from '../radar/cip/Cip3D';
 import {BRAND, C} from '../../lib/theme';
 import {useBeat} from '../../lib/timeline';
 import {ARRIVE, CAMERA, LEAVE, prog} from '../../lib/motion';
-import {Box, LabelSample, TakeKey, assertCamera, assertLabels, poseAt, takeStamp} from '../../components/three/takeRules';
+import {Box, LabelSample, PathMode, TakeKey, assertCamera, assertLabels, poseAt, takeStamp} from '../../components/three/takeRules';
 import {Ask, Chip, GroundWord, IllustrationTag, Kind, Px, Tag, Tally, tagBox, tagHeight} from './GateLabels';
 import {BOOM_LEN, FAINT, FORKLIFT, FORK_WHEELS, GANTRY, HALL_WALL, HERO, HERO_CARD, CARD_X, Halo, PAPER, PLATE_Y, Painted, Pool, RACK, RackRowGeo, SERVER, STRUCT, WHEELS, WHEEL_R, boomGeo, boothGeo, forkliftGeo, gantryGeo, hallGeo, lorryGeo, rackRowGeo, serverGeo, useInkFonts} from '../inkline/kit/SetKit';
 
@@ -204,7 +206,7 @@ const RackRow: React.FC<{row: RowSet; at?: V3; k: number; lit?: number}> = ({row
       <Pool pos={[0, 0.065 - at[1], 1.05]} size={[row.w + 1.3, 1.5]} color={AMBER} opacity={0.3 * on * lit} light />
       {k < 0.97 ? <Ink geo={row.geo.body} tone={tone / on} edges={false} outline={HERO.outline} opacity={on} /> : null}
       {k < 1 ? <InkLines segs={row.geo.segs} width={HERO.width} opacity={on} /> : null}
-      {k < 1 ? <InkLines segs={row.geo.detail} width={0.9} opacity={0.7 * on} color={STRUCT.color} /> : null}
+      {k < 1 ? <InkLines segs={row.geo.detail} width={0.9} opacity={0.7 * on} color={STRUCT.color} spacing={0.3} /> : null}
       {k > 0 ? <InkLines segs={row.geo.segs} width={1.8} opacity={0.9 * k} dash={0.14} /> : null}
       {on * lit > 0 ? (
         <mesh geometry={row.geo.leds}>
@@ -297,17 +299,18 @@ const FogRig2: React.FC<{pose: CamPose}> = ({pose}) => {
   return null;
 };
 
-const setGeo = () => ({
+/** seg: facets of the wheels (Smooth3D.round passes ROUND_SEG). */
+const setGeo = (seg = 20) => ({
   ...groundGeo(),
   gantry: gantryGeo(),
   boom: boomGeo(),
   booth: boothGeo(),
   hall: hallGeo(HALL),
-  lorry: lorryGeo(),
+  lorry: lorryGeo(seg),
   rows: ROW_Z.map((z, i) => rowOf(i === 0 ? RACK_X.slice(1) : RACK_X, z)), // the front row's first slot is filled by the forklift
   slot: rowOf([RACK_X[0]], ROW_Z[0]),
-  fork: forkliftGeo(),
-  dolly: merge([box(3.4, 0.12, 1.4, 0.28), ...[-1.3, 1.3].flatMap((x) => [-0.5, 0.5].map((z) => wheel(0.14, 0.1).translate(x, 0.14, z)))]),
+  fork: forkliftGeo(seg),
+  dolly: merge([box(3.4, 0.12, 1.4, 0.28), ...[-1.3, 1.3].flatMap((x) => [-0.5, 0.5].map((z) => wheel(0.14, 0.1, seg).translate(x, 0.14, z)))]),
 });
 type SetGeo = ReturnType<typeof setGeo>;
 const FLAT: V3 = [-Math.PI / 2, 0, 0];
@@ -318,7 +321,7 @@ const Ground: React.FC<{g: SetGeo; T: number}> = ({g, T}) => (
     <Ink geo={g.apron} tone={0.13} edges={false} />
     <Ink geo={g.laneIn} tone={0.27} edges={false} />
     <Ink geo={g.laneOut} tone={0.27} edges={false} />
-    <InkLines segs={g.grid} width={1} opacity={0.1} />
+    <InkLines segs={g.grid} width={1} opacity={0.1} spacing={4} />
     <InkLines segs={g.edges} width={1.6} opacity={0.55} color={STRUCT.color} />
     <mesh position={[0, 0.016, 1]} rotation={FLAT}>
       <planeGeometry args={[0.42, 60]} />
@@ -401,7 +404,7 @@ const CrateSet: React.FC<{g: SetGeo; srv: Srv}> = ({g, srv}) => (
 const HallSet: React.FC<{g: SetGeo; rows: number[]; ready: boolean; apron: number; slot: {at: V3; lit: number}}> = ({g, rows, ready, apron, slot}) => (
   <>
     <Ink geo={g.hall.floor} tone={0.3} edges={false} />
-    <InkLines segs={g.hall.tiles} width={0.8} opacity={0.13} />
+    <InkLines segs={g.hall.tiles} width={0.8} opacity={0.13} spacing={1.2} />
     <Ink geo={g.hall.walls} {...STRUCT} outline={2.2} />
     <InkLines segs={g.hall.ribs} width={0.8} opacity={0.3} color={STRUCT.color} />
     <InkLines segs={g.hall.rim} width={2.6} opacity={0.95} />
@@ -420,7 +423,8 @@ export type GateState = {pose: CamPose; T: number; T9: number; L8: number; rows:
 
 const Scene: React.FC<GateState> = ({pose, T, T9, L8, rows, arrow, srv, apron}) => {
   const ready = useInkFonts();
-  const g = useMemo(setGeo, []);
+  const round = Boolean(useContext(Smooth3D).round);
+  const g = useMemo(() => setGeo(round ? ROUND_SEG : 20), [round]);
   return (
     <>
       <Rig pose={pose} />
@@ -524,9 +528,9 @@ const chipsAt = (T: number, L: Lines): {id: string; box: Box; k: number}[] => {
 const SHOWN = 0.5; // a label counts once it is half faded in
 /** What the label rule looks at, at story second T. */
 const labelSample =
-  (L: Lines, keys: TKey[]) =>
+  (L: Lines, keys: TKey[], path: PathMode) =>
   (T: number): LabelSample => {
-    const pt = projector(poseAt(T, keys), 1080, CANVAS_H, CANVAS_TOP);
+    const pt = projector(poseAt(T, keys, path), 1080, CANVAS_H, CANVAS_TOP);
     return {
       tags: labelsAt(T, L, pt)
         .filter((l) => !l.at.behind && l.k * edgeOf(l.at) > SHOWN)
@@ -538,6 +542,8 @@ const labelSample =
 
 export const GateStage: React.FC = () => {
   const {frame, fps, at, end} = useBeat();
+  const q = useContext(Smooth3D); // opt-in smooth-3d pass; empty for the posted film
+  const path: PathMode = q.path ? 'smooth' : 'sine';
   const base = at('C06');
   const rel = (id: string) => (at(id) - base) / fps;
   const T = (frame - base) / fps;
@@ -547,11 +553,11 @@ export const GateStage: React.FC = () => {
   const k = prog(T, 0, 0.35) * (1 - prog(T, E - 0.4, E)); // in behind the chapter wipe, fully gone before C12 starts (one scene at a time)
   const moving = [lorryBody('lorry 1', lorry1X), lorryBody('lorry 2', (t) => lorry2X(t, T9)), forkBody, officerBody(L8)];
   assertPhysics('cipfokus v2 dua pintu', [...STATIC, ...moving], [-0.5, E + 0.5], {contacts: [...staticPairs, ['forklift', 'hall']]}); // the forklift drives in through the hall's open front
-  assertCamera('cipfokus v2 dua pintu', keys, [...STATIC, ...moving], [-0.5, E]);
-  assertLabels('cipfokus v2 dua pintu', takeStamp(keys), [0, E], labelSample(L, keys));
+  assertCamera('cipfokus v2 dua pintu', keys, [...STATIC, ...moving], [-0.5, E], path);
+  assertLabels('cipfokus v2 dua pintu', `${takeStamp(keys)}|${path}`, [0, E], labelSample(L, keys, path));
   if (k <= 0) return null;
 
-  const pose = poseAt(T, keys);
+  const pose = poseAt(T, keys, path);
   const P = projector(pose, 1080, CANVAS_H, CANVAS_TOP);
   const pt = (p: V3): Px => P(p);
   const life = lifeOf(T);
@@ -563,7 +569,10 @@ export const GateStage: React.FC = () => {
   return (
     <div style={{position: 'absolute', inset: 0, opacity: k}}>
       <ThreeCanvas width={1080} height={CANVAS_H} dpr={2} camera={{near: 0.2, far: 400}} style={{position: 'absolute', left: 0, top: CANVAS_TOP, maskImage: FADE, WebkitMaskImage: FADE}}>
-        <Scene pose={pose} T={T} T9={T9} L8={L8} rows={rows} arrow={arrow} srv={srv} apron={1 - prog(T, L.L10, L.L10 + 1.2)} />
+        <Smooth3D.Provider value={q}>
+          <Scene pose={pose} T={T} T9={T9} L8={L8} rows={rows} arrow={arrow} srv={srv} apron={1 - prog(T, L.L10, L.L10 + 1.2)} />
+          {q.shutter ? <Shutter poseAt={(dt) => poseAt(T + dt, keys, path)} fps={fps} samples={q.shutter} /> : null}
+        </Smooth3D.Provider>
       </ThreeCanvas>
       <GroundWord at={pt([-3.4, 0, 5.9])} k={life(0.5, 3.6)} text="LUAR NEGARA" />
       <GroundWord at={pt([3.4, 0, 5.9])} k={life(0.5, 3.6)} text="MALAYSIA" seal="emblem_malaysia_bulan_bintang_pd.svg" />

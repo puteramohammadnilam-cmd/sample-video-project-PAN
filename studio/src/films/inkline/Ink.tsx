@@ -1,8 +1,9 @@
-import React, {useMemo, useRef} from 'react';
+import React, {useContext, useMemo, useRef} from 'react';
 import {useThree} from '@react-three/fiber';
 import {BackSide, BufferGeometry, EdgesGeometry, Fog, InterleavedBufferAttribute, ShaderMaterial, UniformsLib, UniformsUtils, Vector2, Vector3} from 'three';
 import {mergeVertices} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {CamPose} from '../../components/three/Stage';
+import {LINE_FLOOR, Smooth3D} from '../../components/three/Smooth3D';
 import {LineSegments2} from 'three/examples/jsm/lines/LineSegments2.js';
 import {LineSegmentsGeometry} from 'three/examples/jsm/lines/LineSegmentsGeometry.js';
 import {LineMaterial} from 'three/examples/jsm/lines/LineMaterial.js';
@@ -25,21 +26,39 @@ export const edgesOf = (geo: BufferGeometry, angle = 20): Float32Array => {
   return new Float32Array(segs.flat());
 };
 
-type LineProps = {segs: Float32Array; color?: string; width?: number; opacity?: number; draw?: number; fog?: boolean; dash?: number};
+type LineProps = {segs: Float32Array; color?: string; width?: number; opacity?: number; draw?: number; fog?: boolean; dash?: number; spacing?: number};
 
-/** Fat line segments (CSS pixel width) with a draw-on (0..1 of the segments, in sorted order). */
-export const InkLines: React.FC<LineProps> = ({segs, color = C.ink, width = 3, opacity = 1, draw = 1, fog = true, dash = 0}) => {
+// Smooth3D.density: fade a repeated line set where its lines would sit closer than DENSE_PX on screen (per fragment, by depth).
+const DENSE_PX: [number, number] = [3, 7];
+const DENSE_MIN = 0.3; // a dense net keeps a faint sheet of tone, so the wide shot still shows it is there
+const densify = (m: LineMaterial, spacing: number) => {
+  m.uniforms.uSpacing = {value: spacing};
+  m.vertexShader = `uniform float uSpacing;\nvarying float vDense;\n${m.vertexShader.replace(
+    '#include <fog_vertex>',
+    `#include <fog_vertex>
+    vDense = mix(${DENSE_MIN.toFixed(2)}, 1.0, smoothstep(${DENSE_PX[0].toFixed(1)}, ${DENSE_PX[1].toFixed(1)}, uSpacing * projectionMatrix[1][1] * 0.5 * resolution.y / max(-mvPosition.z, 1e-3)));`,
+  )}`;
+  m.fragmentShader = `varying float vDense;\n${m.fragmentShader.replace('vec4 diffuseColor = vec4( diffuse, alpha );', 'vec4 diffuseColor = vec4( diffuse, alpha * vDense );').replace('gl_FragColor = vec4( diffuseColor.rgb, alpha );', 'gl_FragColor = vec4( diffuseColor.rgb, alpha * vDense );')}`;
+};
+
+/** Fat line segments (CSS pixel width) with a draw-on (0..1 of the segments, in sorted order).
+ * `spacing` (metres between the repeated lines of a net, grid or rack detail) lets Smooth3D.density fade them before they moire. */
+export const InkLines: React.FC<LineProps> = ({segs, color = C.ink, width = 3, opacity = 1, draw = 1, fog = true, dash = 0, spacing = 0}) => {
   const size = useThree((s) => s.size);
+  const q = useContext(Smooth3D);
+  const dense = Boolean(q.density) && spacing > 0;
   const last = useRef<Float32Array | null>(null);
   const line = useMemo(() => {
     const g = new LineSegmentsGeometry();
     g.setPositions(new Float32Array(segs)); // copy: setPositions keeps the array we pass
-    const l = new LineSegments2(g, new LineMaterial({worldUnits: false}));
+    const mat = new LineMaterial({worldUnits: false});
+    if (dense) densify(mat, spacing);
+    const l = new LineSegments2(g, mat);
     l.material.fog = fog; // false for far backdrops (the sun) that must not fade
     l.frustumCulled = false;
     return l;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [segs.length]);
+  }, [segs.length, dense]);
   // Mutate during render (like Rig in components/three/Stage) so the frame Remotion captures is always current.
   if (last.current !== segs) {
     const buf = (line.geometry.attributes.instanceStart as InterleavedBufferAttribute).data;
@@ -50,10 +69,14 @@ export const InkLines: React.FC<LineProps> = ({segs, color = C.ink, width = 3, o
   }
   line.geometry.instanceCount = Math.ceil(Math.max(0, Math.min(1, draw)) * (segs.length / 6));
   const m = line.material;
+  // Smooth3D.stable: a line thinner than the floor is drawn at the floor with the same amount of ink (no sub-pixel crawl)
+  const w = q.stable ? Math.max(width, LINE_FLOOR) : width;
+  const o = w === width ? opacity : opacity * (width / w);
+  if (dense) m.uniforms.uSpacing.value = spacing;
   m.color.set(color);
-  m.linewidth = width;
-  m.opacity = opacity;
-  m.transparent = opacity < 1;
+  m.linewidth = w;
+  m.opacity = o;
+  m.transparent = o < 1 || dense;
   m.toneMapped = false;
   m.resolution.set(size.width, size.height);
   if (m.dashed !== dash > 0) m.dashed = dash > 0; // dashed = alleged or unconfirmed (investigation grammar)
@@ -103,7 +126,12 @@ float noise(vec3 x) {
 }
 void main() {
   float lit = clamp(dot(normalize(vN), uLight), 0.0, 1.0);
+  #ifdef TONE_AA
+  float y = lit * 4.0 + 0.5; // Smooth3D.stable: the four steps get a one-pixel ramp, so a curved surface's bands don't stair-step
+  float level = (floor(y) + smoothstep(1.0 - fwidth(y), 1.0, fract(y))) / 4.0;
+  #else
   float level = floor(lit * 4.0 + 0.5) / 4.0;
+  #endif
   vec3 q = vW * 7.0;
   float tooth = mix(noise(q), 0.5, smoothstep(0.35, 0.9, length(fwidth(q)))); // fine tooth fades before it can alias
   float tex = 0.7 + 0.45 * noise(vW * 1.2) + 0.3 * (tooth - 0.5);
@@ -137,8 +165,9 @@ void main() {
   #include <fog_fragment>
 }`;
 
-const toneMaterial = () =>
+const toneMaterial = (aa = false) =>
   new ShaderMaterial({
+    defines: aa ? {TONE_AA: ''} : {},
     uniforms: UniformsUtils.merge([UniformsLib.fog, {uBg: {value: rgb(C.bg)}, uInk: {value: rgb(C.ink)}, uLight: {value: LIGHT}, uTone: {value: 0.2}}]),
     vertexShader: VERT,
     fragmentShader: FRAG,
@@ -186,7 +215,8 @@ type MeshProps = Omit<LineProps, 'segs'> & {
 export const Ink: React.FC<MeshProps> = ({geo, pos = [0, 0, 0], rot = [0, 0, 0], scale = 1, angle, edges = true, tone = 0.5, outline = 0, segs: given, ...line}) => {
   const size = useThree((s) => s.size);
   const segs = useMemo(() => given ?? (edges ? edgesOf(geo, angle) : new Float32Array(6)), [geo, angle, given, edges]);
-  const mat = useMemo(toneMaterial, []);
+  const stable = Boolean(useContext(Smooth3D).stable);
+  const mat = useMemo(() => toneMaterial(stable), [stable]);
   const out = useMemo(() => (outline > 0 ? outlineMaterial() : null), [outline > 0]); // eslint-disable-line react-hooks/exhaustive-deps
   const shown = (line.opacity ?? 1) * Math.min(1, Math.max(0, (line.draw ?? 1) * 1.5 - 0.5));
   const ink = rgb(line.color ?? C.ink);

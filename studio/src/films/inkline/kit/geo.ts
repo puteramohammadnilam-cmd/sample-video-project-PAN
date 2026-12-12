@@ -10,8 +10,10 @@ export type P2 = [number, number];
 export const box = (w: number, h: number, d: number, y0 = 0, x = 0, z = 0) => new BoxGeometry(w, h, d).translate(x, h / 2 + y0, z);
 /** Upright cylinder, base at y0. */
 export const cyl = (r: number, h: number, y0 = 0, x = 0, z = 0, seg = 18, rTop = r) => new CylinderGeometry(rTop, r, h, seg).translate(x, h / 2 + y0, z);
-/** Wheel lying across the vehicle (axis along z). */
-export const wheel = (r: number, w: number) => new CylinderGeometry(r, r, w, 20).rotateX(Math.PI / 2);
+/** Wheel lying across the vehicle (axis along z). `seg` 20 is the kit default; Smooth3D.round scenes pass ROUND_SEG. */
+export const wheel = (r: number, w: number, seg = 20) => new CylinderGeometry(r, r, w, seg).rotateX(Math.PI / 2);
+/** Facets for round parts that come close to the camera (tyres, hubs) in Smooth3D.round scenes: a 20-gon tyre showed its corners. */
+export const ROUND_SEG = 48;
 /** Side profile in the XY plane (x along the length, y up) extruded across z, centred. */
 export const profile = (pts: P2[], depth: number) => new ExtrudeGeometry(new Shape(pts.map(([x, y]) => ({x, y}) as never)), {depth, bevelEnabled: false, curveSegments: 12}).translate(0, 0, -depth / 2);
 /** Gable roof running along x: span across z, ridge height h, base at y0. */

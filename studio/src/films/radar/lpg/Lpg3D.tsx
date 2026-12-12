@@ -1,11 +1,15 @@
-import React, {useMemo} from 'react';
+import React, {useContext, useMemo} from 'react';
 import {ThreeCanvas} from '@remotion/three';
 import {BufferAttribute, BufferGeometry} from 'three';
 import {CamPose, Rig, V3, projector} from '../../../components/three/Stage';
+import {PathMode, smoothPose} from '../../../components/three/takeRules';
+import {Shutter} from '../../../components/three/Shutter';
+import {Smooth3D} from '../../../components/three/Smooth3D';
 import {FogRig, Ink, InkLines} from '../../inkline/Ink';
 import {Lorry} from '../../inkline/kit/Vehicles';
 import {box, cyl, merge, plan} from '../../inkline/kit/geo';
 import {AMBER} from '../ui';
+import {FPS} from '../../../lib/theme';
 
 // Ink-line 3D of the LPG decanting store in an oil palm estate at Sungai Pelek, Sepang (RADAR 27 Okt 2026).
 // From Sinar Harian, whose reporter joined the raid: a store hidden in the estate, covered only by black netting, about
@@ -142,9 +146,9 @@ const Store: React.FC<{hero?: boolean}> = ({hero}) => {
   return (
     <>
       <Ink geo={g.walls} tone={0.45} outline={hero ? 3.2 : 1.6} width={hero ? 1.8 : 1.2} />
-      <InkLines segs={g.ribs} width={0.8} opacity={0.45} />
+      <InkLines segs={g.ribs} width={0.8} opacity={0.45} spacing={0.22} />
       <Ink geo={g.posts} tone={0.4} outline={hero ? 2 : 1.2} width={1} />
-      <InkLines segs={g.net} width={1.1} opacity={hero ? 0.8 : 0.55} color={NET} />
+      <InkLines segs={g.net} width={1.1} opacity={hero ? 0.8 : 0.55} color={NET} spacing={0.25} />
       <InkLines segs={g.rim} width={hero ? 2.8 : 1.8} opacity={hero ? 1 : 0.8} color={hero ? undefined : NET} />
     </>
   );
@@ -170,7 +174,7 @@ const Stock: React.FC<{lit: number}> = ({lit}) => {
   const litGeo = useMemo<BufferGeometry | null>(() => (n > 0 ? merge(STOCK.slice(0, n).map((c) => (c.big ? big(c.x, c.z) : small(c.x, c.z)))) : null), [n]);
   return (
     <>
-      <Ink geo={all} tone={0.5} outline={1.1} width={0.8} angle={30} />
+      <Ink geo={all} tone={0.5} outline={1.1} width={0.8} angle={30} spacing={0.42} />
       {litGeo ? <Ink geo={litGeo} tone={0.9} outline={1.6} width={1} angle={30} color={AMBER} /> : null}
     </>
   );
@@ -245,11 +249,18 @@ const Scene: React.FC<LpgState> = ({pose, measure, k, flow, lit, lorry, hero}) =
 export type LpgBox = {top: number; h: number};
 const BOX: LpgBox = {top: CANVAS_TOP, h: CANVAS_H};
 
-export const LpgCanvas: React.FC<LpgState & {box?: LpgBox}> = ({box = BOX, ...s}) => (
-  <ThreeCanvas width={1080} height={box.h} dpr={2} camera={{near: 0.2, far: 800}} style={{position: 'absolute', left: 0, top: box.top, maskImage: FADE, WebkitMaskImage: FADE}}>
-    <Scene {...s} />
-  </ThreeCanvas>
-);
+/** Smooth3D context (opt-in): `shutter` needs `poseAt`, the camera pose dt seconds from this frame (lpgPose(t + dt, keys, path)). */
+export const LpgCanvas: React.FC<LpgState & {box?: LpgBox; poseAt?: (dt: number) => CamPose}> = ({box = BOX, poseAt, ...s}) => {
+  const q = useContext(Smooth3D);
+  return (
+    <ThreeCanvas width={1080} height={box.h} dpr={2} camera={{near: 0.2, far: 800}} style={{position: 'absolute', left: 0, top: box.top, maskImage: FADE, WebkitMaskImage: FADE}}>
+      <Smooth3D.Provider value={q}>
+        <Scene {...s} />
+        {q.shutter && poseAt ? <Shutter poseAt={poseAt} fps={FPS} samples={q.shutter} /> : null}
+      </Smooth3D.Provider>
+    </ThreeCanvas>
+  );
+};
 
 export const lpgProj = (pose: CamPose, box: LpgBox = BOX) => projector(pose, 1080, box.h, box.top);
 
@@ -265,7 +276,9 @@ export const LPG_KEYS: Key[] = [
 ];
 const lerp = (a: V3, b: V3, k: number): V3 => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
 const sine = (k: number) => 0.5 - 0.5 * Math.cos(Math.PI * k);
-export const lpgPose = (t: number, keys: Key[] = LPG_KEYS): CamPose => {
+/** path 'smooth' (opt-in, Smooth3D.path): one continuous move through the keys, distance eased in log space (takeRules). */
+export const lpgPose = (t: number, keys: Key[] = LPG_KEYS, path: PathMode = 'sine'): CamPose => {
+  if (path === 'smooth') return smoothPose(t, keys.map((k) => ({...k, T: k.t})));
   const next = keys.findIndex((k) => k.t > t);
   const i = next < 0 ? keys.length - 1 : Math.max(0, next - 1);
   const a = keys[i];
