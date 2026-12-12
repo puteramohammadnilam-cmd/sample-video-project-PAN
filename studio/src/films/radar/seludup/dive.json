@@ -15,7 +15,8 @@
         4.8485
       ],
       "maskA": "states/selangor_mask.png",
-      "height": "states/selangor_h.png"
+      "height": "states/selangor_h.png",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "seludup/dive1.jpg",
@@ -26,7 +27,8 @@
         3.5426
       ],
       "maskA": "seludup/dive1_mask.png",
-      "height": "seludup/dive1_h.png"
+      "height": "seludup/dive1_h.png",
+      "shade": "seludup/dive1_s.png"
     },
     {
       "tex": "seludup/dive2.jpg",
@@ -37,7 +39,8 @@
         3.2395
       ],
       "maskA": "seludup/dive2_mask.png",
-      "height": "seludup/dive2_h.png"
+      "height": "seludup/dive2_h.png",
+      "shade": "seludup/dive2_s.png"
     },
     {
       "tex": "seludup/dive3.jpg",
@@ -48,7 +51,8 @@
         3.1638
       ],
       "maskA": "seludup/dive3_mask.png",
-      "height": "seludup/dive3_h.png"
+      "height": "seludup/dive3_h.png",
+      "shade": "seludup/dive3_s.png"
     }
   ],
   "ground": [

@@ -15,7 +15,8 @@
         3.0634
       ],
       "maskA": "states/putrajaya_mask.png",
-      "height": "states/putrajaya_h.png"
+      "height": "states/putrajaya_h.png",
+      "shade": "states/putrajaya_s.png"
     },
     {
       "tex": "gkmp/dive1.jpg",
@@ -26,7 +27,8 @@
         2.9728
       ],
       "maskA": "gkmp/dive1_mask.png",
-      "height": "gkmp/dive1_h.png"
+      "height": "gkmp/dive1_h.png",
+      "shade": "gkmp/dive1_s.png"
     }
   ],
   "ground": [

@@ -15,7 +15,8 @@
         7.6718
       ],
       "maskA": "states/kedah_mask.png",
-      "height": "states/kedah_h.png"
+      "height": "states/kedah_h.png",
+      "shade": "states/kedah_s.png"
     },
     {
       "tex": "kabinbkh/dive1.jpg",
@@ -26,7 +27,8 @@
         6.9707
       ],
       "maskA": "kabinbkh/dive1_mask.png",
-      "height": "kabinbkh/dive1_h.png"
+      "height": "kabinbkh/dive1_h.png",
+      "shade": "kabinbkh/dive1_s.png"
     },
     {
       "tex": "kabinbkh/dive2.jpg",
@@ -37,7 +39,8 @@
         6.6217
       ],
       "maskA": "kabinbkh/dive2_mask.png",
-      "height": "kabinbkh/dive2_h.png"
+      "height": "kabinbkh/dive2_h.png",
+      "shade": "kabinbkh/dive2_s.png"
     },
     {
       "tex": "kabinbkh/dive3.jpg",
@@ -48,7 +51,8 @@
         6.5344
       ],
       "maskA": "kabinbkh/dive3_mask.png",
-      "height": "kabinbkh/dive3_h.png"
+      "height": "kabinbkh/dive3_h.png",
+      "shade": "kabinbkh/dive3_s.png"
     }
   ],
   "ground": [

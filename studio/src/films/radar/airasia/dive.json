@@ -15,7 +15,8 @@
         4.8485
       ],
       "maskA": "states/selangor_mask.png",
-      "height": "states/selangor_h.png"
+      "height": "states/selangor_h.png",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "airasia/dive1.jpg",
@@ -26,7 +27,8 @@
         3.1483
       ],
       "maskA": "airasia/dive1_mask.png",
-      "height": "airasia/dive1_h.png"
+      "height": "airasia/dive1_h.png",
+      "shade": "airasia/dive1_s.png"
     },
     {
       "tex": "airasia/dive2.jpg",
@@ -37,7 +39,8 @@
         2.8452
       ],
       "maskA": "airasia/dive2_mask.png",
-      "height": "airasia/dive2_h.png"
+      "height": "airasia/dive2_h.png",
+      "shade": "airasia/dive2_s.png"
     },
     {
       "tex": "airasia/dive3.jpg",
@@ -48,7 +51,8 @@
         2.7694
       ],
       "maskA": "airasia/dive3_mask.png",
-      "height": "airasia/dive3_h.png"
+      "height": "airasia/dive3_h.png",
+      "shade": "airasia/dive3_s.png"
     }
   ],
   "ground": [

@@ -15,7 +15,8 @@
         4.8485
       ],
       "maskA": "states/selangor_mask.png",
-      "height": "states/selangor_h.png"
+      "height": "states/selangor_h.png",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "setiaalam/dive1.jpg",
@@ -26,7 +27,8 @@
         3.4982
       ],
       "maskA": "setiaalam/dive1_mask.png",
-      "height": "setiaalam/dive1_h.png"
+      "height": "setiaalam/dive1_h.png",
+      "shade": "setiaalam/dive1_s.png"
     },
     {
       "tex": "setiaalam/dive2.jpg",
@@ -37,7 +39,8 @@
         3.1951
       ],
       "maskA": "setiaalam/dive2_mask.png",
-      "height": "setiaalam/dive2_h.png"
+      "height": "setiaalam/dive2_h.png",
+      "shade": "setiaalam/dive2_s.png"
     },
     {
       "tex": "setiaalam/dive3.jpg",
@@ -48,7 +51,8 @@
         3.1194
       ],
       "maskA": "setiaalam/dive3_mask.png",
-      "height": "setiaalam/dive3_h.png"
+      "height": "setiaalam/dive3_h.png",
+      "shade": "setiaalam/dive3_s.png"
     }
   ],
   "ground": [

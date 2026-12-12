@@ -15,7 +15,8 @@
         8.1612
       ],
       "maskA": "states/sarawak_mask.png",
-      "height": "states/sarawak_h.png"
+      "height": "states/sarawak_h.png",
+      "shade": "states/sarawak_s.png"
     },
     {
       "tex": "jetswk/dive1.jpg",
@@ -26,7 +27,8 @@
         2.8632
       ],
       "maskA": "jetswk/dive1_mask.png",
-      "height": "jetswk/dive1_h.png"
+      "height": "jetswk/dive1_h.png",
+      "shade": "jetswk/dive1_s.png"
     },
     {
       "tex": "jetswk/dive2.jpg",
@@ -37,7 +39,8 @@
         1.8809
       ],
       "maskA": "jetswk/dive2_mask.png",
-      "height": "jetswk/dive2_h.png"
+      "height": "jetswk/dive2_h.png",
+      "shade": "jetswk/dive2_s.png"
     },
     {
       "tex": "jetswk/dive3.jpg",
@@ -48,7 +51,8 @@
         1.6354
       ],
       "maskA": "jetswk/dive3_mask.png",
-      "height": "jetswk/dive3_h.png"
+      "height": "jetswk/dive3_h.png",
+      "shade": "jetswk/dive3_s.png"
     },
     {
       "tex": "jetswk/dive4.jpg",
@@ -59,7 +63,8 @@
         1.574
       ],
       "maskA": "jetswk/dive4_mask.png",
-      "height": "jetswk/dive4_h.png"
+      "height": "jetswk/dive4_h.png",
+      "shade": "jetswk/dive4_s.png"
     }
   ],
   "ground": [

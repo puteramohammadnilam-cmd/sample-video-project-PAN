@@ -15,7 +15,8 @@
         3.9761
       ],
       "maskA": "states/negeri_sembilan_mask.png",
-      "height": "states/negeri_sembilan_h.png"
+      "height": "states/negeri_sembilan_h.png",
+      "shade": "states/negeri_sembilan_s.png"
     },
     {
       "tex": "konvoi/dive1.jpg",
@@ -26,7 +27,8 @@
         2.8718
       ],
       "maskA": "konvoi/dive1_mask.png",
-      "height": "konvoi/dive1_h.png"
+      "height": "konvoi/dive1_h.png",
+      "shade": "konvoi/dive1_s.png"
     },
     {
       "tex": "konvoi/dive2.jpg",
@@ -37,7 +39,8 @@
         2.6587
       ],
       "maskA": "konvoi/dive2_mask.png",
-      "height": "konvoi/dive2_h.png"
+      "height": "konvoi/dive2_h.png",
+      "shade": "konvoi/dive2_s.png"
     },
     {
       "tex": "konvoi/dive3.jpg",
@@ -48,7 +51,8 @@
         2.6054
       ],
       "maskA": "konvoi/dive3_mask.png",
-      "height": "konvoi/dive3_h.png"
+      "height": "konvoi/dive3_h.png",
+      "shade": "konvoi/dive3_s.png"
     }
   ],
   "ground": [

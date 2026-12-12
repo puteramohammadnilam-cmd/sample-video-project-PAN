@@ -15,7 +15,8 @@
         3.4059
       ],
       "maskA": "states/kuala_lumpur_mask.png",
-      "height": "states/kuala_lumpur_h.png"
+      "height": "states/kuala_lumpur_h.png",
+      "shade": "states/kuala_lumpur_s.png"
     },
     {
       "tex": "jpj/dive1.jpg",
@@ -26,7 +27,8 @@
         3.2167
       ],
       "maskA": "jpj/dive1_mask.png",
-      "height": "jpj/dive1_h.png"
+      "height": "jpj/dive1_h.png",
+      "shade": "jpj/dive1_s.png"
     },
     {
       "tex": "jpj/dive2.jpg",
@@ -37,7 +39,8 @@
         3.1667
       ],
       "maskA": "jpj/dive2_mask.png",
-      "height": "jpj/dive2_h.png"
+      "height": "jpj/dive2_h.png",
+      "shade": "jpj/dive2_s.png"
     }
   ],
   "ground": [

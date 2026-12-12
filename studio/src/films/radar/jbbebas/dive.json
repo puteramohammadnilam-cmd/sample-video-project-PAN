@@ -15,7 +15,8 @@
         4.1881
       ],
       "maskA": "states/johor_mask.png",
-      "height": "states/johor_h.png"
+      "height": "states/johor_h.png",
+      "shade": "states/johor_s.png"
     },
     {
       "tex": "jbbebas/dive1.jpg",
@@ -26,7 +27,8 @@
         1.9834
       ],
       "maskA": "jbbebas/dive1_mask.png",
-      "height": "jbbebas/dive1_h.png"
+      "height": "jbbebas/dive1_h.png",
+      "shade": "jbbebas/dive1_s.png"
     },
     {
       "tex": "jbbebas/dive2.jpg",
@@ -37,7 +39,8 @@
         1.5906
       ],
       "maskA": "jbbebas/dive2_mask.png",
-      "height": "jbbebas/dive2_h.png"
+      "height": "jbbebas/dive2_h.png",
+      "shade": "jbbebas/dive2_s.png"
     },
     {
       "tex": "jbbebas/dive3.jpg",
@@ -48,7 +51,8 @@
         1.4924
       ],
       "maskA": "jbbebas/dive3_mask.png",
-      "height": "jbbebas/dive3_h.png"
+      "height": "jbbebas/dive3_h.png",
+      "shade": "jbbebas/dive3_s.png"
     }
   ],
   "ground": [

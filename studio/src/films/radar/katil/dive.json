@@ -15,7 +15,8 @@
         4.8485
       ],
       "maskA": "states/selangor_mask.png",
-      "height": "states/selangor_h.png"
+      "height": "states/selangor_h.png",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "katil/dive1.jpg",
@@ -26,7 +27,8 @@
         3.5391
       ],
       "maskA": "katil/dive1_mask.png",
-      "height": "katil/dive1_h.png"
+      "height": "katil/dive1_h.png",
+      "shade": "katil/dive1_s.png"
     },
     {
       "tex": "katil/dive2.jpg",
@@ -37,7 +39,8 @@
         3.236
       ],
       "maskA": "katil/dive2_mask.png",
-      "height": "katil/dive2_h.png"
+      "height": "katil/dive2_h.png",
+      "shade": "katil/dive2_s.png"
     },
     {
       "tex": "katil/dive3.jpg",
@@ -48,7 +51,8 @@
         3.1603
       ],
       "maskA": "katil/dive3_mask.png",
-      "height": "katil/dive3_h.png"
+      "height": "katil/dive3_h.png",
+      "shade": "katil/dive3_s.png"
     }
   ],
   "ground": [

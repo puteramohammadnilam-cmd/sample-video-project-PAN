@@ -15,7 +15,8 @@
         9.8529
       ],
       "maskA": "states/sabah_mask.png",
-      "height": "states/sabah_h.png"
+      "height": "states/sabah_h.png",
+      "shade": "states/sabah_s.png"
     },
     {
       "tex": "kemdantai/dive1.jpg",
@@ -26,7 +27,8 @@
         7.326
       ],
       "maskA": "kemdantai/dive1_mask.png",
-      "height": "kemdantai/dive1_h.png"
+      "height": "kemdantai/dive1_h.png",
+      "shade": "kemdantai/dive1_s.png"
     },
     {
       "tex": "kemdantai/dive2.jpg",
@@ -37,7 +39,8 @@
         6.5546
       ],
       "maskA": "kemdantai/dive2_mask.png",
-      "height": "kemdantai/dive2_h.png"
+      "height": "kemdantai/dive2_h.png",
+      "shade": "kemdantai/dive2_s.png"
     },
     {
       "tex": "kemdantai/dive3.jpg",
@@ -48,7 +51,8 @@
         6.3617
       ],
       "maskA": "kemdantai/dive3_mask.png",
-      "height": "kemdantai/dive3_h.png"
+      "height": "kemdantai/dive3_h.png",
+      "shade": "kemdantai/dive3_s.png"
     },
     {
       "tex": "kemdantai/dive4.jpg",
@@ -59,7 +63,8 @@
         6.3135
       ],
       "maskA": "kemdantai/dive4_mask.png",
-      "height": "kemdantai/dive4_h.png"
+      "height": "kemdantai/dive4_h.png",
+      "shade": "kemdantai/dive4_s.png"
     }
   ],
   "ground": [

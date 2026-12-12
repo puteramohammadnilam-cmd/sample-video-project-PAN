@@ -15,7 +15,8 @@
         5.9412
       ],
       "maskA": "states/penang_mask.png",
-      "height": "states/penang_h.png"
+      "height": "states/penang_h.png",
+      "shade": "states/penang_s.png"
     },
     {
       "tex": "depot/dive1.jpg",
@@ -26,7 +27,8 @@
         5.5127
       ],
       "maskA": "depot/dive1_mask.png",
-      "height": "depot/dive1_h.png"
+      "height": "depot/dive1_h.png",
+      "shade": "depot/dive1_s.png"
     },
     {
       "tex": "depot/dive2.jpg",
@@ -37,7 +39,8 @@
         5.4027
       ],
       "maskA": "depot/dive2_mask.png",
-      "height": "depot/dive2_h.png"
+      "height": "depot/dive2_h.png",
+      "shade": "depot/dive2_s.png"
     }
   ],
   "ground": [

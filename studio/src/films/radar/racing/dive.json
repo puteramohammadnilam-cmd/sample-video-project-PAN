@@ -16,7 +16,8 @@
       ],
       "maskA": "states/kuala_lumpur_mask.png",
       "height": "states/kuala_lumpur_h.png",
-      "lights": "states/kuala_lumpur_lights.jpg"
+      "lights": "states/kuala_lumpur_lights.jpg",
+      "shade": "states/kuala_lumpur_s.png"
     },
     {
       "tex": "racing/dive1.jpg",
@@ -28,7 +29,8 @@
       ],
       "maskA": "racing/dive1_mask.png",
       "height": "racing/dive1_h.png",
-      "lights": "racing/dive1_lights.jpg"
+      "lights": "racing/dive1_lights.jpg",
+      "shade": "racing/dive1_s.png"
     },
     {
       "tex": "racing/dive2.jpg",
@@ -40,7 +42,8 @@
       ],
       "maskA": "racing/dive2_mask.png",
       "height": "racing/dive2_h.png",
-      "lights": "racing/dive2_lights.jpg"
+      "lights": "racing/dive2_lights.jpg",
+      "shade": "racing/dive2_s.png"
     }
   ],
   "ground": [

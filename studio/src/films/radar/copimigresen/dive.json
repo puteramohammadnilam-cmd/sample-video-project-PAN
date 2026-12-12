@@ -15,7 +15,8 @@
         4.8485
       ],
       "maskA": "states/selangor_mask.png",
-      "height": "states/selangor_h.png"
+      "height": "states/selangor_h.png",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "copimigresen/dive1.jpg",
@@ -26,7 +27,8 @@
         3.4641
       ],
       "maskA": "copimigresen/dive1_mask.png",
-      "height": "copimigresen/dive1_h.png"
+      "height": "copimigresen/dive1_h.png",
+      "shade": "copimigresen/dive1_s.png"
     },
     {
       "tex": "copimigresen/dive2.jpg",
@@ -37,7 +39,8 @@
         3.161
       ],
       "maskA": "copimigresen/dive2_mask.png",
-      "height": "copimigresen/dive2_h.png"
+      "height": "copimigresen/dive2_h.png",
+      "shade": "copimigresen/dive2_s.png"
     },
     {
       "tex": "copimigresen/dive3.jpg",
@@ -48,7 +51,8 @@
         3.0853
       ],
       "maskA": "copimigresen/dive3_mask.png",
-      "height": "copimigresen/dive3_h.png"
+      "height": "copimigresen/dive3_h.png",
+      "shade": "copimigresen/dive3_s.png"
     }
   ],
   "ground": [
