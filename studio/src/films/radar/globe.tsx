@@ -107,12 +107,15 @@ export const camGround = (p: CamPose) => {
 // Optional relief: a height map pushes vertices out along the sphere normal, so tilted cameras see real mountains.
 // Heights are 16-bit in RG (v = R*256 + G); old grey maps have R = G and decode the same. The decode is linear in r and g,
 // so linear filtering between texels still interpolates the height correctly.
+// vView (eye-space position) and vH (height 0..1) feed the haze; gl_Position keeps its original expression, so haze 0 is bit-identical.
 const VERT = `uniform sampler2D heightMap; uniform float hasH; uniform float lift;
-varying vec2 vUv;
+varying vec2 vUv; varying vec3 vView; varying float vH;
 void main(){
   vUv = uv;
   vec3 p = position;
-  if (hasH > 0.5) { vec4 h = texture2D(heightMap, uv); p += normalize(position) * ((h.r * 65280.0 + h.g * 255.0) / 65535.0) * lift; }
+  vH = 0.0;
+  if (hasH > 0.5) { vec4 h = texture2D(heightMap, uv); vH = (h.r * 65280.0 + h.g * 255.0) / 65535.0; p += normalize(position) * vH * lift; }
+  vView = (modelViewMatrix * vec4(p, 1.0)).xyz;
   gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0);
 }`;
 // Night look tunables (GLSL snippets). The map is multiplied by GRADE (cool, deep). The lights texture (tools/state_tex.py dive
@@ -135,13 +138,23 @@ const NIGHT_GAIN = '0.72';
 const NIGHT_FILL_LUM = '0.10';
 const NIGHT_NEAR_M = Math.log2(12).toFixed(3); // screen metres per pixel (log2) at and below which the glow fully follows the map
 const NIGHT_FAR_M = Math.log2(90).toFixed(3); // ... and at and above which it is smooth (the whole-state view is ~235 m)
+// Haze (Globe prop haze, Fable review 13 Dec 2026): aerial perspective on tilted views. Ground farther than the look-at target fades
+// toward HAZE_COL, by distance relative to the target distance (so the target and its pins stay crisp, and it is continuous across
+// nested levels): none up to HAZE_FROM x the target distance (a top-down frame's corners are ~1.07x; the frame top is only ~10 deg above the target ray, so the ramp is steep), then 1 - exp(-RATE x excess),
+// capped at MAX; peaks keep PEAK of it at full height, so they rise out of the haze.
+const HAZE_COL = 'vec3(0.20, 0.185, 0.15)';
+const HAZE_FROM = '1.1';
+const HAZE_RATE = '6.0';
+const HAZE_MAX = '0.6';
+const HAZE_PEAK = '0.6';
 // Relief is stored already display-encoded; the shader writes it straight out (no tone mapping, no colour conversion).
 const FRAG = `
 uniform sampler2D map; uniform sampler2D maskA; uniform sampler2D maskB;
 uniform float hlA; uniform float hlB; uniform float fillK; uniform float hasA; uniform float hasB; uniform float feather; uniform float dim; uniform float show;
 uniform vec3 colA; uniform vec3 colB; uniform vec4 hole; uniform float hasHole;
 uniform sampler2D lightsMap; uniform float hasL; uniform float night; uniform vec2 boxM;
-uniform sampler2D shadeMap; uniform float hasS; uniform float shade;
+uniform sampler2D shadeMap; uniform float hasS; uniform float shade; uniform float haze; uniform float tgtDist;
+varying vec3 vView; varying float vH;
 float nightDetail(float l) { return pow(smoothstep(0.55, 1.0, l), 2.0); } // the day map's median in a city is ~0.7: typical ground ~0.05, bright roofs 0.55 to 0.9
 varying vec2 vUv;
 void main(){
@@ -149,7 +162,13 @@ void main(){
   vec3 c = texture2D(map, vUv).rgb;
   // Hillshade (Globe prop shade): the patch's baked shade map (tools/state_tex.py, k = v / 128, flat ground exactly 1.0) lights the
   // relief, so slopes read as 3D and the tone match between nested levels holds. shade = 0 skips it: old stories draw as before.
-  if (shade > 0.0 && hasS > 0.5) c *= mix(1.0, texture2D(shadeMap, vUv).r * ${(255 / 128).toFixed(7)}, shade);
+  // Only mid-tones take it (Fable review 13 Dec 2026): deep shadows already in the photo, cloud and bright rock are left alone, so it
+  // models the slopes instead of crushing them to black or streaking the clouds.
+  if (shade > 0.0 && hasS > 0.5) {
+    float l0 = dot(c, vec3(0.299, 0.587, 0.114));
+    float w = smoothstep(0.03, 0.18, l0) * (1.0 - smoothstep(0.70, 0.95, l0));
+    c *= mix(1.0, texture2D(shadeMap, vUv).r * ${(255 / 128).toFixed(7)}, shade * w);
+  }
   float lum = c.r;
   // Night look (Story.night): grade the map cool and deep, then add the city lights (VIIRS Black Marble) as warm glow. Branch on the
   // uniform, so night = 0 skips all of it and old stories draw bit for bit as before. The lights map is ~500 m and saturates over a
@@ -169,8 +188,15 @@ void main(){
   }
   if (hasA > 0.5) { vec4 m = texture2D(maskA, vUv); c = mix(c, colA * (0.22 + 1.15 * lum), m.r * hlA * 0.88 * fillK); c = mix(c, colA * 1.12, m.g * hlA); }
   if (hasB > 0.5) { vec4 m = texture2D(maskB, vUv); c = mix(c, colB * (0.30 + 1.00 * lum), m.r * hlB * 0.80 * fillK); c = mix(c, colB, m.g * hlB); }
+  if (haze > 0.0) {
+    float rel = max(length(vView) / tgtDist - ${HAZE_FROM}, 0.0);
+    c = mix(c, ${HAZE_COL}, haze * min(${HAZE_MAX}, 1.0 - exp(-${HAZE_RATE} * rel)) * mix(1.0, ${HAZE_PEAK}, vH));
+  }
   float e = min(min(vUv.x, 1.0 - vUv.x), min(vUv.y, 1.0 - vUv.y));
-  gl_FragColor = vec4(c * dim, (feather > 0.0 ? smoothstep(0.0, feather, e) : 1.0) * show);
+  vec3 o = c * dim;
+  // with haze, a static +-0.5/255 dither, so its smooth dark gradients don't band in H.264
+  if (haze > 0.0) o += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - 0.5) / 255.0;
+  gl_FragColor = vec4(o, (feather > 0.0 ? smoothstep(0.0, feather, e) : 1.0) * show);
 }`;
 
 export type Patch = {tex: string; box: [number, number, number, number]; maskA?: string; maskB?: string; height?: string; shade?: string; lights?: string; reliefKm?: number; colB?: [number, number, number]; show?: string; hole?: [number, number, number, number]}; // show = hl key that fades the whole patch in (0..1; unset = always shown); box: lon0, lat0, lon1, lat1; height = elevation map (16-bit in RG, or grey), shade = its baked hillshade (grey, v / 128; drawn when the Globe's `shade` > 0), lights = VIIRS night-lights map of the same box (grey; only drawn when the Globe's `night` > 0), reliefKm = lift at 1.0; colB = maskB tint (default paper white); hole = the next finer patch's box: not drawn inside it (inset by its feather), so nested relief layers never fight
@@ -187,7 +213,7 @@ export type Highlights = Record<string, number>;
 
 /** stacked: the scene nests relief layers with holes (dive stacks); only then do heighted layers take a polygon offset, so older
  * relief stories draw exactly as before. */
-const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number; hl: Highlights; dim: number; fillK: number; stacked: boolean; night: number; shade: number}> = ({patch, tex, order, hl, dim, fillK, stacked, night, shade}) => {
+const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number; hl: Highlights; dim: number; fillK: number; stacked: boolean; night: number; shade: number; haze: number; tgtDist: number}> = ({patch, tex, order, hl, dim, fillK, stacked, night, shade, haze, tgtDist}) => {
   const [lon0, lat0, lon1, lat1] = patch.box;
   const full = lon1 - lon0 >= 360;
   const solid = full || !!patch.height; // relief patches need their own depth so ridges hide valleys
@@ -231,6 +257,8 @@ const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number
           shadeMap: {value: patch.shade ? tex[patch.shade] : null},
           hasS: {value: patch.shade ? 1 : 0},
           shade: {value: 0},
+          haze: {value: 0},
+          tgtDist: {value: 1},
         },
       }),
     [full, solid, patch, tex, order, stacked],
@@ -242,6 +270,8 @@ const Slice: React.FC<{patch: Patch; tex: Record<string, Texture>; order: number
   mat.uniforms.show.value = patch.show ? hl[patch.show] ?? 0 : 1;
   mat.uniforms.night.value = night;
   mat.uniforms.shade.value = shade;
+  mat.uniforms.haze.value = haze;
+  mat.uniforms.tgtDist.value = tgtDist;
   return <mesh geometry={geo} material={mat} renderOrder={order} />;
 };
 
@@ -251,7 +281,7 @@ const Rig: React.FC<{pose: CamPose}> = ({pose}) => {
   return null;
 };
 
-const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: number; fillK: number; night: number; shade: number}> = ({patches, pose, hl, dim, fillK, night, shade}) => {
+const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: number; fillK: number; night: number; shade: number; haze: number}> = ({patches, pose, hl, dim, fillK, night, shade, haze}) => {
   // GPU out of memory (big dive stacks x parallel render tabs) drops the WebGL context and the map renders blank white;
   // fail the render loudly instead (seen 1 Nov 2026 on a relief dive at --concurrency=3)
   const gl = useThree((s) => s.gl);
@@ -280,7 +310,7 @@ const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: num
     <>
       <Rig pose={pose} />
       {drawn.map((p, i) => (
-        <Slice key={p.tex} patch={p} tex={tex} order={i} hl={hl} dim={dim} fillK={fillK} stacked={stacked} night={night} shade={shade} />
+        <Slice key={p.tex} patch={p} tex={tex} order={i} hl={hl} dim={dim} fillK={fillK} stacked={stacked} night={night} shade={shade} haze={haze} tgtDist={pose.alt * KM} />
       ))}
     </>
   );
@@ -292,15 +322,17 @@ const Scene: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim: num
  * night: 0..1, the map turns to night and each patch's `lights` map glows warm on it (events that really happened at night);
  * 0 (default) is bit-identical to the day look.
  * shade: 0..1, strength of each patch's baked hillshade (`shade` maps from tools/state_tex.py), so relief reads as 3D; 0 (default)
- * is bit-identical to before. Set without any shade map, it throws (run tools/state_tex.py shade <slug>). */
-export const Globe: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim?: number; night?: number; shade?: number; fillAlt?: [number, number]; children?: React.ReactNode}> = ({patches, pose, hl, dim = 1, night = 0, shade = 0, fillAlt = [450, 1800], children}) => {
+ * is bit-identical to before. Set without any shade map, it throws (run tools/state_tex.py shade <slug>).
+ * haze: 0..1, aerial perspective: ground beyond the look-at target fades to a warm dark grey (depth on tilted views, calmer map
+ * behind the header chips), with a static dither against H.264 banding; 0 (default) is bit-identical to before. */
+export const Globe: React.FC<{patches: Patch[]; pose: CamPose; hl: Highlights; dim?: number; night?: number; shade?: number; haze?: number; fillAlt?: [number, number]; children?: React.ReactNode}> = ({patches, pose, hl, dim = 1, night = 0, shade = 0, haze = 0, fillAlt = [450, 1800], children}) => {
   if (shade > 0 && !patches.some((p) => p.shade)) throw new Error('Globe shade: no patch has a shade map; run /usr/bin/python3 tools/state_tex.py shade <slug>');
   // Close in, the lit region fills the whole frame: thin the fill to a tint and let the outline carry it.
   const fillK = 0.22 + 0.78 * Math.min(1, Math.max(0, (pose.alt - fillAlt[0]) / (fillAlt[1] - fillAlt[0])));
   return (
   <ThreeCanvas width={W} height={H} linear flat gl={{antialias: true}} style={{position: 'absolute', inset: 0}}>
     <color attach="background" args={['#050505']} />
-    <Scene patches={patches} pose={pose} hl={hl} dim={dim} fillK={fillK} night={night} shade={shade} />
+    <Scene patches={patches} pose={pose} hl={hl} dim={dim} fillK={fillK} night={night} shade={shade} haze={haze} />
     {children}
   </ThreeCanvas>
   );

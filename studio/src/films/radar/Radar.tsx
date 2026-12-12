@@ -112,6 +112,9 @@ export type Story = {
    * slopes so mountains read as 3D, not a flat photo. Needs shade maps in the patches (new dives get them; old ones:
    * tools/state_tex.py shade <slug>). Unset = the unlit look. */
   shade?: number;
+  /** Aerial-perspective haze 0..1 (Globe `haze`, 13 Dec 2026): ground beyond the camera target fades to warm dark grey on tilted
+   * views, so the map has depth and the area behind the header chips calms down; the target and pins stay crisp. Unset = none. */
+  haze?: number;
   /** 'hd' (user, 1 Nov 2026: "the map must be much clearer, HD quality"): checked (mapRule) along the whole camera path, every 0.1 s
    * and at every key, not only at the keys. The finest patch shown under the target must resolve the screen: its real ground
    * metres per pixel (source data or texture, whichever is coarser, from public/radar/tex_meta.json) at most MAP_STRETCH screen
@@ -749,7 +752,7 @@ export const makeRadar = (s: Story): React.FC<{noMusic?: boolean}> & {dur: numbe
     const hide = Math.max(cover, g ? textGone(s, t) : textHide(s, t));
     const map = (
       <>
-        <Globe patches={s.patches} pose={pose} hl={hl} dim={1 - Math.max(0.6 * Math.max(card, photo), SUMMARY_DIM * sum * (s.lite ? LITE_DIM : 1))} night={s.night?.(t)} shade={s.shade} fillAlt={s.fillAlt}>
+        <Globe patches={s.patches} pose={pose} hl={hl} dim={1 - Math.max(0.6 * Math.max(card, photo), SUMMARY_DIM * sum * (s.lite ? LITE_DIM : 1))} night={s.night?.(t)} shade={s.shade} haze={s.haze} fillAlt={s.fillAlt}>
           {s.scene3d ? <s.scene3d t={t} frame={frame} /> : null}
         </Globe>
         <AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 42% at 50% 33%, rgba(5,5,5,0) 45%, rgba(5,5,5,0.75) 100%)'}} />

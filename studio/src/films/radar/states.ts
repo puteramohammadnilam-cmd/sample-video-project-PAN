@@ -39,6 +39,9 @@ export const maskHl = (patches: Patch[], fn: (t: number) => number): Record<stri
 /** Hillshade strength for dives with relief (Story `shade`; DEFAULT for new RADARs since 13 Dec 2026, user-approved): 0.6 gives
  * the slopes form; 1.0 blacks out the shadow side of a summit. The dive.json needs shade maps (tools/state_tex.py). */
 export const DIVE_SHADE = 0.6;
+/** Aerial-perspective haze for dives (Story `haze`; DEFAULT for new RADARs since 13 Dec 2026, user-approved after the Fable
+ * review): far ground on tilted views fades to warm dark grey, the target stays crisp, the top-down open is unchanged. */
+export const DIVE_HAZE = 1.0;
 
 /** The camera target follows the coarsest grid with cells this small (km), so it glides over ridges. */
 const LIFT_CELL_KM = 2.5;

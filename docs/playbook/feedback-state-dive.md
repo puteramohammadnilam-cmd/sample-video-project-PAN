@@ -37,9 +37,15 @@ User (1 Nov 2026): "for each state... a perfect visual of the whole state and no
   - **Hillshade (DEFAULT for new RADARs since 13 Dec 2026, user-approved):** relief was unlit, so tilted mountains read as a flat photo. Set `shade: DIVE_SHADE` (0.6, `states.ts`) next to `relief`.
     - `state_tex.py dive` bakes `<name>_s.png` per level and lists it in dive.json. Old dives: `/usr/bin/python3 tools/state_tex.py shade <slug>` (~10 s). Self-check `tools/shade_check.py`.
     - Strength 1.0 blacks out the shadow side of a summit; 0.6 keeps detail.
+    - Mid-tones only (Fable review, 13 Dec 2026): the shader skips deep shadows, cloud and bright rock, so matching the photo's sun no longer double-darkens. Pure black at 9 km fell from 13.3% to 0.1%, and clouds no longer streak.
     - Sun from the ENE (az 60, alt 50), because the Esri photos have the sun baked in from NNE to E (measured on Sabah, Perak, Pahang, Sarawak). The usual NW map light fought the photo.
     - Baked, not computed in the shader: the 16-bit height PNG is split across two bytes, and GPU mipmaps round each byte (±8 m garbage far off).
     - shade 0 (old films) is pixel-identical to before; shade maps load only when shade > 0. Set without maps, the engine throws.
+  - **Haze (DEFAULT for new RADARs since 13 Dec 2026, user-approved after a Fable review):** set `haze: DIVE_HAZE` (1.0, `states.ts`). On tilted views, ground beyond the camera target fades to warm dark grey: depth, and a calmer map behind the header chips.
+    - The target and pins stay crisp (0.24/255, the dither), the top-down opening is unchanged, and 9 km close-ups are barely touched.
+    - It fades by distance relative to the target distance, from 1.1x, with a steep ramp (RATE 6, max 0.6). Peaks keep 0.6 of it. Constants are in `globe.tsx`.
+    - A static ±0.5/255 dither comes with it, so H.264 doesn't band. A 60 fps dive clip showed no pop at the level handoff.
+    - haze 0 (old films) is pixel-identical.
   - Demo frame-diff showed no flicker spikes during the dive.
 - Built in parallel by agents ([[feedback-parallel-agents]]). Each dive takes about 1 min with cached tiles; terrarium tiles are pre-fetched in parallel by state_tex.py.
 
