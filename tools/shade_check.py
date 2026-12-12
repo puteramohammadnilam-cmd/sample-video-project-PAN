@@ -57,5 +57,22 @@ nested = seen('f_s.png')
 st.shade_png('f_h.png', FINE, MAX_M, 'alone_s.png')
 alone = seen('alone_s.png')
 assert nested <= 0.5 and alone > 5, f'seam in the edge band: nested {nested:.2f}, alone {alone:.2f}'
+# GLO-30 sampling, PixelIsPoint (row 0 = the tile's north edge, column 0 its west edge): tiles holding their row or their column
+# index read back as (7 - lat) * 3600 and (lon - 116) * 3600 to 0.01 px, so a half-pixel slip either way fails
+real = st.glo30_tile
+LON, LAT = st.rt.grid(116.2, 6.3, 116.4, 6.5, 40)
+try:
+    for plane, want in ((np.add.outer(np.arange(3600.0), np.zeros(3600)), (7 - LAT) * 3600), (np.add.outer(np.zeros(3600), np.arange(3600.0)), (LON - 116) * 3600)):
+        st.glo30_tile = lambda la, lo: plane if (la, lo) == (6, 116) else None
+        assert np.abs(st.glo30((116.2, 6.3, 116.4, 6.5), 40) - want).max() < 0.01
+    assert st.glo30((117.2, 6.3, 117.4, 6.5), 8).max() == 0  # no tile: sea
+    # across the lat 6 tile edge: N06 rows 0-3599 then N05 rows 3600-7199 read back as one grid
+    rows = {6: np.add.outer(np.arange(3600.0), np.zeros(3600)), 5: np.add.outer(np.arange(3600.0, 7200), np.zeros(3600))}
+    st.glo30_tile = lambda la, lo: rows.get(la) if lo == 116 else None
+    LON, LAT = st.rt.grid(116.2, 5.9, 116.4, 6.1, 40)
+    assert np.abs(st.glo30((116.2, 5.9, 116.4, 6.1), 40) - (7 - LAT) * 3600).max() < 0.01
+finally:
+    st.glo30_tile = real
+
 print(f'ok: flat 128, sun-facing {toward.mean():.0f}, away {away.mean():.0f}, dome top {top}, bowl bottom {bottom}, '
       f'seam {nested:.2f} (one patch alone {alone:.2f})')
