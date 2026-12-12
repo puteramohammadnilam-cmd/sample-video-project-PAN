@@ -66,16 +66,24 @@ const Chapter: React.FC<{index: number}> = ({index}) => {
     toMap = Scene === Treatment;
   const next = chapters[index + 1];
   const r = (next?.[0] ?? duration) - chapters[index][0] - t;
-  const wipe = prog(0.66 - r, 0, 0.66, CAMERA);
+  const transition = toRiver || toMap;
+  const wipe = prog(0.5 - r, 0, 0.5, CAMERA);
+  const textOpacity = transition ? prog(r, 0.5, 0.64, CAMERA) : 1;
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
-      <Scene t={t} />
-      {(toRiver || toMap) && wipe > 0 && (
+      {/* Retire each line as a whole before the iris crosses it. */}
+      <AbsoluteFill style={{'--copy': textOpacity} as React.CSSProperties}>
+        <Scene t={t} />
+      </AbsoluteFill>
+      {transition && wipe > 0 && (
         <AbsoluteFill
-          style={{
-            clipPath: `circle(${wipe * 1660}px at ${toRiver ? '760px 603px' : '540px 845px'})`,
-            background: '#050505',
-          }}
+          style={
+            {
+              clipPath: `circle(${wipe * 1660}px at ${toRiver ? '760px 603px' : '540px 845px'})`,
+              background: '#050505',
+              '--copy': prog(wipe, 0.9, 1),
+            } as React.CSSProperties
+          }
         >
           {toRiver ? <Perak t={0} /> : <Districts t={0} />}
         </AbsoluteFill>
@@ -97,7 +105,9 @@ const Chapter: React.FC<{index: number}> = ({index}) => {
           <>
             <span style={{...label, color: amber}}>FOKUS</span>
             <div style={{flex: 1}} />
-            <span style={label}>{section}</span>
+            <span style={{...label, opacity: transition ? Math.max(textOpacity, prog(wipe, 0.9, 1)) : 1}}>
+              {transition && wipe > 0.5 ? next[2] : section}
+            </span>
           </>
         )}
       </div>

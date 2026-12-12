@@ -24,6 +24,7 @@ export const Source: React.FC<React.PropsWithChildren> = ({children}) => (
       left: 88,
       width: 830,
       top: 1520,
+      opacity: 'var(--copy,1)',
       ...label,
       fontSize: 23,
       letterSpacing: 0,

@@ -46,49 +46,52 @@ export const Demand: Shot = ({t}) => {
   const u = Math.min(t * 1.48, 11);
   return (
     <>
-      <div style={{position: 'absolute', left: 88, top: 365, ...bold, fontSize: 68}}>
-        Penggunaan air sehari
-      </div>
-      <div style={{position: 'absolute', left: 92, top: 464, ...label, color: blue}}>JUTA LITER</div>
       <div style={{position: 'absolute', top: 478}}>
         <Tanks t={u} />
       </div>
-      {['2025', 'UNJURAN 2032'].map((s, i) => (
-        <div
-          key={s}
-          style={{
-            position: 'absolute',
-            left: 162 + i * 440,
-            width: 316,
-            top: 731,
-            textAlign: 'center',
-            ...reveal(u - 0.2 - i * 3.2),
-          }}
-        >
-          <span style={{...label, background: i ? amber : blue, color: '#050505', padding: '6px 12px'}}>
-            {s}
-          </span>
+      <AbsoluteFill style={{opacity: 'var(--copy,1)'}}>
+        <div style={{position: 'absolute', left: 88, top: 365, ...bold, fontSize: 68}}>
+          Penggunaan air sehari
+        </div>
+        <div style={{position: 'absolute', left: 92, top: 464, ...label, color: blue}}>JUTA LITER</div>
+
+        {['2025', 'UNJURAN 2032'].map((s, i) => (
           <div
+            key={s}
             style={{
-              ...bold,
-              fontSize: 103,
-              textShadow: '0 4px 14px #001526',
-              marginTop: 14,
-              ...reveal(u - 2.5 - i * 3.1),
+              position: 'absolute',
+              left: 162 + i * 440,
+              width: 316,
+              top: 731,
+              textAlign: 'center',
+              ...reveal(u - 0.2 - i * 3.2),
             }}
           >
-            {i ? '1,100' : '865'}
+            <span style={{...label, background: i ? amber : blue, color: '#050505', padding: '6px 12px'}}>
+              {s}
+            </span>
+            <div
+              style={{
+                ...bold,
+                fontSize: 103,
+                textShadow: '0 4px 14px #001526',
+                marginTop: 14,
+                ...reveal(u - 2.5 - i * 3.1),
+              }}
+            >
+              {i ? '1,100' : '865'}
+            </div>
           </div>
-        </div>
-      ))}
-      <Note t={t - 4} top={1285} size={55}>
-        Penggunaan harian dijangka meningkat sebanyak <span style={{color: amber}}>235 juta liter.</span>
-      </Note>
-      <Source>
-        <span style={{color: amber}}>ILUSTRASI</span>　PBAPP, 24 Nov 2026
-        <br />
-        DIKIRA PAKSI
-      </Source>
+        ))}
+        <Note t={t - 4} top={1285} size={55}>
+          Penggunaan harian dijangka meningkat sebanyak <span style={{color: amber}}>235 juta liter.</span>
+        </Note>
+        <Source>
+          <span style={{color: amber}}>ILUSTRASI</span>　PBAPP, 24 Nov 2026
+          <br />
+          DIKIRA PAKSI
+        </Source>
+      </AbsoluteFill>
     </>
   );
 };
@@ -100,18 +103,6 @@ export const Treatment: Shot = ({t}) => {
       <div
         style={{
           position: 'absolute',
-          left: 88,
-          top: 345,
-          ...label,
-          color: i === 2 ? blue : amber,
-          ...reveal(t - i * 4),
-        }}
-      >
-        {['AIR MENTAH', 'LOJI RAWATAN AIR', 'AIR TERAWAT'][i]}
-      </div>
-      <div
-        style={{
-          position: 'absolute',
           top: 375,
           width: 1080,
           height: 900,
@@ -120,18 +111,33 @@ export const Treatment: Shot = ({t}) => {
       >
         <Plant t={(t * 13) / 12} />
       </div>
-      <Note t={t - i * 4} top={1230} size={59}>
-        {
-          [
-            'Untuk Pulau Pinang pula, air Sungai Perak perlu dirawat dahulu.',
-            'Perak merancang untuk membina loji khas bagi projek ini.',
-            'Pulau Pinang bercadang membeli air terawat itu dari Perak.',
-          ][i]
-        }
-      </Note>
-      <Source>
-        <span style={{color: amber}}>ILUSTRASI</span>　PBA Holdings, 12 Nov 2026, halaman 3 dan 4
-      </Source>
+      <AbsoluteFill style={{opacity: 'var(--copy,1)'}}>
+        <div
+          style={{
+            position: 'absolute',
+            left: 88,
+            top: 345,
+            ...label,
+            color: i === 2 ? blue : amber,
+            ...reveal(t - i * 4),
+          }}
+        >
+          {['AIR MENTAH', 'LOJI RAWATAN AIR', 'AIR TERAWAT'][i]}
+        </div>
+
+        <Note t={t - i * 4} top={1230} size={59}>
+          {
+            [
+              'Untuk Pulau Pinang pula, air Sungai Perak perlu dirawat dahulu.',
+              'Perak merancang untuk membina loji khas bagi projek ini.',
+              'Pulau Pinang bercadang membeli air terawat itu dari Perak.',
+            ][i]
+          }
+        </Note>
+        <Source>
+          <span style={{color: amber}}>ILUSTRASI</span>　PBA Holdings, 12 Nov 2026, halaman 3 dan 4
+        </Source>
+      </AbsoluteFill>
     </>
   );
 };
