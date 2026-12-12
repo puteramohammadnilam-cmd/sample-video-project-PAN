@@ -15,7 +15,8 @@
         4.8485
       ],
       "maskA": "states/selangor_mask.png",
-      "height": "states/selangor_h.png"
+      "height": "states/selangor_h.png",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "ampang/dive1.jpg",
@@ -26,7 +27,8 @@
         3.5323
       ],
       "maskA": "ampang/dive1_mask.png",
-      "height": "ampang/dive1_h.png"
+      "height": "ampang/dive1_h.png",
+      "shade": "ampang/dive1_s.png"
     },
     {
       "tex": "ampang/dive2.jpg",
@@ -37,7 +39,8 @@
         3.2291
       ],
       "maskA": "ampang/dive2_mask.png",
-      "height": "ampang/dive2_h.png"
+      "height": "ampang/dive2_h.png",
+      "shade": "ampang/dive2_s.png"
     },
     {
       "tex": "ampang/dive3.jpg",
@@ -48,7 +51,8 @@
         3.1534
       ],
       "maskA": "ampang/dive3_mask.png",
-      "height": "ampang/dive3_h.png"
+      "height": "ampang/dive3_h.png",
+      "shade": "ampang/dive3_s.png"
     }
   ],
   "ground": [

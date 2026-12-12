@@ -15,7 +15,8 @@
         7.5362
       ],
       "maskA": "states/kelantan_mask.png",
-      "height": "states/kelantan_h.png"
+      "height": "states/kelantan_h.png",
+      "shade": "states/kelantan_s.png"
     },
     {
       "tex": "susubayi/dive1.jpg",
@@ -26,7 +27,8 @@
         6.5987
       ],
       "maskA": "susubayi/dive1_mask.png",
-      "height": "susubayi/dive1_h.png"
+      "height": "susubayi/dive1_h.png",
+      "shade": "susubayi/dive1_s.png"
     },
     {
       "tex": "susubayi/dive2.jpg",
@@ -37,7 +39,8 @@
         6.1984
       ],
       "maskA": "susubayi/dive2_mask.png",
-      "height": "susubayi/dive2_h.png"
+      "height": "susubayi/dive2_h.png",
+      "shade": "susubayi/dive2_s.png"
     },
     {
       "tex": "susubayi/dive3.jpg",
@@ -48,7 +51,8 @@
         6.0984
       ],
       "maskA": "susubayi/dive3_mask.png",
-      "height": "susubayi/dive3_h.png"
+      "height": "susubayi/dive3_h.png",
+      "shade": "susubayi/dive3_s.png"
     }
   ],
   "ground": [

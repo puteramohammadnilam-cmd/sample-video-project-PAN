@@ -15,7 +15,8 @@
         2.8161
       ],
       "maskA": "states/malacca_mask.png",
-      "height": "states/malacca_h.png"
+      "height": "states/malacca_h.png",
+      "shade": "states/malacca_s.png"
     },
     {
       "tex": "merlimau/dive1.jpg",
@@ -26,7 +27,8 @@
         2.2906
       ],
       "maskA": "merlimau/dive1_mask.png",
-      "height": "merlimau/dive1_h.png"
+      "height": "merlimau/dive1_h.png",
+      "shade": "merlimau/dive1_s.png"
     },
     {
       "tex": "merlimau/dive2.jpg",
@@ -37,7 +39,8 @@
         2.1937
       ],
       "maskA": "merlimau/dive2_mask.png",
-      "height": "merlimau/dive2_h.png"
+      "height": "merlimau/dive2_h.png",
+      "shade": "merlimau/dive2_s.png"
     }
   ],
   "ground": [

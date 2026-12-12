@@ -15,7 +15,8 @@
         7.5362
       ],
       "maskA": "states/kelantan_mask.png",
-      "height": "states/kelantan_h.png"
+      "height": "states/kelantan_h.png",
+      "shade": "states/kelantan_s.png"
     },
     {
       "tex": "yaba/dive1.jpg",
@@ -26,7 +27,8 @@
         5.49
       ],
       "maskA": "yaba/dive1_mask.png",
-      "height": "yaba/dive1_h.png"
+      "height": "yaba/dive1_h.png",
+      "shade": "yaba/dive1_s.png"
     },
     {
       "tex": "yaba/dive2.jpg",
@@ -37,7 +39,8 @@
         5.0897
       ],
       "maskA": "yaba/dive2_mask.png",
-      "height": "yaba/dive2_h.png"
+      "height": "yaba/dive2_h.png",
+      "shade": "yaba/dive2_s.png"
     },
     {
       "tex": "yaba/dive3.jpg",
@@ -48,7 +51,8 @@
         4.9897
       ],
       "maskA": "yaba/dive3_mask.png",
-      "height": "yaba/dive3_h.png"
+      "height": "yaba/dive3_h.png",
+      "shade": "yaba/dive3_s.png"
     }
   ],
   "ground": [

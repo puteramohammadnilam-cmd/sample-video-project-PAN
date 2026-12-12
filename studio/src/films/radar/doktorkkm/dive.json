@@ -15,7 +15,8 @@
         3.0634
       ],
       "maskA": "states/putrajaya_mask.png",
-      "height": "states/putrajaya_h.png"
+      "height": "states/putrajaya_h.png",
+      "shade": "states/putrajaya_s.png"
     },
     {
       "tex": "doktorkkm/dive1.jpg",
@@ -26,7 +27,8 @@
         2.9758
       ],
       "maskA": "doktorkkm/dive1_mask.png",
-      "height": "doktorkkm/dive1_h.png"
+      "height": "doktorkkm/dive1_h.png",
+      "shade": "doktorkkm/dive1_s.png"
     }
   ],
   "ground": [

@@ -15,7 +15,8 @@
         2.8161
       ],
       "maskA": "states/malacca_mask.png",
-      "height": "states/malacca_h.png"
+      "height": "states/malacca_h.png",
+      "shade": "states/malacca_s.png"
     },
     {
       "tex": "prnmelaka/dive1.jpg",
@@ -26,7 +27,8 @@
         2.4735
       ],
       "maskA": "prnmelaka/dive1_mask.png",
-      "height": "prnmelaka/dive1_h.png"
+      "height": "prnmelaka/dive1_h.png",
+      "shade": "prnmelaka/dive1_s.png"
     },
     {
       "tex": "prnmelaka/dive2.jpg",
@@ -37,7 +39,8 @@
         2.3766
       ],
       "maskA": "prnmelaka/dive2_mask.png",
-      "height": "prnmelaka/dive2_h.png"
+      "height": "prnmelaka/dive2_h.png",
+      "shade": "prnmelaka/dive2_s.png"
     }
   ],
   "ground": [

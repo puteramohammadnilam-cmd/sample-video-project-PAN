@@ -15,7 +15,8 @@
         3.9761
       ],
       "maskA": "states/negeri_sembilan_mask.png",
-      "height": "states/negeri_sembilan_h.png"
+      "height": "states/negeri_sembilan_h.png",
+      "shade": "states/negeri_sembilan_s.png"
     },
     {
       "tex": "piupiu/dive1.jpg",
@@ -26,7 +27,8 @@
         3.1029
       ],
       "maskA": "piupiu/dive1_mask.png",
-      "height": "piupiu/dive1_h.png"
+      "height": "piupiu/dive1_h.png",
+      "shade": "piupiu/dive1_s.png"
     },
     {
       "tex": "piupiu/dive2.jpg",
@@ -37,7 +39,8 @@
         2.8898
       ],
       "maskA": "piupiu/dive2_mask.png",
-      "height": "piupiu/dive2_h.png"
+      "height": "piupiu/dive2_h.png",
+      "shade": "piupiu/dive2_s.png"
     },
     {
       "tex": "piupiu/dive3.jpg",
@@ -48,7 +51,8 @@
         2.8365
       ],
       "maskA": "piupiu/dive3_mask.png",
-      "height": "piupiu/dive3_h.png"
+      "height": "piupiu/dive3_h.png",
+      "shade": "piupiu/dive3_s.png"
     }
   ],
   "ground": [

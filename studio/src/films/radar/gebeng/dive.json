@@ -15,7 +15,8 @@
         6.582
       ],
       "maskA": "states/pahang_mask.png",
-      "height": "states/pahang_h.png"
+      "height": "states/pahang_h.png",
+      "shade": "states/pahang_s.png"
     },
     {
       "tex": "gebeng/dive1.jpg",
@@ -26,7 +27,8 @@
         4.7187
       ],
       "maskA": "gebeng/dive1_mask.png",
-      "height": "gebeng/dive1_h.png"
+      "height": "gebeng/dive1_h.png",
+      "shade": "gebeng/dive1_s.png"
     },
     {
       "tex": "gebeng/dive2.jpg",
@@ -37,7 +39,8 @@
         4.1643
       ],
       "maskA": "gebeng/dive2_mask.png",
-      "height": "gebeng/dive2_h.png"
+      "height": "gebeng/dive2_h.png",
+      "shade": "gebeng/dive2_s.png"
     },
     {
       "tex": "gebeng/dive3.jpg",
@@ -48,7 +51,8 @@
         4.0257
       ],
       "maskA": "gebeng/dive3_mask.png",
-      "height": "gebeng/dive3_h.png"
+      "height": "gebeng/dive3_h.png",
+      "shade": "gebeng/dive3_s.png"
     }
   ],
   "ground": [

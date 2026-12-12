@@ -15,7 +15,8 @@
         3.4059
       ],
       "maskA": "states/kuala_lumpur_mask.png",
-      "height": "states/kuala_lumpur_h.png"
+      "height": "states/kuala_lumpur_h.png",
+      "shade": "states/kuala_lumpur_s.png"
     },
     {
       "tex": "mahkamahkl/dive1.jpg",
@@ -26,7 +27,8 @@
         3.2444
       ],
       "maskA": "mahkamahkl/dive1_mask.png",
-      "height": "mahkamahkl/dive1_h.png"
+      "height": "mahkamahkl/dive1_h.png",
+      "shade": "mahkamahkl/dive1_s.png"
     },
     {
       "tex": "mahkamahkl/dive2.jpg",
@@ -37,7 +39,8 @@
         3.1944
       ],
       "maskA": "mahkamahkl/dive2_mask.png",
-      "height": "mahkamahkl/dive2_h.png"
+      "height": "mahkamahkl/dive2_h.png",
+      "shade": "mahkamahkl/dive2_s.png"
     }
   ],
   "ground": [

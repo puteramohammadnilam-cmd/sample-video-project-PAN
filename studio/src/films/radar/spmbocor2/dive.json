@@ -15,7 +15,8 @@
         7.6722
       ],
       "maskA": "states/perak_mask.png",
-      "height": "states/perak_h.png"
+      "height": "states/perak_h.png",
+      "shade": "states/perak_s.png"
     },
     {
       "tex": "spmbocor2/dive1.jpg",
@@ -26,7 +27,8 @@
         5.3154
       ],
       "maskA": "spmbocor2/dive1_mask.png",
-      "height": "spmbocor2/dive1_h.png"
+      "height": "spmbocor2/dive1_h.png",
+      "shade": "spmbocor2/dive1_s.png"
     },
     {
       "tex": "spmbocor2/dive2.jpg",
@@ -37,7 +39,8 @@
         4.777
       ],
       "maskA": "spmbocor2/dive2_mask.png",
-      "height": "spmbocor2/dive2_h.png"
+      "height": "spmbocor2/dive2_h.png",
+      "shade": "spmbocor2/dive2_s.png"
     },
     {
       "tex": "spmbocor2/dive3.jpg",
@@ -48,7 +51,8 @@
         4.6424
       ],
       "maskA": "spmbocor2/dive3_mask.png",
-      "height": "spmbocor2/dive3_h.png"
+      "height": "spmbocor2/dive3_h.png",
+      "shade": "spmbocor2/dive3_s.png"
     }
   ],
   "ground": [

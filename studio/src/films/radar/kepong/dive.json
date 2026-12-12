@@ -16,7 +16,8 @@
       ],
       "maskA": "states/selangor_mask.png",
       "height": "states/selangor_h.png",
-      "lights": "states/selangor_lights.jpg"
+      "lights": "states/selangor_lights.jpg",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "kepong/dive1.jpg",
@@ -28,7 +29,8 @@
       ],
       "maskA": "kepong/dive1_mask.png",
       "height": "kepong/dive1_h.png",
-      "lights": "kepong/dive1_lights.jpg"
+      "lights": "kepong/dive1_lights.jpg",
+      "shade": "kepong/dive1_s.png"
     },
     {
       "tex": "kepong/dive2.jpg",
@@ -40,7 +42,8 @@
       ],
       "maskA": "kepong/dive2_mask.png",
       "height": "kepong/dive2_h.png",
-      "lights": "kepong/dive2_lights.jpg"
+      "lights": "kepong/dive2_lights.jpg",
+      "shade": "kepong/dive2_s.png"
     },
     {
       "tex": "kepong/dive3.jpg",
@@ -52,7 +55,8 @@
       ],
       "maskA": "kepong/dive3_mask.png",
       "height": "kepong/dive3_h.png",
-      "lights": "kepong/dive3_lights.jpg"
+      "lights": "kepong/dive3_lights.jpg",
+      "shade": "kepong/dive3_s.png"
     }
   ],
   "ground": [

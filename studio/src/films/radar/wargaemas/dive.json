@@ -15,7 +15,8 @@
         3.9761
       ],
       "maskA": "states/negeri_sembilan_mask.png",
-      "height": "states/negeri_sembilan_h.png"
+      "height": "states/negeri_sembilan_h.png",
+      "shade": "states/negeri_sembilan_s.png"
     },
     {
       "tex": "wargaemas/dive1.jpg",
@@ -26,7 +27,8 @@
         3.0087
       ],
       "maskA": "wargaemas/dive1_mask.png",
-      "height": "wargaemas/dive1_h.png"
+      "height": "wargaemas/dive1_h.png",
+      "shade": "wargaemas/dive1_s.png"
     },
     {
       "tex": "wargaemas/dive2.jpg",
@@ -37,7 +39,8 @@
         2.7956
       ],
       "maskA": "wargaemas/dive2_mask.png",
-      "height": "wargaemas/dive2_h.png"
+      "height": "wargaemas/dive2_h.png",
+      "shade": "wargaemas/dive2_s.png"
     },
     {
       "tex": "wargaemas/dive3.jpg",
@@ -48,7 +51,8 @@
         2.7423
       ],
       "maskA": "wargaemas/dive3_mask.png",
-      "height": "wargaemas/dive3_h.png"
+      "height": "wargaemas/dive3_h.png",
+      "shade": "wargaemas/dive3_s.png"
     }
   ],
   "ground": [

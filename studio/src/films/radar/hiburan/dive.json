@@ -16,7 +16,8 @@
       ],
       "maskA": "states/kuala_lumpur_mask.png",
       "height": "states/kuala_lumpur_h.png",
-      "lights": "states/kuala_lumpur_lights.jpg"
+      "lights": "states/kuala_lumpur_lights.jpg",
+      "shade": "states/kuala_lumpur_s.png"
     },
     {
       "tex": "hiburan/dive1.jpg",
@@ -28,7 +29,8 @@
       ],
       "maskA": "hiburan/dive1_mask.png",
       "height": "hiburan/dive1_h.png",
-      "lights": "hiburan/dive1_lights.jpg"
+      "lights": "hiburan/dive1_lights.jpg",
+      "shade": "hiburan/dive1_s.png"
     },
     {
       "tex": "hiburan/dive2.jpg",
@@ -40,7 +42,8 @@
       ],
       "maskA": "hiburan/dive2_mask.png",
       "height": "hiburan/dive2_h.png",
-      "lights": "hiburan/dive2_lights.jpg"
+      "lights": "hiburan/dive2_lights.jpg",
+      "shade": "hiburan/dive2_s.png"
     }
   ],
   "ground": [

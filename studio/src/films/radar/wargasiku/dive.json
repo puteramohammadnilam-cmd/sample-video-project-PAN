@@ -15,7 +15,8 @@
         7.4759
       ],
       "maskA": "states/terengganu_mask.png",
-      "height": "states/terengganu_h.png"
+      "height": "states/terengganu_h.png",
+      "shade": "states/terengganu_s.png"
     },
     {
       "tex": "wargasiku/dive1.jpg",
@@ -26,7 +27,8 @@
         5.9365
       ],
       "maskA": "wargasiku/dive1_mask.png",
-      "height": "wargasiku/dive1_h.png"
+      "height": "wargasiku/dive1_h.png",
+      "shade": "wargasiku/dive1_s.png"
     },
     {
       "tex": "wargasiku/dive2.jpg",
@@ -37,7 +39,8 @@
         5.4602
       ],
       "maskA": "wargasiku/dive2_mask.png",
-      "height": "wargasiku/dive2_h.png"
+      "height": "wargasiku/dive2_h.png",
+      "shade": "wargasiku/dive2_s.png"
     },
     {
       "tex": "wargasiku/dive3.jpg",
@@ -48,7 +51,8 @@
         5.3411
       ],
       "maskA": "wargasiku/dive3_mask.png",
-      "height": "wargasiku/dive3_h.png"
+      "height": "wargasiku/dive3_h.png",
+      "shade": "wargasiku/dive3_s.png"
     }
   ],
   "ground": [

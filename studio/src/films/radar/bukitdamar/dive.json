@@ -15,7 +15,8 @@
         4.8485
       ],
       "maskA": "states/selangor_mask.png",
-      "height": "states/selangor_h.png"
+      "height": "states/selangor_h.png",
+      "shade": "states/selangor_s.png"
     },
     {
       "tex": "bukitdamar/dive1.jpg",
@@ -26,7 +27,8 @@
         3.2932
       ],
       "maskA": "bukitdamar/dive1_mask.png",
-      "height": "bukitdamar/dive1_h.png"
+      "height": "bukitdamar/dive1_h.png",
+      "shade": "bukitdamar/dive1_s.png"
     },
     {
       "tex": "bukitdamar/dive2.jpg",
@@ -37,7 +39,8 @@
         2.9901
       ],
       "maskA": "bukitdamar/dive2_mask.png",
-      "height": "bukitdamar/dive2_h.png"
+      "height": "bukitdamar/dive2_h.png",
+      "shade": "bukitdamar/dive2_s.png"
     },
     {
       "tex": "bukitdamar/dive3.jpg",
@@ -48,7 +51,8 @@
         2.9143
       ],
       "maskA": "bukitdamar/dive3_mask.png",
-      "height": "bukitdamar/dive3_h.png"
+      "height": "bukitdamar/dive3_h.png",
+      "shade": "bukitdamar/dive3_s.png"
     }
   ],
   "ground": [

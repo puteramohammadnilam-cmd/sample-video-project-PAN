@@ -15,7 +15,8 @@
         2.8161
       ],
       "maskA": "states/malacca_mask.png",
-      "height": "states/malacca_h.png"
+      "height": "states/malacca_h.png",
+      "shade": "states/malacca_s.png"
     },
     {
       "tex": "helmi/dive1.jpg",
@@ -26,7 +27,8 @@
         2.367
       ],
       "maskA": "helmi/dive1_mask.png",
-      "height": "helmi/dive1_h.png"
+      "height": "helmi/dive1_h.png",
+      "shade": "helmi/dive1_s.png"
     },
     {
       "tex": "helmi/dive2.jpg",
@@ -37,7 +39,8 @@
         2.27
       ],
       "maskA": "helmi/dive2_mask.png",
-      "height": "helmi/dive2_h.png"
+      "height": "helmi/dive2_h.png",
+      "shade": "helmi/dive2_s.png"
     }
   ],
   "ground": [

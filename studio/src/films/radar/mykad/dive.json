@@ -15,7 +15,8 @@
         9.8529
       ],
       "maskA": "states/sabah_mask.png",
-      "height": "states/sabah_h.png"
+      "height": "states/sabah_h.png",
+      "shade": "states/sabah_s.png"
     },
     {
       "tex": "mykad/dive1.jpg",
@@ -26,7 +27,8 @@
         5.2734
       ],
       "maskA": "mykad/dive1_mask.png",
-      "height": "mykad/dive1_h.png"
+      "height": "mykad/dive1_h.png",
+      "shade": "mykad/dive1_s.png"
     },
     {
       "tex": "mykad/dive2.jpg",
@@ -37,7 +39,8 @@
         4.502
       ],
       "maskA": "mykad/dive2_mask.png",
-      "height": "mykad/dive2_h.png"
+      "height": "mykad/dive2_h.png",
+      "shade": "mykad/dive2_s.png"
     },
     {
       "tex": "mykad/dive3.jpg",
@@ -48,7 +51,8 @@
         4.3092
       ],
       "maskA": "mykad/dive3_mask.png",
-      "height": "mykad/dive3_h.png"
+      "height": "mykad/dive3_h.png",
+      "shade": "mykad/dive3_s.png"
     },
     {
       "tex": "mykad/dive4.jpg",
@@ -59,7 +63,8 @@
         4.2609
       ],
       "maskA": "mykad/dive4_mask.png",
-      "height": "mykad/dive4_h.png"
+      "height": "mykad/dive4_h.png",
+      "shade": "mykad/dive4_s.png"
     }
   ],
   "ground": [

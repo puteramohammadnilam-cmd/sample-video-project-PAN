@@ -15,7 +15,8 @@
         7.6722
       ],
       "maskA": "states/perak_mask.png",
-      "height": "states/perak_h.png"
+      "height": "states/perak_h.png",
+      "shade": "states/perak_s.png"
     },
     {
       "tex": "vanpolis/dive1.jpg",
@@ -26,7 +27,8 @@
         4.7213
       ],
       "maskA": "vanpolis/dive1_mask.png",
-      "height": "vanpolis/dive1_h.png"
+      "height": "vanpolis/dive1_h.png",
+      "shade": "vanpolis/dive1_s.png"
     },
     {
       "tex": "vanpolis/dive2.jpg",
@@ -37,7 +39,8 @@
         4.1829
       ],
       "maskA": "vanpolis/dive2_mask.png",
-      "height": "vanpolis/dive2_h.png"
+      "height": "vanpolis/dive2_h.png",
+      "shade": "vanpolis/dive2_s.png"
     },
     {
       "tex": "vanpolis/dive3.jpg",
@@ -48,7 +51,8 @@
         4.0483
       ],
       "maskA": "vanpolis/dive3_mask.png",
-      "height": "vanpolis/dive3_h.png"
+      "height": "vanpolis/dive3_h.png",
+      "shade": "vanpolis/dive3_s.png"
     }
   ],
   "ground": [
