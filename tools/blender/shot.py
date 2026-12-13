@@ -48,7 +48,7 @@ def move(ob, a, b, ease=CAMERA):
 
 
 def project(scene, anchors):
-    """anchors {name: (xyz, occlude)} -> per-frame screen positions through the scene camera."""
+    """anchors {name: (xyz or frame -> xyz, occlude)} -> per-frame screen positions through the scene camera."""
     w, h = scene.render.resolution_x, scene.render.resolution_y
     out = {n: [] for n in anchors}
     for f in range(scene.frame_start, scene.frame_end + 1):
@@ -57,7 +57,7 @@ def project(scene, anchors):
         cam = scene.camera.evaluated_get(dg)
         eye = cam.matrix_world.translation
         for n, (p, occlude) in anchors.items():
-            p = Vector(p)
+            p = Vector(p(f) if callable(p) else p)  # a callable follows a moving object: frame -> xyz
             v = world_to_camera_view(scene, cam, p)
             vis = v.z > 0 and 0 <= v.x <= 1 and 0 <= v.y <= 1
             if vis and occlude:

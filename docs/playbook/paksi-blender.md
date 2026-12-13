@@ -1,11 +1,11 @@
 ---
 name: paksi-blender
-description: "Blender 5.2 headless 3D (real terrain, OSM cities) + bridge into Remotion: shot:<name> mode writes public/blender/<name>/shot.mp4 + anchors.json, <BlenderShot>/useShotAnchor pins; gotchas (no world volume, linear amber, O(n^2) bmesh, Overpass mirror)"
+description: "Blender 5.2 headless 3D (real terrain, OSM cities, HERO SHOTS since 13 Dec 2026: tools/blender/kit.py + lorry.py + hero/) + bridge into Remotion: shot:<name> mode writes public/blender/<name>/shot.mp4 + anchors.json, <BlenderShot>/useShotAnchor pins; gotchas (no world volume, linear amber, O(n^2) bmesh, Overpass mirror)"
 metadata:
   node_type: memory
   type: reference
   originSessionId: 78302c85-9e65-4ffb-888b-72fb1f577072
-  modified: 2026-10-16T08:34:09.236Z
+  modified: 2026-12-13T12:00:00.000Z
 ---
 
 On 16 Oct 2026 the user approved installing Blender (`brew install --cask blender`). It is Blender 5.2.2 LTS at `/Applications/Blender.app/Contents/MacOS/Blender`. Test renders are in `studio/out/_mockups/blender/` (Kinabalu, KL city).
@@ -55,3 +55,16 @@ On 16 Oct 2026 the user approved installing Blender (`brew install --cask blende
 Related: [[paksi-3d-terrain]] [[paksi-short-edition]] [[paksi-motion-grammar]] [[feedback-motion-literal]]
 
 **RADAR use (22 Okt 2026, TH hibah):** a city shot plays inside a RADAR overlay via `<Sequence from={start*fps} layout="none"><BlenderShot …>`; v2 text block owns y ≥ 990 and the series tag x 600–1020 / y 270–545, so put anchor labels below the buildings (dy +56…+150). `amber=osm_id,osm_id` in city.py lights extra buildings with the hero material. Putrajaya (low-rise, 3.5k buildings) rendered dark and empty: use dense cores (KLCC) for city shots.
+
+**Hero shots (user decision, 13 Dec 2026: "Yes, hero shots only"):** after a Blender rebuild of the FOKUS Nvidia gate scene (C06), the user chose Blender for the hero 3D moments only. The rest of a film stays ink-line (SetKit + Smooth 3D).
+- **Use:** one or two hero shots per film, the moment the story turns on (the lorry of chips at the gate). Never a whole 3D chapter: a detailed set takes about 13 s a frame, so 4 s at 60 fps is about 53 min (run it in the background, check stills first).
+- **Kit (`tools/blender/`):**
+  - `kit.py`: three.js-metres helpers (`B`, `bx`, `cylz`, `cylx`, `cyly`, `tube`, `grid`, `lathe`, `text`, `spot`, `aim`), the shared material library (`materials()`: clear-coat paint, tinted see-through glass, chrome, galvanised steel, damp asphalt, jointed concrete, corrugated walls, wood, perforated rack doors, lamps), `night_world()` (dim HDRI, haze volume CUBE, cool moon), `render_setup()` (EEVEE ray tracing + GI, AgX Medium High Contrast, half-frame motion blur) and `bloom()` (compositor Glare, bright pixels only).
+  - `lorry.py`: `lorry.build(M, x, z, cargo=True)` returns `(root, body, wheels)`: a cab-over flatbed (Hino 500 / Isuzu Forward class) with a lofted cab, glass you can see into, lamps, mirrors, chassis, springs, tanks, plank deck, lathed tyres on steel wheels, eight server racks strapped down. Spin wheels by `x / WHEEL_R`, pitch `body` for a brake dip. No brand badges, blank plates.
+  - `campath.ts`: exports the film's own camera keys (takeRules `poseAt`) per frame, so the Blender shot and the ink scene share one camera path.
+  - `hero/gate_c06.py` + `hero/gate_c06_keys.json`: the first hero shot, a template for the next (run lines in its header). Modes: `still:N,N`, `anim`, `shot:<name>` (shot.py bridge: mp4 + anchors for `<BlenderShot>`), `look[:q34,cab,side,rear,wheel]` for model close-ups without motion blur.
+- **Anchors:** shot.py takes a callable `frame -> xyz` for anchors on moving things (the gate's `cargo` pin rides with the lorry).
+- **Look rules learned (Fable review, 13 Dec):** keep the cab paint a stop under white so the cargo leads; amber only where it means something (lit KELUAR, live hall), never decoration; small lights `use_shadow = False` (EEVEE's shadow buffer overflows at about 2,048 tiles); bloom threshold high (`bloom()` defaults) so letters stay sharp; f-stop 8 for depth of field that still reads; a haze volume cube at density about 0.0012 works with lights inside it (a world volume does not).
+- **Amber under AgX:** the hero kit uses AgX, which holds the amber hue up to an emission strength of about 6. The "strength 1 or below" gotcha above is for the Standard view transform in terrain and city.
+- **Labels on a Blender frame:** the frames are busier than ink, so labels need a dark scrim at about 0.8. Label a modelled scene "ILUSTRASI". Model vehicles generically: no real brand, badge or registration.
+- **Assets:** free model sites mostly need a sign-in (Sketchfab downloads answer 401 without one). Model the hero in code with the kit instead; that took one session for the lorry.
