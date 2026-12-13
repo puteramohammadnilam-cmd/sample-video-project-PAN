@@ -249,7 +249,7 @@ export const boothGeo = () => {
 // ---------- flatbed lorry carrying eight racks. Faces +x, wheels are separate so they can turn ----------
 export const WHEEL_R = 0.5;
 export const WHEELS: V3[] = [-3.0, -1.8, 4.1].flatMap((x) => [-1.2, 1.2].map((z): V3 => [x, WHEEL_R, z]));
-export const lorryGeo = () => {
+export const lorryGeo = (seg = 20) => {
   const cabinet = (x: number, z: number) => box(RACK.w, RACK.h, RACK.d, 1.1, x, z);
   const rackAt = [-3.2, -1.9, -0.6, 0.7].flatMap((x) => [-0.58, 0.58].map((z) => [x, z]));
   const trim: number[] = [];
@@ -276,8 +276,8 @@ export const lorryGeo = () => {
     racks: merge(rackAt.map(([x, z]) => cabinet(x, z))),
     straps: merge([-2.55, -1.25, 0.05].map((x) => box(0.05, 2.04, 2.36, 1.08, x))),
     trim: new Float32Array(trim),
-    tyre: wheel(WHEEL_R, 0.32),
-    hub: wheel(0.2, 0.36),
+    tyre: wheel(WHEEL_R, 0.32, seg),
+    hub: wheel(0.2, 0.36, seg),
     spokes: new Float32Array(spokes),
   };
 };
@@ -307,7 +307,7 @@ export const serverGeo = () => {
 // ---------- forklift: faces +x, forks ahead. Wheels and forks are separate so they can turn and lift ----------
 export const FORKLIFT = {len: 2.86, mid: 0.43, w: 1.1, h: 2.3, reach: 1.3}; // box length and centre ahead of the origin; reach = origin to the load's centre
 export const FORK_WHEELS: {p: V3; r: number}[] = [...[-0.5, 0.5].map((z) => ({p: [0.35, 0.3, z] as V3, r: 0.3})), ...[-0.45, 0.45].map((z) => ({p: [-0.75, 0.24, z] as V3, r: 0.24}))];
-export const forkliftGeo = () => {
+export const forkliftGeo = (seg = 20) => {
   const guard: number[] = rect([[-0.95, 2.2, -0.5], [0.4, 2.2, -0.5], [0.4, 2.2, 0.5], [-0.95, 2.2, 0.5]]); // overhead guard
   [-0.5, 0.5].forEach((z) => guard.push(-0.95, 1.5, z, -0.95, 2.2, z, 0.4, 1.0, z, 0.4, 2.2, z));
   [-0.5, -0.05].forEach((x) => guard.push(x, 2.2, -0.5, x, 2.2, 0.5));
@@ -316,7 +316,7 @@ export const forkliftGeo = () => {
     guard: new Float32Array(guard),
     mast: merge([...[-0.38, 0.38].map((z) => box(0.1, 2.4, 0.1, 0.1, 0.62, z)), box(0.08, 0.1, 0.86, 2.4, 0.62), box(0.08, 0.1, 0.86, 1.2, 0.62)]),
     forks: merge([box(0.08, 0.6, 0.72, 0, 0.72), ...[-0.22, 0.22].map((z) => box(1.15, 0.06, 0.12, 0, 1.28, z))]),
-    front: wheel(0.3, 0.22),
-    rear: wheel(0.24, 0.2),
+    front: wheel(0.3, 0.22, seg),
+    rear: wheel(0.24, 0.2, seg),
   };
 };

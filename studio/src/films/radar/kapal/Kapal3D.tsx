@@ -1,8 +1,10 @@
-import React, {useMemo} from 'react';
+import React, {useContext, useMemo} from 'react';
 import {ThreeCanvas} from '@remotion/three';
-import {C} from '../../../lib/theme';
+import {C, FPS} from '../../../lib/theme';
 import {CamPose, Rig, V3, projector} from '../../../components/three/Stage';
 import {Body} from '../../../components/three/physics';
+import {Smooth3D} from '../../../components/three/Smooth3D';
+import {Shutter} from '../../../components/three/Shutter';
 import {FogRig, Ink, InkLines} from '../../inkline/Ink';
 import {box, merge, profile} from '../../inkline/kit/geo';
 import {AMBER} from '../ui';
@@ -101,7 +103,7 @@ const Sea: React.FC<{t: number}> = ({t}) => {
       {lines.map((i) => {
         const z = -120 + i * 9 + ((t * 2) % 9);
         const pts: V3[] = Array.from({length: 40}, (_, k) => [-160 + k * 8, 0.15 * Math.sin(k * 0.9 + i + t * 1.5), z]);
-        return <InkLines key={i} segs={seg(pts)} width={1} opacity={0.22} />;
+        return <InkLines key={i} segs={seg(pts)} width={1} opacity={0.22} spacing={9} />;
       })}
     </>
   );
@@ -146,11 +148,18 @@ const Scene: React.FC<KapalState> = ({t, pose, sacks, boats}) => (
   </>
 );
 
-export const KapalCanvas: React.FC<KapalState> = (s) => (
-  <ThreeCanvas width={1080} height={CANVAS_H} dpr={2} camera={{near: 0.2, far: 700}} style={{position: 'absolute', left: 0, top: CANVAS_TOP, maskImage: FADE, WebkitMaskImage: FADE}}>
-    <Scene {...s} />
-  </ThreeCanvas>
-);
+/** Smooth3D context (opt-in): `shutter` needs `poseAt`, the camera pose dt seconds from this frame. */
+export const KapalCanvas: React.FC<KapalState & {poseAt?: (dt: number) => CamPose}> = ({poseAt, ...s}) => {
+  const q = useContext(Smooth3D);
+  return (
+    <ThreeCanvas width={1080} height={CANVAS_H} dpr={2} camera={{near: 0.2, far: 700}} style={{position: 'absolute', left: 0, top: CANVAS_TOP, maskImage: FADE, WebkitMaskImage: FADE}}>
+      <Smooth3D.Provider value={q}>
+        <Scene {...s} />
+        {q.shutter && poseAt ? <Shutter poseAt={poseAt} fps={FPS} samples={q.shutter} /> : null}
+      </Smooth3D.Provider>
+    </ThreeCanvas>
+  );
+};
 
 export const kapalProj = (pose: CamPose) => projector(pose, 1080, CANVAS_H, CANVAS_TOP);
 /** Orbit camera around the tanker: angle a (rad), distance d, height h. */
