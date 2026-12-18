@@ -20,7 +20,7 @@ When the user asks for recent news, latest news or newsworthy topics, skip secti
 - **Line 1:** scan window, sources, "headlines only, not fact-checked", any source that failed.
 - **Legend:** 🔥🔥 high viral potential, 🔥 medium, no mark = low.
 - **By category:** one numbered list running through all categories (Politik / PRN, Jenayah / Keselamatan, Pendidikan, Kesihatan, Ekonomi / Tech, Banjir / Cuaca, Dunia, Sukan / Ringan; fit to the day). One line per title with the key number or place, the mark in front, follow-ups and cautions in brackets (3R, minor, single source).
-- **By format:** the same numbers regrouped under RADAR and FOKUS, each with its mark and a reason of a few words. World items fold into one RADAR DUNIA roundup line. Timed items say when.
+- **By format:** the same numbers regrouped under RADAR, RADAR VO and FOKUS, each with its mark and a reason of a few words. RADAR VO lists only stories with an official statement, a number and real footage, and names the new device that beats the last VO (user, 15 Dis 2026: "why there's no suggestions for the VO video?"). World items fold into one RADAR DUNIA roundup line. Timed items say when.
 - **Viral marks** follow the forward test in section 2 and `paksi-what-performs`.
 - Close with `wrap_up` asking which title to pitch. The full pitch (section 4) comes only after the user picks a number.
 
@@ -47,6 +47,7 @@ When the user asks for recent news, latest news or newsworthy topics, skip secti
 ## 3. Label the format and rank
 - **RADAR:** one fresh fact, alert or number, at a map-able place. 16 to 28 s by default, ready in about 1 to 1.5 h. Longer is fine when the topic needs the time for viewers to understand (user, 15 Nov 2026): say the length and what the extra seconds buy in the pitch.
 - **FOKUS:** conflicting accounts, money trail, history, several stakeholders, needs evidence or clips. 60 to 95 s by weight, about 2 to 3 h to build.
+- **RADAR VO** (user, 15 Dis 2026; was TAKLIMAT): a briefing-room voice-over on one real story. HQ asks, desks answer; real news footage and photos in an evidence feed under each line, after a dive into the place. About 60 to 75 s, about 3 h to build (footage hunt, TTS, render). Best when the story has an official statement, a number, a document and footage. Each one must beat the last RADAR VO's devices (Sri Semantan set: KL dive into the feed, lock-on zoom, redacted subject file, BNM list scan); name the new device in the pitch.
 - **SEMAK FAKTA:** a viral claim check, posted as a TikTok reply to the comment, with the verdict in the first 2 s.
 - A how-to (the viewer has to do something with several steps) is a FOKUS even from one fresh number: a RADAR would leave the real questions in the comments. Put the action in the first 25 s.
 - A big story can get both: RADAR now, FOKUS later.
@@ -57,7 +58,7 @@ Never only in the end-of-turn box. For each of 3 to 5 picks, in this order:
 1. **Format + freshness/overlap note FIRST** ("Baru: … (23 Okt)" or "Bertindih dengan post …").
 2. What happened: the event date (not the article date) and the key numbers.
 3. The viewer's stake or decision, and the comment question it answers.
-4. Bold devices planned: at least one new idea beyond the last post. For FOKUS, lead with 2 to 4 upgrade ideas.
+4. Bold devices planned (creative bar, AGENTS.md: standing order, never wait to be asked): at least one device the channel has NEVER used, carrying the story itself, at hero quality. For FOKUS, lead with 2 to 4 upgrade ideas. Pick the boldest feasible one by default; if time is short, cut scenes, never boldness.
    - Name the hero device as "family: detail". It must pass the sameness rules in the log header: a family already used twice in the last 5 posts is out (on 25 Okt that meant no 3D diorama next).
    - Name the real artifact it will show (official photo, document page, official clip, real data). If none exists, say so.
 5. Draft closing question ("Bila/Siapa patut …?"), with an opener plus verb not used in the last 5. The final OK on it happens in paksi-audit.
