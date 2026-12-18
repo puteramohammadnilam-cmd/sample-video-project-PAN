@@ -5,7 +5,7 @@
 - [PAKSI video clips](paksi-video-clips.md) — yt-dlp(py3.12+node) + captions/Whisper word timings for official speech clips; PDF doc-zoom
 - [House style = Cukai film + auto captions](feedback-house-style-cukai.md) — every future film follows films/cukai structure; always deliver post_short.txt caption
 - [0.5 s cover card](feedback-cover-frame.md) — every film opens with a static topic-photo cover (components/silent/Cover.tsx); 3:4 grid-safe
-- [Push creative each film](feedback-push-creative-each-film.md) — Evidence Lab (films/sara) is benchmark; lead each film with bold upgrade ideas, avoid cloning last film
+- [Push creative each film](feedback-push-creative-each-film.md) — STANDING ORDER (14 Dec 2026, in AGENTS.md): every post bolder than the last, one never-used device carrying the story, hero quality; never needs a reminder; audit blocker
 - [Audio must be 48 kHz](feedback-audio-48k.md) — loudnorm left AAC at 96 kHz → silent on phone; always finish with tools/finish.sh
 - [Follow CTA in every film](feedback-follow-cta.md) — FollowCard end card + mid pill (engine); handle @paksinews (TikTok/IG/Threads, default HANDLE in Follow.tsx)
 - [Topic freshness](feedback-topic-freshness.md) — check past posts first; no repeat of still-circulating topics (jerebu IPU 180 viral); overlap/freshness note goes FIRST in pitches
