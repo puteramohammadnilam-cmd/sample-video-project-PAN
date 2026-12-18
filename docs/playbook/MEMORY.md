@@ -108,3 +108,4 @@
 - [Hook Lab 6 Dis](paksi-hook-lab.md) — v2 = fix the MAP opening (first 6 s): M1 terjun / M2 peta+bukti / M3 orbit; Fable: M2 default nationwide; awaiting pick
 - [RADAR LITE BERITA](paksi-radar-lite.md) — Netwatch fly-in + orbit country (state: dive + orbit), title + one paragraph by sentence, liteStat second beat, no question, citations only; optional SIARAN bulletin wrapper (bulletin.tsx); template stories_lite.tsx; awaiting pick
 - [Smooth 3D = default](paksi-smooth-3d.md) — DEFAULT new 3D scenes since 13 Dec 2026 (user-approved, all five incl. shutter): SMOOTH_DEFAULT (path, stable, density, round, shutter 6) in components/three/Smooth3D.ts; canvas re-provides inside ThreeCanvas; shutter 2–3× render time
+- [Effort plan](feedback-effort-plan.md) — since 18 Dis 2026 skills set session effort: pitch/recent news high, build medium, audit high, deliver medium; user-named effort wins

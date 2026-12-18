@@ -7,6 +7,8 @@ description: Final render and delivery of a PAKSI post. Use once a RADAR, FOKUS,
 
 Prerequisite: paksi-audit has passed and the user has OK'd the closing question. If not, run paksi-audit first.
 
+**Effort:** first call, `set_session_effort {session_id: "self", effort: "medium"}`: render, finish and folder work are mechanical. Same rules as paksi-pitch.
+
 ## 1. Pick the version
 - **Default:** `_nomusic` only, 1080p. The user adds a trending sound in-app. No `_mobile` copies.
 - **The user named a song:** deliver only that music version in 1080p and skip `_nomusic` unless asked. Use the latest song named.

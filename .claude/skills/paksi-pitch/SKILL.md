@@ -7,6 +7,8 @@ description: Pitch the next PAKSI news post (RADAR, FOKUS, SEMAK FAKTA, KUPAS). 
 
 This skill ends with the user's pick. Never write story, scene or 3D code before it, even on "right now". Research agents may keep running in the background while you wait.
 
+**Effort (token plan, user 18 Dis 2026):** first call of the turn, `set_session_effort {session_id: "self", effort: "high"}` (load it with ToolSearch `select:mcp__ccd_session_mgmt__set_session_effort` if deferred). The recent-news list and the pitch run on high. After the user's pick, set `medium` before writing story code: the build reuses a template, and tsc, slop.py and stills catch the mechanical errors. Stay on high only for a new engine component, an engine bug or 3R wording. If the user named an effort for this post, keep theirs. No such tool (Codex, cloud): skip.
+
 ## 0. Read the context first
 - Mid tooling or creative work, "what's next" means the next step of THAT work. Answer it and offer a pitch in one line.
 - After a delivered post it means the next post, going out 1 to 2 h after the last one. Build now, post today.
@@ -69,4 +71,4 @@ Reply in English. Malay only for draft headlines, on-screen lines and caption li
 Close with `wrap_up` as a recap only (no ask, no buttons) so the box doesn't cut the pitch short. Put the "which one?" question at the end of the message text.
 
 ## Detail
-Memory in `~/.claude/projects/<project>/memory/`: feedback-topic-approval-first, feedback-full-pitch-text, feedback-pitch-by-format, feedback-pitch-timing-now, feedback-topic-freshness, feedback-decision-context, feedback-fast-research, feedback-long-term-mission, feedback-editorial-playbook, feedback-myanmar-stance, paksi-what-performs, paksi-audience, paksi-content-queue, paksi-radar-posts, feedback-recent-news-titles, paksi-news-scan-sources.
+Memory in `~/.claude/projects/<project>/memory/`: feedback-topic-approval-first, feedback-full-pitch-text, feedback-pitch-by-format, feedback-pitch-timing-now, feedback-topic-freshness, feedback-decision-context, feedback-fast-research, feedback-long-term-mission, feedback-editorial-playbook, feedback-myanmar-stance, paksi-what-performs, paksi-audience, paksi-content-queue, paksi-radar-posts, feedback-recent-news-titles, paksi-news-scan-sources, feedback-effort-plan.
