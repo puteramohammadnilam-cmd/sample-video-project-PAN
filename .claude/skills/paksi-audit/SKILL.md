@@ -7,6 +7,8 @@ description: Pre-render audit for any PAKSI RADAR, FOKUS, SEMAK FAKTA or KUPAS. 
 
 The goal is zero errors at posting time. Give an honest verdict first, then the fixes.
 
+**Effort:** first call, `set_session_effort {session_id: "self", effort: "high"}`: one wrong fact costs a re-render or a pulled post. Same rules as paksi-pitch (the user's named effort wins; skip without the tool).
+
 ## 1. Claim table (in `research/<slug>_facts.md`)
 One row per on-screen string AND per caption sentence: claim | exact source quote | outlet + date | event date | VERIFIED (primary) or SECONDARY.
 - Recompute every %, multiple and total yourself.
