@@ -61,6 +61,7 @@ Never only in the end-of-turn box. For each of 3 to 5 picks, in this order:
 4. Bold devices planned (creative bar, AGENTS.md: standing order, never wait to be asked): at least one device the channel has NEVER used, carrying the story itself, at hero quality. For FOKUS, lead with 2 to 4 upgrade ideas. Pick the boldest feasible one by default; if time is short, cut scenes, never boldness.
    - Name the hero device as "family: detail". It must pass the sameness rules in the log header: a family already used twice in the last 5 posts is out (on 25 Okt that meant no 3D diorama next).
    - Name the real artifact it will show (official photo, document page, official clip, real data). If none exists, say so.
+   - Name the guest style: paper collage (politics, people, companies), blueprint (transport, buildings, projects), sports analysis (strong real footage), old newsprint (history, "how did we get here"), mini model (floods, housing, development; state render time), scoreboard (true A vs B with official numbers), or "normal RADAR". One per video, on top of the fixed PAKSI frame; it does not replace the new hero device. Comic panels are not approved. Any other new style needs a style test and the user's OK first. Detail: `paksi-guest-styles`.
 5. Draft closing question ("Bila/Siapa patut …?"), with an opener plus verb not used in the last 5. The final OK on it happens in paksi-audit.
 6. Sources, primary first. Flag anything only SECONDARY.
 7. Build time and post time (tonight, not tomorrow).
@@ -72,4 +73,4 @@ Reply in English. Malay only for draft headlines, on-screen lines and caption li
 Close with `wrap_up` as a recap only (no ask, no buttons) so the box doesn't cut the pitch short. Put the "which one?" question at the end of the message text.
 
 ## Detail
-Memory in `~/.claude/projects/<project>/memory/`: feedback-topic-approval-first, feedback-full-pitch-text, feedback-pitch-by-format, feedback-pitch-timing-now, feedback-topic-freshness, feedback-decision-context, feedback-fast-research, feedback-long-term-mission, feedback-editorial-playbook, feedback-myanmar-stance, paksi-what-performs, paksi-audience, paksi-content-queue, paksi-radar-posts, feedback-recent-news-titles, paksi-news-scan-sources, feedback-effort-plan.
+Memory in `~/.claude/projects/<project>/memory/`: feedback-topic-approval-first, feedback-full-pitch-text, feedback-pitch-by-format, feedback-pitch-timing-now, feedback-topic-freshness, feedback-decision-context, feedback-fast-research, feedback-long-term-mission, feedback-editorial-playbook, feedback-myanmar-stance, paksi-what-performs, paksi-audience, paksi-content-queue, paksi-radar-posts, feedback-recent-news-titles, paksi-news-scan-sources, paksi-guest-styles, feedback-effort-plan.
